@@ -1,5 +1,3 @@
-# Rime 基本
-
 - 方案置入路徑：
 ```
 ~/Library/Rime  ( Mac OS 鼠鬚管 )
