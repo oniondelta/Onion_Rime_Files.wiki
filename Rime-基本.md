@@ -1,3 +1,19 @@
+- Rime 為跨平臺的輸入法算法框架，為以下全部的統稱。
+
+- Windows：小狼毫（ weasel ）、Mac：鼠鬚管（ squirrel ）、Linux：中州韻（ ibus-rime ）、Android：同文輸入法（ trime ）、iOS：iRime輸入法
+
+- Linux 上還有 fcitx-rime 和 fcitx5-rime 。
+
+- 以上為 Rime 在各個平臺的［前端介面］，非核心！當然其中是有包裹核心。
+
+- Rime 的［核心］叫「 librime 」，各個平臺都是此稱呼！
+
+- 「 librime-lua 」為「 librime 」的其中一個［外掛套件］，可補充原本沒有的功能和操作。
+
+- ［前端介面］、［核心］、［外掛套件］分別會有不同新舊的版本，可自行封裝組合，注意！網上封裝好的 Rime 程式，即使是最新版，這三個組件不一定都是最新版。
+
+- 承上，雖然 Rime 方案文件在各平臺通用，但會因 Rime 封裝的［前端介面］、［核心］、［外掛套件］版本新舊的不同，會有不相容情形發生。如某些 Rime 方案設定寫法在 A 平臺沒問題，但在 B 平臺會有 bug。
+
 - 方案置入路徑：
 ```
 ~/Library/Rime  ( Mac OS 鼠鬚管 )
