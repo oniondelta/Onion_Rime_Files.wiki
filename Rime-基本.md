@@ -24,7 +24,9 @@ patch:
 
 - Win 小狼毫：「 weasel.custom.yaml 」該檔為介面外觀設定檔。
 
-- 「 rime.lua 」為 Rime 外掛 librime-lua 之設定檔。
+- 「 opencc 」資料夾內為 opencc 濾鏡功能相關檔案匯入處。
+
+- 「 rime.lua 」為 Rime 外掛 librime-lua 之設定檔（程式碼檔）。
 
 - 程式碼開頭「#」為註釋，該條目程式碼不起作用。
 
