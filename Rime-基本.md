@@ -16,3 +16,17 @@ patch:
     - schema: bopomo_onion
     - schema: cangjie5
 ```
+- 檔名末尾「 .schema.yaml 」為方案設定檔。
+
+- 檔名末尾「 .dict.yaml 」為字典（詞庫）檔。
+
+- Mac 鼠鬚管：「 squirrel.custom.yaml 」該檔為介面外觀設定檔。
+
+- Win 小狼毫：「 weasel.custom.yaml 」該檔為介面外觀設定檔。
+
+- 「 rime.lua 」為 Rime 外掛 librime-lua 之設定檔。
+
+- 程式碼開頭「#」為註釋，該條目程式碼不起作用。
+
+- 程式碼每行開頭或當中「空格」數很重要，「,」「'」「"」有無也很重要，修改時請比對好，否則修改不起作用！
+
