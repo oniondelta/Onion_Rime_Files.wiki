@@ -64,7 +64,7 @@ patch:
 ```
 
 
-- 檔名末尾「 .schema.yaml 」為方案設定檔。
+- 檔名末尾「 .schema.yaml 」為「方案」設定檔。
 
 
 - 檔名末尾「 .dict.yaml 」為字典（詞庫）檔。
