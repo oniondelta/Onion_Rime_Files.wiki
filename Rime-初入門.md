@@ -70,6 +70,9 @@ patch:
 - 檔名末尾「 .dict.yaml 」為字典（詞庫）檔。
 
 
+- 「 xxx.custom.yaml 」為名稱「 xxx.schema.yaml 」設定檔之修改檔。可不改變原「方案」程式碼內容，但對該「方案」作修改。
+
+
 - Mac 鼠鬚管：「 squirrel.custom.yaml 」該檔為介面外觀設定檔。
 
 
@@ -90,4 +93,3 @@ patch:
 
 - 「 .userdb 」資料夾為打字紀錄（用戶詞典）所產生之文件。
 
-- 「 xxx.custom.yaml 」為修改「方案」名稱「 xxx 」之補充檔。可不改變原「方案」程式碼內容，但對該「方案」作修改。
