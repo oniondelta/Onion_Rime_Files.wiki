@@ -46,12 +46,16 @@
 - 路徑下，「 default.custom.yaml 」該檔為〔新增〕或〔關閉〕方案的地方！
 
 
-- 承上，以下洋蔥純注音範例：
+- 承上，以下為洋蔥純注音方案開通兩個方案範例：
+
+
 ```
 patch:
   schema_list:
     - schema: bopomo_onion
     - schema: cangjie5
+
+#「 bopomo_onion 」為純注音主方案，「 cangjie5 」為掛接反查用方案。
 ```
 
 
