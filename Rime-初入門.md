@@ -5,7 +5,7 @@
 |小狼毫( weasel )|鼠鬚管( squirrel )|中州韻( ibus-rime )|同文輸入法( trime )|iRime 輸入法|
 
 
-> - Linux 上還有 fcitx-rime 和 fcitx5-rime 。
+> - Linux 上還有 fcitx-rime 和 fcitx5-rime 。另有個別軟體專用 emacs-rime。
 
 > - 以上為 Rime 在各個平臺的［前端介面］，或稱「殼」，非核心！當然其中是有包裹核心。
 
