@@ -69,6 +69,9 @@ patch:
 - 檔名末尾「 .dict.yaml 」為字典（詞庫）檔。
 
 
+- 單純的「 .yaml 」，如：punctuation.yaml，且非特定名稱，可供多個不同設定檔引用其內含的程式碼。
+
+
 - 「 xxx.custom.yaml 」為名稱「 xxx.schema.yaml 」設定檔之補丁（修改檔），也可為名稱「 xxx.yaml 」之補丁（修改檔）。可不改變原文件程式碼內容，但對該「方案」文件作修改。
 
 
