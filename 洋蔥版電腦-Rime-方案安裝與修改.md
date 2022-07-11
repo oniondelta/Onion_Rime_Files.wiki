@@ -1,7 +1,7 @@
 
 ### ＊ 主程式安裝：
 
-- Windows 安裝：直接執行安裝檔。
+- Windows 安裝：執行安裝檔。
 
 - Mac 安裝：執行 Squirrel.pkg 安裝檔。
 
