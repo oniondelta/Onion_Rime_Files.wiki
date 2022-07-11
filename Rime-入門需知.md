@@ -72,7 +72,7 @@ patch:
 - 單純的「 .yaml 」，如：punctuation.yaml，可供不同設定檔引用其內的程式碼。特定名稱除外，如：Mac 系統預設介面外觀設定檔 squirrel.yaml。
 
 
-- 「 xxx.custom.yaml 」為名稱「 xxx.schema.yaml 」設定檔之補丁（修改檔），也可為名稱「 xxx.yaml 」之補丁（修改檔）。在不改變原文件內容，對該「方案」作修改。
+- 「 xxx.custom.yaml 」為名稱「 xxx.schema.yaml 」設定檔之補丁（修改檔），也可為「 xxx.yaml 」之補丁（修改檔）。在不改變原文件內容，對該「方案」作修改。
 
 
 - Mac 鼠鬚管：「 squirrel.custom.yaml 」為介面外觀設定檔。
