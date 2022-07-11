@@ -69,7 +69,7 @@ menu:
 
 - 如無法部署成功，可從 default.custom.yaml，關閉主方案，一般為 `schema_list:` 下第一個項目 ，先部署掛接方案，再部署主方案！
 
-- 如 rime 資料夾內已有 default.custom.yaml，不建議 default.custom.yaml 直接覆蓋。先刪除原 default.custom.yaml，「重新部署」後再添加文件，避免部署不了！
+- 如 rime 資料夾內已有 default.custom.yaml，不建議 default.custom.yaml 直接覆蓋。先刪除原 default.custom.yaml，「重新部署」後再添加文件，避免無法部署！
 
 - 內附 default.custom.yaml，會隱藏原有方案！
 
