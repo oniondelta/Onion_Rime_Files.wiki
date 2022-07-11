@@ -15,7 +15,7 @@
 
 - 洋蔥注音 plus 版和 mix‧in 版掛接《Easy》，用提示碼作英漢字典，Windows 整頁提示碼太多，程式會崩潰！
 
-- 提供 custom 檔給 Windows 用戶，以正則簡化提示碼，防崩潰，，該檔 Mac 上會使《Easy》無法正常出字，Mac 用戶勿使用。
+- 提供 custom 檔給 Windows 用戶，以正則簡化提示碼，防崩潰，，該檔 Mac 上會使《Easy》無法出字，Mac 用戶勿使用。
 
 > - 分別於「`plus注音_防崩潰：Win必加，Mac勿加`」和「`mixin注音_同顯2修改檔(Win)`」資料夾內，把資料夾內 .custom.yaml 檔拖至上一層，與方案文件同一層，按「重新部署」方可。
 
