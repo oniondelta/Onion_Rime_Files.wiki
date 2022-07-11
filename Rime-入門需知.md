@@ -29,7 +29,7 @@
 - 修改、新增、刪除「方案」文件後，皆須「重新部署」才能作用。
 
 
-> - 「重新部署」會在「用戶設定( Rime )」底下「 build 」建立：「 .table.bin 」固態詞典、「 .prism.bin 」拼寫算法，輸入時才能快速運作，「 .reverse.bin 」供反查，並彙整另存「 .schema.yaml 」方案設定檔，如後來修改錯誤，會延用「 build 」中「 .schema.yaml 」的設定。
+> - 「重新部署」會在「用戶設定( Rime )」底下「 build 」建立：「 .table.bin 」固態詞典、「 .prism.bin 」拼寫算法，以利快速運作，「 .reverse.bin 」供反查，並彙整另存「 .schema.yaml 」方案設定檔，如後來修改錯誤，會延用「 build 」中「 .schema.yaml 」的設定。
 
 
 - 不要修改「用戶設定( Rime )」底下「 build 」内的文件！有幾篇文章教人在此作修改 XD
