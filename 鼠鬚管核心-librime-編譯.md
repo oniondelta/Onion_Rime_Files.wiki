@@ -46,7 +46,7 @@
 
 * 獲取 librime-lua 缺少之分支文件
 
-  > 進到 lua 資料夾，clone 獲取缺少文件
+  > 進到 lua 資料夾，clone 缺少之文件
 
   > ``` sh
   > cd /Users/〔使用者名稱〕/librime/plugins/lua
@@ -63,7 +63,7 @@
   > export BOOST_ROOT="$(pwd)/deps/boost_1_78_0"
   > ```
 
-* 編譯完成
+* 完成編譯
 
   > ``` sh
   > make xcode/deps
