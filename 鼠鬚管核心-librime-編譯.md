@@ -16,17 +16,10 @@
   > /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install.sh)"
   > ```
 
-* 用 Homebrew 安裝 cmake
+* 用 Homebrew 安裝 cmake、git、boost
 
   > ``` sh
-  > brew install cmake
-  > ```
-
-
-* 用 Homebrew 安裝 boost
-
-  > ``` sh
-  > brew install boost
+  > brew install cmake git boost
   > ```
 
 * 需 Python，Mac 原生已有，可略過？！
@@ -100,3 +93,9 @@
   > 同場景一 `librime.1.7.3.dylib` 檔名修改成 `librime.1.dylib`
 
   > `/Squirrel.app/Contents/Frameworks/`替換檔案
+
+***
+
+## 參考連結
+
+* https://github.com/rime/librime/blob/master/README-mac.md
