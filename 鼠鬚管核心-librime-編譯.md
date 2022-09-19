@@ -55,7 +55,7 @@
 
 * 構建 boost
 
-  > 退到 librime 資料夾中，開始 boost
+  > 退到 librime 資料夾中，構建 boost
 
   > ``` sh
   > cd /Users/〔使用者名稱〕/librime/
@@ -70,9 +70,9 @@
   > make xcode
   > ```
 
-* 編譯後 librime 檔案
+* 編譯後 librime 檔案位置
 
-  > 位置： `/Users/〔使用者名稱〕/librime/build/lib/librime.1.7.3.dylib`
+  `/Users/〔使用者名稱〕/librime/build/lib/librime.1.7.3.dylib`
 
 ***
 
