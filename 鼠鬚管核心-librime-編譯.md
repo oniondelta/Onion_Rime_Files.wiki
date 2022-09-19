@@ -34,7 +34,7 @@
   > git clone --recursive https://github.com/rime/librime.git
   > ```
 
-* 獲取 librime 常用插件檔案
+* 獲取 librime 插件檔案
 
   > ``` sh
   > bash librime/install-plugins.sh rime/librime-sample
@@ -72,4 +72,17 @@
 
   `/Users/〔使用者名稱〕/librime/build/lib/Release/librime.1.7.3.dylib`
 
+***
+## 替換更新 librime 核心
 
+* 鼠鬚管( Squirrel )
+
+  > 把前面編譯好的 `librime.1.7.3.dylib` 更名為 `librime.1.dylib`
+
+  > Squirrel.app 右鍵顯示套件內容，於其中 `/Contents/Frameworks/librime.1.dylib` 替換
+
+***
+
+## 參考連結
+
+* https://github.com/rime/librime/blob/master/README-mac.md
