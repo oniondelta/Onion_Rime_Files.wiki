@@ -84,13 +84,13 @@
 
   > 於 `/Library/Input Methods/Squirrel.app/Contents/Frameworks` 替換檔案
 
-  > 重新部署，完成 librime 核心替換
+  > 重新部署，完成 librime 核心更新
 
 ## 使用場景二
 
-* 替換已編譯封裝 squirrel 前端
+* 替換 squirrel 的 librime 核心
 
-  > 這邊直接 squirrel 編譯封裝，只要附加 `librime-lua` 插件皆失敗，故用替換方式
+  > 這邊編譯 squirrel 主程式過程只要附加 `librime-lua` 插件皆失敗，故用替換方式
 
   > 同場景一 `librime.1.7.3.dylib` 檔名修改 `librime.1.dylib`
 
