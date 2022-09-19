@@ -16,7 +16,7 @@
   > /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install.sh)"
   > ```
 
-* 用Homebrew安裝cmake
+* 用 Homebrew 安裝 cmake
 
   > ``` sh
   > brew install cmake
