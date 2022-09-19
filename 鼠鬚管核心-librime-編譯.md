@@ -22,6 +22,13 @@
   > brew install cmake
   > ```
 
+
+* 用 Homebrew 安裝 boost
+
+  > ``` sh
+  > brew install boost
+  > ```
+
 * 需 Python，Mac 原生已有，可略過？！
 
 ***
@@ -53,7 +60,7 @@
   > git clone https://github.com/hchunhui/librime-lua.git -b thirdparty --depth=1 thirdparty
   > ```
 
-* 開始 boost
+* 構建 boost
 
   > 退到 librime 資料夾中，開始 boost
 
