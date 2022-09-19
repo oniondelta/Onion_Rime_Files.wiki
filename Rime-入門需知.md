@@ -1,3 +1,6 @@
+## 概觀
+
+
 - Rime 為跨平臺輸入法框架，為以下統稱：
 
   |Windows|Mac|Linux|Android|iOS|
@@ -44,6 +47,9 @@
   > ~/.config/ibus/rime  ( Linux 中州韻 )
   > ~/.config/fcitx/rime  ( Linux )
   > ```
+
+
+## 方案文件
 
 
 - 路徑下，「 `default.custom.yaml` 」該檔為〔新增〕或〔關閉〕方案處！初始不存在，需自行建立。
