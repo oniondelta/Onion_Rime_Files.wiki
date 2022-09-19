@@ -76,22 +76,20 @@
 
 ***
 
-## 使用場景一
+## 使用場景
 
 * librime 核心更新
 
-  > 把 `librime.1.7.3.dylib` 檔名修改 `librime.1.dylib`
+  > 把 `librime.1.7.3.dylib` 檔名修改成 `librime.1.dylib`
 
-  > 於 `/Library/Input Methods/Squirrel.app/Contents/Frameworks` 替換檔案
+  > 於 `/Library/Input Methods/Squirrel.app/Contents/Frameworks/` 替換檔案
 
   > 重新部署，完成 librime 核心更新
-
-## 使用場景二
 
 * 替換 squirrel 的 librime 核心
 
   > 這邊編譯 squirrel 主程式過程只要附加 `librime-lua` 插件皆失敗，故用替換方式
 
-  > 同場景一 `librime.1.7.3.dylib` 檔名修改 `librime.1.dylib`
+  > 同場景一 `librime.1.7.3.dylib` 檔名修改成 `librime.1.dylib`
 
-  > `/Squirrel.app/Contents/Frameworks`替換檔案
+  > `/Squirrel.app/Contents/Frameworks/`替換檔案
