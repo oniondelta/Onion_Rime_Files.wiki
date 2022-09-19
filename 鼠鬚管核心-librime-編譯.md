@@ -16,13 +16,13 @@
   > /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install.sh)"
   > ```
 
-* 用 Homebrew 安裝 cmake、git、boost
+* Homebrew 安裝 cmake、git 編譯工具
 
   > ``` sh
-  > brew install cmake git boost
+  > brew install cmake git
   > ```
 
-* 需 Python，Mac 原生已有，可略過？！
+* 需 Python，Mac 原生已有
 
 
 ## 編譯
