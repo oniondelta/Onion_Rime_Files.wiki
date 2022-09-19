@@ -57,7 +57,6 @@
   >     - schema: bopomo_onion
   >     - schema: cangjie5
   >
-  >
   > #「 bopomo_onion 」為純注音主方案，「 cangjie5 」為掛接反查方案。
   > # 掛接方案只是相對稱呼，也可直接當主方案。
   > # 主方案、掛接方案，置入後第一次「重新部屬」皆需開通，功能才正常完整。
