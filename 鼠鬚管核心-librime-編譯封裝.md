@@ -6,21 +6,21 @@
 
 * 安裝 Xcode Command Line Tools
 
-```
-xcode-select --install
-```
+  > ``` sh
+  > xcode-select --install
+  > ```
 
 * 安裝 Homebrew
 
-```
-/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install.sh)"
-```
+  > ``` sh
+  > /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install.sh)"
+  > ```
 
 * 用Homebrew安裝cmake
 
-```
-brew install cmake
-```
+  > ``` sh
+  > brew install cmake
+  > ```
 
 * 需 Python，Mac 原生已有，可略過？！
 
@@ -30,49 +30,55 @@ brew install cmake
 
 * 從 GitHub 獲取檔案
 
-```
-git clone --recursive https://github.com/rime/librime.git
-```
+  > ``` sh
+  > git clone --recursive https://github.com/rime/librime.git
+  > ```
 
-* 獲取 librime 常用插件
+* 獲取 librime 常用插件檔案
 
-```
-bash librime/install-plugins.sh rime/librime-sample
-bash librime/install-plugins.sh lotem/librime-octagram
-bash librime/install-plugins.sh hchunhui/librime-lua
-```
+  > 不建議獲取 librime-charcode 插件，看討論好似封裝後只能本機使用？！要自用可，但需特別方式，[參考](https://github.com/rime/librime/blob/master/README-mac.md#build-third-party-libraries)。
+
+  > ``` sh
+  > bash librime/install-plugins.sh rime/librime-sample
+  > bash librime/install-plugins.sh lotem/librime-octagram
+  > bash librime/install-plugins.sh hchunhui/librime-lua
+  > ```
 
 * 獲取 librime-lua 插件缺少之分支文件
 
   > 進到 lua 資料夾內，下載所需 librime-lua 分支文件
 
-```
-cd /Users/〔使用者名稱〕/librime/plugins/lua
-git clone https://github.com/hchunhui/librime-lua.git -b thirdparty --depth=1 thirdparty
-```
+  > ``` sh
+  > cd /Users/〔使用者名稱〕/librime/plugins/lua
+  > git clone https://github.com/hchunhui/librime-lua.git -b thirdparty --depth=1 thirdparty
+  > ```
 
 * 開始 boost
 
   > 退到 librime 資料夾中，開始 boost
 
-```
-cd /Users/〔使用者名稱〕/librime/
-make xcode/deps/boost
-export BOOST_ROOT="$(pwd)/deps/boost_1_78_0"
-```
+  > ``` sh
+  > cd /Users/〔使用者名稱〕/librime/
+  > make xcode/deps/boost
+  > export BOOST_ROOT="$(pwd)/deps/boost_1_78_0"
+  > ```
 
 * 最後編譯完成
 
-```
-make xcode/deps
-make xcode
-```
+  > ```
+  > make xcode/deps
+  > make xcode
+  > ```
 
 * 編譯後 librime 檔案
 
   > 位置： `/Users/〔使用者名稱〕/librime/build/lib/librime.1.7.3.dylib`
 
-* 場景一：librime 核心更新
+***
+
+## 場景一
+
+* librime 核心更新
 
   > 把 `librime.1.7.3.dylib` 檔名修改 `librime.1.dylib`
 
@@ -80,7 +86,9 @@ make xcode
 
   > 重新部署，完成 librime 核心替換
 
-* 場景二：替換已編譯封裝 squirrel 前端
+## 場景二
+
+* 替換已編譯封裝 squirrel 前端
 
   > 這邊直接 squirrel 編譯封裝，只要附加 `librime-lua` 插件皆失敗，故用替換方式
 
