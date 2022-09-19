@@ -36,7 +36,7 @@
 
 * 獲取 librime 常用插件檔案
 
-  > 不建議獲取 librime-charcode 插件，看討論好似封裝後只能本機使用？！要自用可，但需特別方式，[參考](https://github.com/rime/librime/blob/master/README-mac.md#build-third-party-libraries)。
+  > librime-charcode 插件，好似編譯後只能本機使用？！且需特別方式，[參考一](https://github.com/rime/librime/blob/master/README-mac.md#build-third-party-libraries)、[參考二](https://github.com/rime/squirrel/issues/544)。
 
   > ``` sh
   > bash librime/install-plugins.sh rime/librime-sample
@@ -76,7 +76,7 @@
 
 ***
 
-## 場景一
+## 使用場景一
 
 * librime 核心更新
 
@@ -86,7 +86,7 @@
 
   > 重新部署，完成 librime 核心替換
 
-## 場景二
+## 使用場景二
 
 * 替換已編譯封裝 squirrel 前端
 
