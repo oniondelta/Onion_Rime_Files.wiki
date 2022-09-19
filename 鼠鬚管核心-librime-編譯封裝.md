@@ -1,4 +1,4 @@
-### 編譯環境準備
+## 編譯環境準備
 
 * 下載安裝xcode
 
@@ -26,7 +26,7 @@ brew install cmake
 
 ***
 
-### 開始編譯 librime
+## 開始編譯 librime
 
 * 從 GitHub 獲取檔案
 
