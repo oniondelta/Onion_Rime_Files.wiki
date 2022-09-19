@@ -44,9 +44,9 @@
   > bash librime/install-plugins.sh hchunhui/librime-lua
   > ```
 
-* 獲取 librime-lua 缺少之分支文件
+* 獲取 librime-lua 缺少之分支檔案
 
-  > 移到 lua 資料夾，clone 缺少之文件
+  > 移到 lua 資料夾，clone 缺少之檔案
 
   > ``` sh
   > cd /Users/〔使用者名稱〕/librime/plugins/lua
