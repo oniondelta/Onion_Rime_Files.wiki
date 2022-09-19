@@ -58,7 +58,7 @@
 - 承上，以下為洋蔥純注音方案範例：
 
 
-  > ```
+  > ``` yaml
   > patch:
   >   schema_list:
   >     - schema: bopomo_onion
