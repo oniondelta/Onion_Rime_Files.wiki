@@ -29,7 +29,7 @@
 
   > 如：改選字單數量，修改下列程式碼，在鼠鬚管（Mac）可只改「page_size: 」數量，雖有瑕疵：6 項後面選項，無法快捷直選，但還能用。在小狼毫（Windows）則會崩潰給你看！「 alternative_select_keys: 」數量要大於等於「 page_size: 」數字。
 
-  > ```
+  > ``` yaml
   > menu:
   >   alternative_select_keys: "QAZWSX"
   >   page_size: 6
