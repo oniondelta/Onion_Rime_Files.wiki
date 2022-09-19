@@ -36,6 +36,8 @@
 
 * 獲取 librime 插件檔案
 
+  > librime-charcode 插件，編譯後只能本機使用？！且需特別設定。[參考一](https://github.com/rime/librime/blob/master/README-mac.md#install-boost-c-libraries)、[參考二](https://github.com/rime/squirrel/issues/544)。
+
   > ``` sh
   > bash librime/install-plugins.sh rime/librime-sample
   > bash librime/install-plugins.sh lotem/librime-octagram
