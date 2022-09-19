@@ -46,7 +46,7 @@
 
 * 獲取 librime-lua 缺少之分支文件
 
-  > 進到 lua 資料夾，clone 缺少之文件
+  > 移到 lua 資料夾，clone 缺少之文件
 
   > ``` sh
   > cd /Users/〔使用者名稱〕/librime/plugins/lua
@@ -55,7 +55,7 @@
 
 * 構建 boost
 
-  > 退到 librime 資料夾，構建 boost
+  > 移到 librime 資料夾，構建 boost
 
   > ``` sh
   > cd /Users/〔使用者名稱〕/librime/
