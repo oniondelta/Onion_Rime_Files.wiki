@@ -4,10 +4,10 @@
   | ---- | ---- | ---- | ---- | ---- |
   |小狼毫( weasel )|鼠鬚管( squirrel )|中州韻( ibus-rime )|同文輸入法( trime )|iRime 輸入法|
 
-
   > Linux 上還有 fcitx-rime 和 fcitx5-rime 。特定軟體專用 emacs-rime。
 
-  > 以上為 Rime 各平臺［前端介面］，或稱「殼」，非核心！但其中是有包裹核心。
+
+- 以上為 Rime 各平臺［前端介面］，或稱「殼」，非核心！但其中是有包裹核心。
 
   > Rime［核心］稱「 librime 」，各平臺都是此名稱！
 
@@ -25,6 +25,7 @@
   > 雖 Rime 「方案」文件在各平臺通用，但封裝的［前端介面］、［核心］、［外掛套件］版本新舊不同，可能不相容。如：某「方案」設定寫法在 A 平臺正常，B 平臺卻無效。需注意組件版本號！
 
   > 「 installation.yaml 」可檢視［前端介面］［核心］版本。
+
 
 - 修改、新增、刪除「方案」文件後，皆須「重新部署」才能作用。
 
@@ -69,10 +70,14 @@
 - 檔名末尾「 .dict.yaml 」為字典（詞庫）檔。
 
 
-- 單純的「 .yaml 」，如：punctuation.yaml，可供不同設定檔引用其內的程式碼。特定名稱除外，如：Mac 系統預設介面外觀設定檔 squirrel.yaml。
+- 單純的「 .yaml 」，如：punctuation.yaml，可供不同設定檔引用其內的程式碼。
+
+  > 特定名稱除外，如：Mac 系統預設介面外觀設定檔 squirrel.yaml。
 
 
-- 「 xxx.custom.yaml 」為名稱「 xxx.schema.yaml 」設定檔之補丁（修改檔），也可為「 xxx.yaml 」之補丁（修改檔）。在不改變原文件內容，對該「方案」作修改。
+- 「 xxx.custom.yaml 」為名稱「 xxx.schema.yaml 」設定檔之補丁（修改檔），也可為「 xxx.yaml 」之補丁（修改檔）。
+
+  > 在不改變原文件內容，對該「方案」作修改。
 
 
 - Mac 鼠鬚管：「 squirrel.custom.yaml 」為介面外觀設定檔。
