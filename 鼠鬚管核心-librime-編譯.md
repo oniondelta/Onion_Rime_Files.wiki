@@ -61,14 +61,14 @@
   > export BOOST_ROOT="$(pwd)/deps/boost_1_78_0"
   > ```
 
-* 最後編譯完成
+* 編譯完成
 
   > ``` sh
   > make xcode/deps
   > make xcode
   > ```
 
-* 編譯後 librime 位置
+* 編譯後 librime 檔案位置
 
   `/Users/〔使用者名稱〕/librime/build/lib/Release/librime.1.7.3.dylib`
 
