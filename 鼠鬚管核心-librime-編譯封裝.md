@@ -1,4 +1,4 @@
-## 編譯環境準備
+### 編譯環境準備
 
 * 下載安裝xcode
 
@@ -26,7 +26,7 @@ brew install cmake
 
 ***
 
-## 開始編譯 librime
+### 開始編譯 librime
 
 * 從 GitHub 獲取檔案
 
@@ -53,7 +53,7 @@ git clone https://github.com/hchunhui/librime-lua.git -b thirdparty --depth=1 th
 
 * 開始 boost
 
-> 退到 librime 資料夾中，開始 boost
+  > 退到 librime 資料夾中，開始 boost
 
 ```
 cd /Users/〔使用者名稱〕/librime/
