@@ -21,7 +21,7 @@ xcode-select --install
 brew install cmake
 ```
 
-#### 需裝Python，Mac原生已有，應該不用特別處理？！
+#### 需 Python，Mac 原生已有，可略過？！
 
 ***
 
