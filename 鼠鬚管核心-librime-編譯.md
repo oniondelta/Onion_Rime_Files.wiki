@@ -24,7 +24,6 @@
 
 * 需 Python，Mac 原生已有，可略過？！
 
-***
 
 ## 開始編譯
 
@@ -74,7 +73,7 @@
 
   `/Users/〔使用者名稱〕/librime/build/lib/Release/librime.1.7.3.dylib`
 
-***
+
 ## 替換更新 librime 核心
 
 * 鼠鬚管( Squirrel )
@@ -83,7 +82,6 @@
 
   > Squirrel.app 右鍵顯示套件內容，於其中 `/Contents/Frameworks/librime.1.dylib` 替換
 
-***
 
 ## 參考連結
 
