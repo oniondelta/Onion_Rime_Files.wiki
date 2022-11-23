@@ -52,7 +52,7 @@
   > git clone https://github.com/hchunhui/librime-lua.git -b thirdparty --depth=1 thirdparty
   > ```
 
-  > 備註：-b 〈分支名〉 # 只下載該分支檔案；--depth=1 # 只下載最新 commit 的檔案；最後的 thirdparty 為 clone 到的資料夾
+  > 備註：-b 〈分支名〉（只下載該分支檔案，第一個 thirdparty 為分支名稱）；--depth=1 （只下載最新 commit 的檔案）；最後的 thirdparty 為 clone 到的資料夾（最後一個 thirdparty 為資料夾名稱）
 
 * 構建 boost
 
