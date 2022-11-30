@@ -7,6 +7,8 @@
 
   > 執行後於預設輸入法中會有「鼠鬚管」選項，如沒有：「打開鍵盤偏好」 ⇨ 「+」「簡體中文」 ⇨ 選取「鼠鬚管」加入！
 
+  > 承上，自行編譯最新版之版本，可在「繁體中文」中選取到。
+
 - 安裝後登出或重開機！再下一步，避免問題！
 
 
@@ -63,9 +65,9 @@
 
 ## 備註
 
-- 如無法部署成功，可從 default.custom.yaml，關閉主方案，一般為 `schema_list:` 下第一個項目 ，先部署掛接方案，再部署主方案！
+- 如 rime 資料夾內已有 default.custom.yaml，不建議 default.custom.yaml 直接覆蓋。先刪除原 default.custom.yaml 並「重新部署」，後再添加文件「重新部署」，避免部署失敗！
 
-- 如 rime 資料夾內已有 default.custom.yaml，不建議 default.custom.yaml 直接覆蓋。先刪除原 default.custom.yaml，「重新部署」後再添加文件，避免部署失敗！
+- 如無法部署成功，可從 default.custom.yaml，關閉主方案，一般為 `schema_list:` 下第一個項目 ，先部署掛接方案，再部署主方案！
 
 - 內附 default.custom.yaml，會隱藏原有方案！
 
