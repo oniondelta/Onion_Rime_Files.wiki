@@ -27,13 +27,11 @@
 
   > https://github.com/hchunhui/librime-lua/suites/9748346318/artifacts/467986280
 
-- 如上方變舊版可從下方連結找尋更新版：
-
-  > https://github.com/hchunhui/librime-lua/actions
+  > 如上方變舊版可從該處找尋更新版：https://github.com/hchunhui/librime-lua/actions
 
 - Rime 官方更新版 librime 核心：
 
-  > 上方 librime 核心沒有封裝 librime-octagram 該外掛，如有用到該功能，可用下面官方版本，但該版 librime-lua 版本就舊了許多。
+  > 上方 librime 核心沒有封裝 librime-octagram 該外掛，如有用到該功能，可用下面官方版本，但該版 librime-lua 版本舊了許多。
 
   > https://github.com/rime/librime/releases
 
@@ -59,9 +57,13 @@
 
   > https://github.com/hchunhui/librime-lua/suites/9748346318/artifacts/467986280
 
-- 如上方變舊版可從下方連結找尋更新版：
+  > 如上方變舊版可從該處找尋更新版：https://github.com/hchunhui/librime-lua/actions
 
-  > https://github.com/hchunhui/librime-lua/actions
+- Rime 官方更新版 librime 核心：
+
+  > 上方 librime 核心沒有封裝 librime-octagram 該外掛，如有用到該功能，可用下面官方版本，但該版 librime-lua 版本舊了許多。
+
+  > https://github.com/rime/librime/releases
 
 - 置換小狼毫 librime 核心：
 
