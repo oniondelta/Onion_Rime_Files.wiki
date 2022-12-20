@@ -43,6 +43,8 @@
 
   > 進入 `/Library/Input Methods/Squirrel.app/Contents/Frameworks` 置換同名檔案
 
+- 完成後『務必重開機』
+
 ## Win 小狼毫
 
 - 下載 fxliang 最新版：
