@@ -37,7 +37,7 @@
 
   > `librime.1.7.3.dylib` 更名為 `librime.1.dylib`
 
-  > 於 `/Library/Input Methods/Squirrel.app/Contents/Frameworks` 置換同名檔案
+  > 於 `/Library/Input Methods/Squirrel.app/Contents/Frameworks` 置換 `librime.1.dylib` 同名檔案
 
 - 完成後『務必重開機』
 
@@ -65,7 +65,7 @@
 
 - 置換小狼毫 librime 核心：
 
-  > 於 `C:\Program Files (x86)\Rime\weasel-0.14.3\` 置換 rime.dll 同名檔案。
+  > 於 `C:\Program Files (x86)\Rime\weasel-0.14.3\` 置換 `rime.dll` 同名檔案。
 
 - 完成後『務必重開機』
 
