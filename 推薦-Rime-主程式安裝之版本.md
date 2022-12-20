@@ -23,7 +23,7 @@
 
   > https://github.com/rime/squirrel/releases
 
-- 置換 librime 含 librime-lua 新版之核心：
+- librime 含 librime-lua 新版之核心：
 
   > https://github.com/hchunhui/librime-lua/suites/9748346318/artifacts/467986280
 
@@ -37,7 +37,7 @@
 
   > https://github.com/rime/librime/releases
 
-- 置換 librime 說明：
+- 置換鼠鬚管 librime 核心：
 
   > `librime.1.7.3.dylib` 更名為 `librime.1.dylib`
 
@@ -51,7 +51,7 @@
 
   > https://github.com/fxliang/weasel/releases
 
-- 置換 librime 含 librime-lua 新版之核心：
+- librime 含 librime-lua 新版之核心：
 
   > 確保 librime-lua 版本為最新。
 
@@ -61,7 +61,7 @@
 
   > https://github.com/hchunhui/librime-lua/actions
 
-- 置換 librime 說明：
+- 置換小狼毫 librime 核心：
 
   > 進入路徑 `C:\Program Files (x86)\Rime\weasel-0.14.3\` 置換 rime.dll 同名檔案。
 
