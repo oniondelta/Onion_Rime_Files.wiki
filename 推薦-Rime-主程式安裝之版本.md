@@ -19,7 +19,7 @@
 
 依賴官方編譯版：
 
-- 於 rime 官方下載：
+- 於 rime 官方下載並安裝：
 
   > https://github.com/rime/squirrel/releases
 
@@ -47,7 +47,7 @@
 
 ## Win 小狼毫
 
-- 下載 fxliang 最新版：
+- 下載 fxliang 最新版並安裝：
 
   > 該版最大特色為候選框可以設定圓角和陰影。
 
