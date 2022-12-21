@@ -13,7 +13,7 @@
 
 > 承上，還有下方說明外掛組件有無和版本新舊因素，推薦自行編譯。
 
-> 鼠鬚管編譯方法請見：[鼠鬚管主程式編譯](https://github.com/oniondelta/Onion_Rime_Files/wiki/%E9%BC%A0%E9%AC%9A%E7%AE%A1%E4%B8%BB%E7%A8%8B%E5%BC%8F%E7%B7%A8%E8%AD%AF)
+> 編譯方法請見：[鼠鬚管主程式編譯](https://github.com/oniondelta/Onion_Rime_Files/wiki/%E9%BC%A0%E9%AC%9A%E7%AE%A1%E4%B8%BB%E7%A8%8B%E5%BC%8F%E7%B7%A8%E8%AD%AF)
 
 依賴官方編譯版：
 
