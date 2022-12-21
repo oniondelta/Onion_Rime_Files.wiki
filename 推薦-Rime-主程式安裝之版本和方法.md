@@ -7,37 +7,41 @@
 
 ## Mac 鼠鬚管
 
-推薦自行編譯：
+### 推薦自行編譯：
 
-> 鼠鬚管官方編譯版本，在簡繁、中英、全形半形等預設選項切換時會顯示狀態，但自行設定之選項則無法顯示。自行編譯最新版，所有選項切換時都會顯示狀態。
+鼠鬚管官方編譯版本，在簡繁、中英等預設選項切換時會顯示狀態，但自行設定之選項則無法。自行編譯最新版，所有選項切換時都會顯示狀態。
 
-> 承上，還有下方說明外掛組件有無和版本新舊因素，推薦自行編譯。
+承上，還有下方說明外掛組件是否齊全和版本新舊因素，推薦自行編譯。
 
-> 編譯方法請見：[鼠鬚管主程式編譯](https://github.com/oniondelta/Onion_Rime_Files/wiki/%E9%BC%A0%E9%AC%9A%E7%AE%A1%E4%B8%BB%E7%A8%8B%E5%BC%8F%E7%B7%A8%E8%AD%AF)
+編譯方法請見：[鼠鬚管主程式編譯](https://github.com/oniondelta/Onion_Rime_Files/wiki/%E9%BC%A0%E9%AC%9A%E7%AE%A1%E4%B8%BB%E7%A8%8B%E5%BC%8F%E7%B7%A8%E8%AD%AF)
 
-依賴官方編譯版：
+### 依賴官方編譯版：
 
 - 於 rime 官方下載並安裝：
 
   > https://github.com/rime/squirrel/releases
 
-- 下載 librime 含 librime-lua 新版之核心：
+- 下載較新 librime 核心（兩版本依需擇一下載即可）：
 
-  > 確保 librime-lua 版本為最新。
+  - 含最新版 librime-lua 之核心（推薦）：
 
-  > https://github.com/hchunhui/librime-lua/suites/9748346318/artifacts/467986280
+    > 確保 librime-lua 版本為最新。
 
-  > 如上方變舊版可從該處找尋更新版：https://github.com/hchunhui/librime-lua/actions
+    > 此版 librime 核心沒封裝 librime-octagram 該外掛。
 
-- 下載 Rime 官方更新版 librime 核心：
+    > https://github.com/hchunhui/librime-lua/suites/9748346318/artifacts/467986280
 
-  > 上方 librime 核心沒有封裝 librime-octagram 該外掛，如有用到該功能，可用下面官方版本，下載含 plusins 字眼版本才含 librime-lua，但該版 librime-lua 版本舊了許多。
+    > 如上方變舊版可從該處找尋更新版：https://github.com/hchunhui/librime-lua/actions
 
-  > https://github.com/rime/librime/releases
+  - 含 librime-octagram 之核心：
+
+    > 從 Rime 官方下載更新版 librime 核心，
+
+    > 如有用到 librime-octagram 該功能插件，可用下面官方版本，下載含 plusins 字眼版本才含 librime-lua，但該版 librime-lua 版本舊了許多。
+
+    > https://github.com/rime/librime/releases
 
 - 置換鼠鬚管 librime 核心：
-
-  > 上兩條目依需求擇一下載。
 
   > `librime.1.7.3.dylib` 更名為 `librime.1.dylib`
 
@@ -53,23 +57,27 @@
 
   > https://github.com/fxliang/weasel/releases
 
-- 下載 librime 含 librime-lua 新版之核心：
+- 下載較新 librime 核心（兩版本依需擇一下載即可）：
 
-  > 確保 librime-lua 版本為最新。
+  - 含最新版 librime-lua 之核心（推薦）：
 
-  > https://github.com/hchunhui/librime-lua/suites/9748346318/artifacts/467986280
+    > 確保 librime-lua 版本為最新。
 
-  > 如上方變舊版可從該處找尋更新版：https://github.com/hchunhui/librime-lua/actions
+    > 此版 librime 核心沒封裝 librime-octagram 該外掛。
 
-- 下載 Rime 官方更新版 librime 核心：
+    > https://github.com/hchunhui/librime-lua/suites/9748346318/artifacts/467986280
 
-  > 上方 librime 核心沒有封裝 librime-octagram 該外掛，如有用到該功能，可用下面官方版本，下載含 plusins 字眼版本才含 librime-lua，但該版 librime-lua 版本舊了許多。
+    > 如上方變舊版可從該處找尋更新版：https://github.com/hchunhui/librime-lua/actions
 
-  > https://github.com/rime/librime/releases
+  - 含 librime-octagram 之核心：
+
+    > 從 Rime 官方下載更新版 librime 核心，
+
+    > 如有用到 librime-octagram 該功能插件，可用下面官方版本，下載含 plusins 字眼版本才含 librime-lua，但該版 librime-lua 版本舊了許多。
+
+    > https://github.com/rime/librime/releases
 
 - 置換小狼毫 librime 核心：
-
-  > 上兩條目依需求擇一下載。
 
   > 於 `C:\Program Files (x86)\Rime\weasel-0.14.3\` 置換 `rime.dll` 同名檔案。
 
