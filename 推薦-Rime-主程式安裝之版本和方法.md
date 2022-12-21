@@ -2,7 +2,7 @@
 
 官方編譯版本太舊，網友編譯版本紛多。其 librime 核心新舊和其外掛組件（如：librime-lua）有無和版本新舊不一定符合需求，故說明之。
 
-不是相同 Rime 主程式版本號，內容功能就一樣，參看：[入門需知](https://github.com/oniondelta/Onion_Rime_Files/wiki/Rime-%E5%85%A5%E9%96%80%E9%9C%80%E7%9F%A5)
+不是相同 Rime 主程式版本號，內容功能就一樣，參看：[Rime 入門需知](https://github.com/oniondelta/Onion_Rime_Files/wiki/Rime-%E5%85%A5%E9%96%80%E9%9C%80%E7%9F%A5)
 
 
 ## Mac 鼠鬚管
@@ -37,7 +37,7 @@
 
 - 置換鼠鬚管 librime 核心：
 
-  > 上兩條目依需求擇一下載
+  > 上兩條目依需求擇一下載。
 
   > `librime.1.7.3.dylib` 更名為 `librime.1.dylib`
 
@@ -69,7 +69,7 @@
 
 - 置換小狼毫 librime 核心：
 
-  > 上兩條目依需求擇一下載
+  > 上兩條目依需求擇一下載。
 
   > 於 `C:\Program Files (x86)\Rime\weasel-0.14.3\` 置換 `rime.dll` 同名檔案。
 
