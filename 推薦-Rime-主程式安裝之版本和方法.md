@@ -29,7 +29,7 @@
 
 - Rime 官方更新版 librime 核心：
 
-  > 上方 librime 核心沒有封裝 librime-octagram 該外掛，如有用到該功能，可用下面官方版本，記得下載含 plusins 字眼版本才含 librime-lua，但該版 librime-lua 版本舊了許多。
+  > 上方 librime 核心沒有封裝 librime-octagram 該外掛，如有用到該功能，可用下面官方版本，下載含 plusins 字眼版本才含 librime-lua，但該版 librime-lua 版本舊了許多。
 
   > https://github.com/rime/librime/releases
 
@@ -59,7 +59,7 @@
 
 - Rime 官方更新版 librime 核心：
 
-  > 上方 librime 核心沒有封裝 librime-octagram 該外掛，如有用到該功能，可用下面官方版本，記得下載含 plusins 字眼版本才含 librime-lua，但該版 librime-lua 版本舊了許多。
+  > 上方 librime 核心沒有封裝 librime-octagram 該外掛，如有用到該功能，可用下面官方版本，下載含 plusins 字眼版本才含 librime-lua，但該版 librime-lua 版本舊了許多。
 
   > https://github.com/rime/librime/releases
 
