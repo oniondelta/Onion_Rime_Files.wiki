@@ -7,11 +7,11 @@
 
 ## Mac 鼠鬚管
 
-最推薦自行編譯：
+推薦自行編譯：
 
 > 鼠鬚管官方編譯版本，在簡繁、中英、全形半形等預設選項切換時會顯示狀態，但自行設定之選項則無法顯示。自行編譯最新版，所有選項切換時都會顯示狀態。
 
-> 承上，還有下方說明外掛組件有無和版本新舊因素，最推薦自行編譯。
+> 承上，還有下方說明外掛組件有無和版本新舊因素，推薦自行編譯。
 
 > 鼠鬚管編譯方法請見：[鼠鬚管主程式編譯](https://github.com/oniondelta/Onion_Rime_Files/wiki/%E9%BC%A0%E9%AC%9A%E7%AE%A1%E4%B8%BB%E7%A8%8B%E5%BC%8F%E7%B7%A8%E8%AD%AF)
 
@@ -29,7 +29,7 @@
 
 - Rime 官方更新版 librime 核心：
 
-  > 上方 librime 核心沒有封裝 librime-octagram 該外掛，如有用到該功能，可用下面官方版本，但該版 librime-lua 版本舊了許多。
+  > 上方 librime 核心沒有封裝 librime-octagram 該外掛，如有用到該功能，可用下面官方版本，記得下載含 plusins 字眼版本才含 librime-lua，但該版 librime-lua 版本舊了許多。
 
   > https://github.com/rime/librime/releases
 
@@ -59,7 +59,7 @@
 
 - Rime 官方更新版 librime 核心：
 
-  > 上方 librime 核心沒有封裝 librime-octagram 該外掛，如有用到該功能，可用下面官方版本，但該版 librime-lua 版本舊了許多。
+  > 上方 librime 核心沒有封裝 librime-octagram 該外掛，如有用到該功能，可用下面官方版本，記得下載含 plusins 字眼版本才含 librime-lua，但該版 librime-lua 版本舊了許多。
 
   > https://github.com/rime/librime/releases
 
