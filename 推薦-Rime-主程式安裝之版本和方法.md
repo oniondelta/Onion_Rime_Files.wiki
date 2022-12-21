@@ -23,6 +23,8 @@
 
 - 下載 librime 含 librime-lua 新版之核心：
 
+  > 確保 librime-lua 版本為最新。
+
   > https://github.com/hchunhui/librime-lua/suites/9748346318/artifacts/467986280
 
   > 如上方變舊版可從該處找尋更新版：https://github.com/hchunhui/librime-lua/actions
