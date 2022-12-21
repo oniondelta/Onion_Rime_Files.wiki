@@ -9,9 +9,11 @@
 
 ### 推薦自行編譯：
 
-鼠鬚管官方編譯版本，在簡繁、中英等預設選項切換時會顯示狀態，但自行設定之選項則無法。自行編譯最新版，所有選項切換時都會顯示狀態。
+鼠鬚管官方編譯版本，在簡繁、中英等預設選項切換時會顯示狀態，但自行設定之選項則不顯示。
 
-承上，還有下方說明外掛組件是否齊全和版本新舊因素，推薦自行編譯。
+自行編譯最新版，所有選項切換時都會顯示狀態。
+
+還有下方說明外掛組件是否齊全和版本新舊因素，自行編譯其問題皆全解決。
 
 編譯方法請見：[鼠鬚管主程式編譯](https://github.com/oniondelta/Onion_Rime_Files/wiki/%E9%BC%A0%E9%AC%9A%E7%AE%A1%E4%B8%BB%E7%A8%8B%E5%BC%8F%E7%B7%A8%E8%AD%AF)
 
@@ -35,9 +37,9 @@
 
   - 含 librime-octagram 之核心：
 
-    > 從 Rime 官方下載更新版 librime 核心，
+    > 如有用到 librime-octagram 該功能插件，可從 Rime 官方下載更新版 librime 核心。
 
-    > 如有用到 librime-octagram 該功能插件，可用下面官方版本，下載含 plusins 字眼版本才含 librime-lua，但該版 librime-lua 版本舊了許多。
+    > 下載含 plusins 字眼版本才含外掛插件，但該版 librime-lua 版本舊了許多。
 
     > https://github.com/rime/librime/releases
 
@@ -71,9 +73,9 @@
 
   - 含 librime-octagram 之核心：
 
-    > 從 Rime 官方下載更新版 librime 核心，
+    > 如有用到 librime-octagram 該功能插件，可從 Rime 官方下載更新版 librime 核心。
 
-    > 如有用到 librime-octagram 該功能插件，可用下面官方版本，下載含 plusins 字眼版本才含 librime-lua，但該版 librime-lua 版本舊了許多。
+    > 下載含 plusins 字眼版本才含外掛插件，但該版 librime-lua 版本舊了許多。
 
     > https://github.com/rime/librime/releases
 
