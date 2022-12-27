@@ -1,5 +1,7 @@
 ## 【系列符號】
 
+注音 plus 和 mixin 版才有提示，純注音版沒有提示。
+
 嵌入《系列符號》，爬打 emoji 、一般符號、顏文字「集」（系列符號）
 
 ![圖片](https://user-images.githubusercontent.com/54584047/209662786-fc4af63f-db0b-46dc-9390-aa733402de97.png)
