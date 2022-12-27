@@ -202,7 +202,9 @@
 
     ↑〔簡化打法〕打外語，依序 日語、韓語、拉丁
 
- - ※ 〔簡化打法〕：詞庫有的詞，可在選單中找到，詞庫沒的詞，選字後可自動記憶。
+    #### 活用簡化打法
+
+    ※ 〔簡化打法〕：詞庫有的詞，可在選單中找到，詞庫沒的詞，選字後可自動記憶。
 
       ```
       詞語輸入，例：英語「auto」
@@ -216,28 +218,28 @@
       〔全碼2〕：「a」「空格」 「u」「空格」 「t」「空格」 「o」「空格」
       ```
 
- - ※ 可利用〔簡化打法〕規則，快速調出全大寫、開頭大寫後小寫、全小寫英文單字。
+    ※ 可利用〔簡化打法〕規則，快速調出全大寫、開頭大寫後小寫、全小寫英文單字。
 
-    `例：打「c」「o」「o」「l」〔次後綴〕 加上「 ; 」，「 COOL 」在第一選項。`
+      `例：打「c」「o」「o」「l」〔次後綴〕 加上「 ; 」，「 COOL 」在第一選項。`
 
-    `例：打「t」「h」「e」〔次後綴〕 加上「 / 」，「 the 」「 The 」在頭兩個選項。`
+      `例：打「t」「h」「e」〔次後綴〕 加上「 / 」，「 the 」「 The 」在頭兩個選項。`
 
-    > PS：簡化輸入時，一般英語單字初始的第一選項多為全小寫（品牌或特殊單字除外）。
+      > PS：簡化輸入時，一般英語單字初始的第一選項多為全小寫（品牌或特殊單字除外）。
 
-    > PS：欲輸入全小寫，也可用「 Shift 」+［ return / Enter ］，直接上屏！
+      > PS：欲輸入全小寫，也可用「 Shift 」+［ return / Enter ］，直接上屏！
 
-    ![圖片](https://user-images.githubusercontent.com/54584047/209626503-e61dd342-b0b0-4cbf-9577-dccc66ae0f16.png)
-    ![圖片](https://user-images.githubusercontent.com/54584047/209626518-c193f4d5-f583-4880-8e90-5f0de8a62fe8.png)
-    ![圖片](https://user-images.githubusercontent.com/54584047/209626530-df0ded07-c6a6-4eb0-8db2-fb0e88e7566b.png)
-    ![圖片](https://user-images.githubusercontent.com/54584047/209626542-3029fffe-4429-4e1f-8232-dbe39d455d16.png)
-    ![圖片](https://user-images.githubusercontent.com/54584047/209626552-e74e0916-c158-4dce-ae81-95d99f5da6e9.png)
+      ![圖片](https://user-images.githubusercontent.com/54584047/209626503-e61dd342-b0b0-4cbf-9577-dccc66ae0f16.png)
+      ![圖片](https://user-images.githubusercontent.com/54584047/209626518-c193f4d5-f583-4880-8e90-5f0de8a62fe8.png)
+      ![圖片](https://user-images.githubusercontent.com/54584047/209626530-df0ded07-c6a6-4eb0-8db2-fb0e88e7566b.png)
+      ![圖片](https://user-images.githubusercontent.com/54584047/209626542-3029fffe-4429-4e1f-8232-dbe39d455d16.png)
+      ![圖片](https://user-images.githubusercontent.com/54584047/209626552-e74e0916-c158-4dce-ae81-95d99f5da6e9.png)
 
-    ↑拉丁字母大小寫〔次後綴〕補碼
+      ↑拉丁字母大小寫〔次後綴〕補碼
 
-    ![圖片](https://user-images.githubusercontent.com/54584047/209626615-b69d2b62-a758-479a-a71f-a9c7523b98f5.png)
-    ![圖片](https://user-images.githubusercontent.com/54584047/209626625-f23b16c5-3e85-4c40-bd34-3edcf61197d2.png)
+      ![圖片](https://user-images.githubusercontent.com/54584047/209626615-b69d2b62-a758-479a-a71f-a9c7523b98f5.png)
+      ![圖片](https://user-images.githubusercontent.com/54584047/209626625-f23b16c5-3e85-4c40-bd34-3edcf61197d2.png)
 
-    ↑使用〔組合變音標記〕（左：全碼／右：簡化(須先記憶)
+      ↑使用〔組合變音標記〕（左：全碼／右：簡化(須先記憶)
 
 
 ### ＊ 只顯示〔全碼〕之情形
