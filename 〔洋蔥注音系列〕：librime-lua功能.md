@@ -1,0 +1,94 @@
+需使用編譯封裝含 librime-lua 的鼠鬚管或小狼毫。
+
+注音 plus 和 mixin 版才有以下功能，純注音版沒有。
+
+## 【網址和E-Mail】
+
+原生 Rime 架構也可達成該功能，使用 librime-lua 優化效果。
+
+ - 開頭打「http:」「https:」「ftp:」「mailto:」「file:」，前面變英文，後面也變成只能輸入英文和英文標點，方便網址等的輸入。
+
+ - 開頭打a～z，中間輸入「@」，前面變英文，後面也變成只能輸入英文和英文標點，方便 E-Mail 地址的輸入。
+
+## 【各種形式數字】
+
+許多筆電沒右邊〔數字鍵盤〕，使用 librime-lua 去方便輸入數字，且增加各種數字格式。
+
+ - ［ shift ］+［ return / Enter ］可直出前面輸入鍵位所對應的英文、數字、符號，可用來更快打數字。
+
+    > 例：打「 2 」「 0 」「 0 」「 1 」，會顯示〔ㄉㄢ|ㄢㄅ〕，不用理會，按［ shift ］+［ return / Enter ］，直出數字。
+
+    > 該項為原生 Rime 產生，非使用 librime-lua 去達成。
+
+ - 「 ' 」「 / 」加「 0-9（可含小數點）」，輸入各種格式數字。
+
+    ![圖片](https://user-images.githubusercontent.com/54584047/209668888-b3b178e7-7061-47b7-901e-e45048f0578c.png)
+    ![圖片](https://user-images.githubusercontent.com/54584047/209668903-cc247fe0-4f02-4ade-b669-ab207b1ba468.png)
+    ![圖片](https://user-images.githubusercontent.com/54584047/209668928-12e76b9b-e93a-4fdf-8b42-9b186817e699.png)
+    ![圖片](https://user-images.githubusercontent.com/54584047/209668948-8bf31747-a8c5-436c-9ee8-19ab8d7659b9.png)
+
+ - 「 ` 」加長串的「0-9」，可打出長串阿拉伯數字。
+
+    > 例：「 ` 」「 0 」「 9 」「 1 」「 1 」「 - 」「 2 」「 2 」「 2 」「 - 」「 0 」「 0 」「 0 」⇨ 0911-222-000。
+
+## 【時間日期】
+
+ - 「 ' 」「 / 」接「提示碼」，輸入各種變化。
+
+ - 「 ' 」「 / 」「 f 」，輸入目前日期。
+
+ - 「 ' 」「 / 」「 t 或 n 」，輸入目前時間。
+
+ - 「 ' 」「 / 」「數數數數 / 數數 / 數數」或「數數 / 數數」，輸入日期格式。
+
+ - 「 ' 」「 / 」「數數數數 - 數數 - 數數」或「數數 - 數數」，輸入日期格式。
+
+ - 輸入前兩項日期格式後，可查詢「西曆」→「農曆」或「農曆」→「西曆」。（公元1900-2100年）
+
+    > PS： 不限定只能在開頭打，該設定會產生「 ' 」的標點「、」後，無法接續「ㄥ」的問題，權衡方便性後選擇這樣的模式。
+
+    ![圖片](https://user-images.githubusercontent.com/54584047/209669567-f4f15136-8df1-4aa7-a832-ff070994cc4e.png)
+    ![圖片](https://user-images.githubusercontent.com/54584047/209669585-350258a3-235c-4f7e-9452-26ece0f811e6.png)
+
+    ![圖片](https://user-images.githubusercontent.com/54584047/209669606-f77eac7c-6a26-4e8f-95a1-2127ecd2bdef.png)
+    ![圖片](https://user-images.githubusercontent.com/54584047/209669621-4f81a29a-b53c-45a5-935b-fa6a31453055.png)
+    ![圖片](https://user-images.githubusercontent.com/54584047/209669637-e2ba4bfe-5c7e-401b-be50-9c25c2b8a775.png)
+
+    ![圖片](https://user-images.githubusercontent.com/54584047/209669647-77fc7c2e-1a86-4802-9ab4-a6008cfaf1f7.png)
+    ![圖片](https://user-images.githubusercontent.com/54584047/209669663-4c9404fd-cf43-4dda-95be-9d08332b9123.png)
+
+    ![圖片](https://user-images.githubusercontent.com/54584047/209669715-1fd792b3-845a-4cab-b5de-67db80645882.png)
+    ![圖片](https://user-images.githubusercontent.com/54584047/209669726-607e3c67-f552-4d2a-bc3d-8cbb407e82d4.png)
+    ![圖片](https://user-images.githubusercontent.com/54584047/209669735-cf18b1b0-c92e-45bb-8fe7-36dfb8c4801c.png)
+    ![圖片](https://user-images.githubusercontent.com/54584047/209669748-444d7156-df6b-46d5-a812-184af574fb33.png)
+
+## 【各種形式字母】
+
+ - 「 ' 」「 / 」「 ; 」接「 a-z 」，輸入各種形式全大寫字母。
+
+ - 「 ' 」「 / 」「 / 」接「 a-z 」，輸入各種形式全小寫字母。
+
+ - 「 ' 」「 / 」「 ' 」接「 a-z 」，輸入各種形式開頭大寫字母。
+
+    ![圖片](https://user-images.githubusercontent.com/54584047/209670382-3c74220f-2940-46be-b9a9-8e3ad7a48c2f.png)
+    ![圖片](https://user-images.githubusercontent.com/54584047/209670389-b6af9e14-08e6-43bf-a57d-710709e3ef2c.png)
+    ![圖片](https://user-images.githubusercontent.com/54584047/209670406-469383ba-112e-4552-a417-d60b648118be.png)
+    ![圖片](https://user-images.githubusercontent.com/54584047/209670425-24da6842-30d1-42c4-a051-b1b2bca78899.png)
+
+
+## 【Unicode內碼】
+
+ - 「 ' 」「 / 」「 e 」接「 0-9a-f 」，網頁百分號/URL編碼 （Percent/URL encoding）
+
+ - 「 ' 」「 / 」「 u 」接「 0-9a-f 」，Unicode 內碼（Hex）（一般 Unicode 編碼）
+
+ - 「 ' 」「 / 」「 x 」接「 0-9a-f 」，Unicode 內碼（Hex）（一般 Unicode 編碼）
+
+ - 「 ' 」「 / 」「 c 」接「 0-9 」，Unicode 內碼（Dec）
+
+ - 「 ' 」「 / 」「 o 」接「 0-7 」，Unicode 內碼（Oct）
+
+    ![圖片](https://user-images.githubusercontent.com/54584047/209670988-84b66197-7043-4021-bb93-278e0c823185.png)
+    ![圖片](https://user-images.githubusercontent.com/54584047/209671001-682a4810-e1ac-485c-ad57-160b8361a9b9.png)
+    ![圖片](https://user-images.githubusercontent.com/54584047/209671014-38aef707-d243-47a1-b83f-eefb089cbfae.png)
+
