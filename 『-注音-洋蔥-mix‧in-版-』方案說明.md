@@ -96,7 +96,7 @@
 
       > 上標〔 ⁶ 〕代表日語；上標〔 ⁷ 〕代表韓語；上標〔 ⸋ 〕代表「空格」拉丁。
 
-    #### 多國語言編碼參考
+    #### 多國語言編碼
 
     - 拉丁：[洋蔥西歐字母形碼介紹](https://github.com/oniondelta/Latin_Greek_Cyrillic_Rime_Files/blob/main/README_introduction.md)、[洋蔥西歐字母形碼範例說明](https://github.com/oniondelta/Latin_Greek_Cyrillic_Rime_Files/blob/main/README_explanation.md)
 
