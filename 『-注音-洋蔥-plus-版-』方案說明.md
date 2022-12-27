@@ -67,7 +67,7 @@ Windows 用戶請注意！使用該功能請置入文件中提供的 custom.yaml
 
         ![圖片](https://user-images.githubusercontent.com/54584047/209653690-bfdebc4a-e41f-4801-8c04-a770f681d7fe.png)
 
-### ＊ 《拉丁字母》啟始鍵「 4 」
+### ＊ 啟始鍵「 4 」《拉丁字母》
 
    - 《拉丁字母》含 拉丁（英文）、萬國音標、KK音標各種〔帶音調〕或〔變體〕字母。內建詞庫，可準確打出〔帶調‧拼音〕。
 
@@ -114,7 +114,7 @@ Windows 用戶請注意！使用該功能請置入文件中提供的 custom.yaml
      > 例：「 4 」「 s 」「 u 」「 e 」「 n 」，打出「 sūn 」。
 
 
-### ＊ 《日語》啟始鍵「 6 」
+### ＊ 啟始鍵「 6 」《日語》
 
    - 《日語》編碼以標準羅馬字輸入。
 
@@ -171,7 +171,7 @@ Windows 用戶請注意！使用該功能請置入文件中提供的 custom.yaml
      > PS：未來目標：字詞庫已經附加總數超過八十萬，比較 Google 日語有一百一十萬字詞條，網上其他日語碼表有一百三十萬字詞條，缺少許多漢字和假名混雜之詞彙，持續增修。
 
 
-### ＊ 《韓語》啟始鍵「 7 」
+### ＊ 啟始鍵「 7 」《韓語》
 
  - 《韓語》編碼 202203 改為〈韓文 HNC 羅馬字〉。[參考連結](https://github.com/oniondelta/Hangul_Rime_Files/blob/master/Hangul_HNC/README.md)
 
@@ -199,7 +199,7 @@ Windows 用戶請注意！使用該功能請置入文件中提供的 custom.yaml
      > 例：「 7 」「 d 」「 a 」「 i 」「 ; 」，調出 韓語「 대 」對映的漢字「 大 」。
 
 
-### ＊ 《西里爾(俄文)字母》啟始鍵「 6 」「 6 」
+### ＊ 啟始鍵「 6 」「 6 」《西里爾(俄文)字母》
 
  - 《西里爾(俄文)字母》編碼可參看：[洋蔥西歐字母形碼介紹](https://github.com/oniondelta/Latin_Greek_Cyrillic_Rime_Files/blob/main/README_introduction.md)
 
@@ -213,7 +213,7 @@ Windows 用戶請注意！使用該功能請置入文件中提供的 custom.yaml
      ![圖片](https://user-images.githubusercontent.com/54584047/209656837-0a226dee-3efa-4e1d-bd15-6e64f94a09e6.png)
 
 
-### ＊ 《希臘字母》啟始鍵「 7 」「 7 」
+### ＊ 啟始鍵「 7 」「 7 」《希臘字母》
 
  - 《希臘字母》編碼可參看：[洋蔥西歐字母形碼介紹](https://github.com/oniondelta/Latin_Greek_Cyrillic_Rime_Files/blob/main/README_introduction.md)
 
@@ -222,7 +222,7 @@ Windows 用戶請注意！使用該功能請置入文件中提供的 custom.yaml
  - 後綴「 ; 」調出大寫字母。
 
 
-### ＊ 《英數全形》啟始鍵「 ] 」「 [ 」
+### ＊ 啟始鍵「 ] 」「 [ 」《英數全形》
 
  - 編碼同拉丁字母。
 
