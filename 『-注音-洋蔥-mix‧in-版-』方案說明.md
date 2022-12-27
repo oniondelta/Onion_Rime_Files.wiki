@@ -8,7 +8,7 @@
 
 ![圖片](https://user-images.githubusercontent.com/54584047/209621176-2ef5fe23-5a80-407e-a079-59d6753d9abb.png)
 
-## 【特點說明】
+## 【說明】
 
 《注音》與《英》《日》《韓》混在一起打！
 
