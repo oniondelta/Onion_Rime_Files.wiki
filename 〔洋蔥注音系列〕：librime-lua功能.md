@@ -10,26 +10,6 @@
 
  - 開頭打a～z，中間輸入「@」，前面變英文，後面也變成只能輸入英文和英文標點，方便 E-Mail 地址的輸入。
 
-## 【各種形式數字】
-
-許多筆電沒右邊〔數字鍵盤〕，使用 librime-lua 去方便輸入數字，且增加各種數字格式。
-
- - ［ shift ］+［ return / Enter ］可直出前面輸入鍵位所對應的英文、數字、符號，可用來更快打數字。
-
-    > 例：打「 2 」「 0 」「 0 」「 1 」，會顯示〔ㄉㄢ|ㄢㄅ〕，不用理會，按［ shift ］+［ return / Enter ］，直出數字。
-
-    > 該項為原生 Rime 產生，非使用 librime-lua 去達成。
-
- - 「 ' 」「 / 」加「 0-9（可含小數點）」，輸入各種格式數字。
-
-    ![圖片](https://user-images.githubusercontent.com/54584047/209668888-b3b178e7-7061-47b7-901e-e45048f0578c.png)
-    ![圖片](https://user-images.githubusercontent.com/54584047/209668903-cc247fe0-4f02-4ade-b669-ab207b1ba468.png)
-    ![圖片](https://user-images.githubusercontent.com/54584047/209668928-12e76b9b-e93a-4fdf-8b42-9b186817e699.png)
-    ![圖片](https://user-images.githubusercontent.com/54584047/209668948-8bf31747-a8c5-436c-9ee8-19ab8d7659b9.png)
-
- - 「 ` 」加長串的「0-9」，可打出長串阿拉伯數字。
-
-    > 例：「 ` 」「 0 」「 9 」「 1 」「 1 」「 - 」「 2 」「 2 」「 2 」「 - 」「 0 」「 0 」「 0 」⇨ 0911-222-000。
 
 ## 【時間日期】
 
@@ -61,6 +41,28 @@
     ![圖片](https://user-images.githubusercontent.com/54584047/209669726-607e3c67-f552-4d2a-bc3d-8cbb407e82d4.png)
     ![圖片](https://user-images.githubusercontent.com/54584047/209669735-cf18b1b0-c92e-45bb-8fe7-36dfb8c4801c.png)
     ![圖片](https://user-images.githubusercontent.com/54584047/209669748-444d7156-df6b-46d5-a812-184af574fb33.png)
+
+
+## 【各種形式數字】
+
+許多筆電沒右邊〔數字鍵盤〕，使用 librime-lua 去方便輸入數字，且增加各種數字格式。
+
+ - ［ shift ］+［ return / Enter ］可直出前面輸入鍵位所對應的英文、數字、符號，可用來更快打數字。
+
+    > 例：打「 2 」「 0 」「 0 」「 1 」，會顯示〔ㄉㄢ|ㄢㄅ〕，不用理會，按［ shift ］+［ return / Enter ］，直出數字。
+
+    > 該項為原生 Rime 產生，非使用 librime-lua 去達成。
+
+ - 「 ' 」「 / 」加「 0-9（可含小數點）」，輸入各種格式數字。
+
+    ![圖片](https://user-images.githubusercontent.com/54584047/209668888-b3b178e7-7061-47b7-901e-e45048f0578c.png)
+    ![圖片](https://user-images.githubusercontent.com/54584047/209668903-cc247fe0-4f02-4ade-b669-ab207b1ba468.png)
+    ![圖片](https://user-images.githubusercontent.com/54584047/209668928-12e76b9b-e93a-4fdf-8b42-9b186817e699.png)
+    ![圖片](https://user-images.githubusercontent.com/54584047/209668948-8bf31747-a8c5-436c-9ee8-19ab8d7659b9.png)
+
+ - 「 ` 」加長串的「0-9」，可打出長串阿拉伯數字。
+
+    > 例：「 ` 」「 0 」「 9 」「 1 」「 1 」「 - 」「 2 」「 2 」「 2 」「 - 」「 0 」「 0 」「 0 」⇨ 0911-222-000。
 
 ## 【各種形式字母】
 
