@@ -20,7 +20,7 @@
 
  - 多國語言編碼請參考：
 
-     - 拉丁、希臘、西里爾 字母：http://deltazone.pixnet.net/blog/post/257821192
+     - 拉丁、希臘、西里爾字母：[洋蔥西歐字母形碼介紹](https://github.com/oniondelta/Latin_Greek_Cyrillic_Rime_Files/blob/main/README_introduction.md)、[洋蔥西歐字母形碼範例說明](https://github.com/oniondelta/Latin_Greek_Cyrillic_Rime_Files/blob/main/README_explanation.md)
 
      - 韓文：https://github.com/oniondelta/Hangul_Rime_Files/blob/master/Hangul_HNC/README.md
 
