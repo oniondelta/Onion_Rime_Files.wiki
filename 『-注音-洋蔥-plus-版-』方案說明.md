@@ -22,13 +22,13 @@
 
      - 拉丁、希臘、西里爾字母：[洋蔥西歐字母形碼介紹](https://github.com/oniondelta/Latin_Greek_Cyrillic_Rime_Files/blob/main/README_introduction.md)、[洋蔥西歐字母形碼範例說明](https://github.com/oniondelta/Latin_Greek_Cyrillic_Rime_Files/blob/main/README_explanation.md)
 
-     - 韓文：https://github.com/oniondelta/Hangul_Rime_Files/blob/master/Hangul_HNC/README.md
+     - 韓文：[韓文 HNC 鍵位](https://github.com/oniondelta/Hangul_Rime_Files/blob/master/Hangul_HNC/README.md)
 
      - 日文：一般日語標準羅馬字輸入。
 
 ### ＊ 啟始鍵「 3 」《英文字典》
 
-Windows 用戶請注意！使用該功能請置入文件中提供的 custom.yaml 檔，避免程式崩潰，請見「下載頁面」說明！
+Windows 用戶請注意！使用該功能請置入文件中提供的 custom.yaml 檔，避免程式崩潰，請見[說明](https://github.com/oniondelta/Onion_Rime_Files/wiki/%E6%B4%8B%E8%94%A5%E7%89%88%E9%9B%BB%E8%85%A6-Rime-%E6%96%B9%E6%A1%88%E5%AE%89%E8%A3%9D%E8%88%87%E4%BF%AE%E6%94%B9#%E5%9C%A8-windows-%E4%B8%8A%E4%BD%BF%E7%94%A8%E6%B4%8B%E8%94%A5%E6%B3%A8%E9%9F%B3-plus-%E7%89%88%E5%92%8C-mixin-%E7%89%88%E8%AB%8B%E6%B3%A8%E6%84%8F)！
 
    - 提示碼 ( comment ) 作為英漢字典（英翻中注釋）。
    - 方便輸入〔英文單字〕，輸入〔英文單字〕開頭字母就可爬找。
@@ -173,7 +173,7 @@ Windows 用戶請注意！使用該功能請置入文件中提供的 custom.yaml
 
 ### ＊ 啟始鍵「 7 」《韓語》
 
- - 《韓語》編碼 202203 改為〈韓文 HNC 羅馬字〉。[參考連結](https://github.com/oniondelta/Hangul_Rime_Files/blob/master/Hangul_HNC/README.md)
+ - 《韓語》編碼 202203 改為〈韓文 HNC 羅馬字〉。[韓文 HNC 鍵位](https://github.com/oniondelta/Hangul_Rime_Files/blob/master/Hangul_HNC/README.md)
 
  - 一般韓語啟始鍵後直接輸入即可。
 
