@@ -173,7 +173,7 @@ Windows 用戶請注意！使用該功能請置入文件中提供的 custom.yaml
 
 ### ＊ 啟始鍵「 7 」《韓語》
 
- - 《韓語》編碼 202203 改為〈韓文 HNC 羅馬字〉。[韓文 HNC 鍵位](https://github.com/oniondelta/Hangul_Rime_Files/blob/master/Hangul_HNC/README.md)
+ - 《韓語》編碼為[韓文 HNC 鍵位](https://github.com/oniondelta/Hangul_Rime_Files/blob/master/Hangul_HNC/README.md)
 
  - 一般韓語啟始鍵後直接輸入即可。
 
