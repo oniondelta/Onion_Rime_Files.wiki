@@ -22,6 +22,8 @@
 
     #### 《日語》全碼
 
+    - ※ 
+
       `「字碼」+「 , 」+「 6 ( ˊ 二聲)」⇨ 《日語平假名》`
 
       `「字碼」+「 . 」+「 6 ( ˊ 二聲)」⇨ 《日語片假名》`
@@ -38,13 +40,13 @@
 
     #### 《韓語》全碼
 
+    - ※ 
+
       `「字碼」+「 7 ( ˙ 輕聲)」⇨ 《韓語諺文》`
 
       `「字碼」+「 / 」+「 7 ( ˙ 輕聲)」⇨ 《韓語現代基礎單音字母》`
 
       `「字碼」+「 / 」+「 / 」+「 7 ( ˙ 輕聲)」⇨ 《韓語其他諺文單音字母》(該字母可能會彼此合併)`
-
-      > 《韓語》編碼為[韓文 HNC 鍵位](https://github.com/oniondelta/Hangul_Rime_Files/blob/master/Hangul_HNC/README.md)
 
       > 例：d a i 7 ⇨ 대     b i 7 ⇨ 비
 
@@ -60,13 +62,17 @@
 
       > 「 / 」「 / 」為〈其他單音字母〉〔次後綴〕(可能會彼此合併)
 
+      > 《韓語》編碼為[韓文 HNC 鍵位](https://github.com/oniondelta/Hangul_Rime_Files/blob/master/Hangul_HNC/README.md)
+
     #### 《拉丁字母》全碼
 
-    `「字碼」+「 / 」+「 空格( ˉ 一聲)」⇨ 《拉丁字母小寫》(或無法分辨大小寫之字母)`
+    - ※ 
 
-    `「字碼」+「 ; 」+「 空格( ˉ 一聲)」⇨ 《拉丁字母大寫》`
+      `「字碼」+「 / 」+「 空格( ˉ 一聲)」⇨ 《拉丁字母小寫》(或無法分辨大小寫之字母)`
 
-    `「字碼」+「 ; 」+「 ; 」+「 空格( ˉ 一聲)」⇨ 《拉丁字母組合變音標記》`
+      `「字碼」+「 ; 」+「 空格( ˉ 一聲)」⇨ 《拉丁字母大寫》`
+
+      `「字碼」+「 ; 」+「 ; 」+「 空格( ˉ 一聲)」⇨ 《拉丁字母組合變音標記》`
 
       > 例：a h e / 空格 ⇨ æ      a / 空格 ⇨ a
 
@@ -82,21 +88,21 @@
 
       > 「 ; 」「 ; 」為〈組合變音標記〉〔次後綴〕
 
-    ![圖片](https://user-images.githubusercontent.com/54584047/209621409-12c41070-f81c-47e3-af6b-7261c363141a.png)
-    ![圖片](https://user-images.githubusercontent.com/54584047/209621420-e4e3ae57-b616-419d-92ca-ba03d9468690.png)
-    ![圖片](https://user-images.githubusercontent.com/54584047/209621432-7eaa3e9a-99c8-4fd3-8345-179a44126ac6.png)
+      ![圖片](https://user-images.githubusercontent.com/54584047/209621409-12c41070-f81c-47e3-af6b-7261c363141a.png)
+      ![圖片](https://user-images.githubusercontent.com/54584047/209621420-e4e3ae57-b616-419d-92ca-ba03d9468690.png)
+      ![圖片](https://user-images.githubusercontent.com/54584047/209621432-7eaa3e9a-99c8-4fd3-8345-179a44126ac6.png)
 
-    ↑〔全碼〕打外語，依序日語、韓語、拉丁
+      ↑〔全碼〕打外語，依序日語、韓語、拉丁
 
       > 上標〔 ⁶ 〕代表日語；上標〔 ⁷ 〕代表韓語；上標〔 ⸋ 〕代表「空格」拉丁。
 
-      > 多國語言編碼請參考：
+    #### 多國語言編碼參考
 
-      > 拉丁字母：[洋蔥西歐字母形碼介紹](https://github.com/oniondelta/Latin_Greek_Cyrillic_Rime_Files/blob/main/README_introduction.md)、[洋蔥西歐字母形碼範例說明](https://github.com/oniondelta/Latin_Greek_Cyrillic_Rime_Files/blob/main/README_explanation.md)
+    - 拉丁字母：[洋蔥西歐字母形碼介紹](https://github.com/oniondelta/Latin_Greek_Cyrillic_Rime_Files/blob/main/README_introduction.md)、[洋蔥西歐字母形碼範例說明](https://github.com/oniondelta/Latin_Greek_Cyrillic_Rime_Files/blob/main/README_explanation.md)
 
-      > 韓文：[韓文 HNC 鍵位](https://github.com/oniondelta/Hangul_Rime_Files/blob/master/Hangul_HNC/README.md)
+    - 韓文：[韓文 HNC 鍵位](https://github.com/oniondelta/Hangul_Rime_Files/blob/master/Hangul_HNC/README.md)
 
-      > 日文：一般日語標準羅馬字輸入。
+    - 日文：一般日語標準羅馬字輸入。
 
 ### ＊ 外語〔簡化打法〕
 
@@ -111,6 +117,8 @@
  - ※ 《韓語》〔單音字母〕、《拉丁字母》〔組合變音標記〕只可省略〔語言補碼〕，不能省略〔次後綴〕。
 
     #### 《日語》簡化
+
+    - 〈平假名〉可不打〔次後綴〕，只打〔語言補碼〕，但視為〔全碼〕
 
       ```
       例：" ら "
@@ -129,9 +137,9 @@
 
     #### 《韓語》簡化
 
-    ※ 一般韓文諺文單字無〔次後綴〕。
+    - 一般韓文諺文單字無〔次後綴〕。
 
-    ※ 韓文單音〔次後綴〕為「/」和「/」「/」，但不得省略。
+    - 韓文單音〔次後綴〕為「/」和「/」「/」，但不得省略。
 
       ```
       例：" 대 "
@@ -152,6 +160,8 @@
       ```
 
     #### 《拉丁字母》簡化
+
+    - 〈小寫〉可不打〔次後綴〕，只打〔語言補碼〕，但視為〔全碼〕
 
       ```
       例：" q "
@@ -174,15 +184,15 @@
       〔全碼〕：「o」「 ; 」「 ; 」「空格」。
       ```
 
-    ![圖片](https://user-images.githubusercontent.com/54584047/209625620-6875e675-1a2d-4565-9de9-1a3c91df0bed.png)
-    ![圖片](https://user-images.githubusercontent.com/54584047/209625674-91ce619a-0032-462f-b314-52a9e1747083.png)
-    ![圖片](https://user-images.githubusercontent.com/54584047/209625724-494c8039-76da-4d99-ae4c-22b08d301831.png)
+      ![圖片](https://user-images.githubusercontent.com/54584047/209625620-6875e675-1a2d-4565-9de9-1a3c91df0bed.png)
+      ![圖片](https://user-images.githubusercontent.com/54584047/209625674-91ce619a-0032-462f-b314-52a9e1747083.png)
+      ![圖片](https://user-images.githubusercontent.com/54584047/209625724-494c8039-76da-4d99-ae4c-22b08d301831.png)
 
-    ↑〔簡化打法〕打外語，依序 日語、韓語、拉丁
+      ↑〔簡化打法〕打外語，依序 日語、韓語、拉丁
 
     #### 活用簡化打法
 
-    ※ 〔簡化打法〕：詞庫有的詞，可在選單中找到，詞庫沒的詞，選字後可自動記憶。
+    - 〔簡化打法〕：詞庫有的詞，可在選單中找到，詞庫沒的詞，選字後可自動記憶。
 
       ```
       詞語輸入，例：英語「auto」
@@ -192,7 +202,7 @@
       〔全碼2〕：「a」「空格」 「u」「空格」 「t」「空格」 「o」「空格」
       ```
 
-    ※ 可利用〔簡化打法〕規則，快速調出全大寫、開頭大寫後小寫、全小寫英文單字。
+    - 可利用〔簡化打法〕規則，快速調出全大寫、開頭大寫後小寫、全小寫英文單字。
 
       `例：打「c」「o」「o」「l」〔次後綴〕 加上「 ; 」，「 COOL 」在第一選項。`
 
@@ -231,9 +241,10 @@
 
  - ［ shift ］+［ return / Enter ］可直出前面輸入鍵位所對應的英文、數字、符號，可用來更快打英文、數字、半形符號，但為小寫。
 
- - 以下可省略〔語言補碼〕，為〔簡化打法〕。
 
     #### 《日語》標點符號
+
+    - 可省略〔語言補碼〕，為〔簡化打法〕
 
       「 - 」「 6 」⇨「ー」（另編「e」「v」「6」）
 
@@ -241,13 +252,15 @@
 
       「 , 」「 , 」「 6 」⇨「〜」（另編「s」「v」「6」）
 
-      以下編碼單碼與〈平片假名〉〔次後綴〕同，增加分號區別
+    - 以下編碼單碼與〈平片假名〉〔次後綴〕同，增加分號區別
 
       「 , 」「 ; 」「 6 」⇨「、」（另編「v」「v」「6」）
 
       「 . 」「 ; 」「 6 」⇨「。」（另編「o」「v」「6」）
 
     #### 《拉丁字母》標點符號
+
+    - 可省略〔語言補碼〕，為〔簡化打法〕
 
       「 - 」「 空白 」、「 . 」「 空白 」、「 , 」「 空白 」⇨ 分別打出該標點
 
@@ -269,7 +282,7 @@
 
       「 / 」「 . 」「 空白 」⇨「 ! 」
 
-      以下編碼單碼與〈小寫〉〔次後綴〕同，增加分號區別
+    - 以下編碼單碼與〈小寫〉〔次後綴〕同，增加分號區別
 
       「 / 」「 ; 」「 空白 」⇨「 / 」
 
