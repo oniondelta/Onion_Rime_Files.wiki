@@ -334,7 +334,6 @@
 
     ```
     import_tables:
-  
       - phrases.en_o_w  #英文品牌名稱等其他
       - phrases.la_py_w  #漢語拼音詞庫
       - phrases.en_l_w  #英文小寫詞庫
