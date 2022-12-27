@@ -1,17 +1,18 @@
-【圖示範例】
+## 【圖示範例】
 
-![圖片](https://user-images.githubusercontent.com/54584047/209609827-a7b3cd83-aad7-44e3-bc1a-54cde77ebd08.png)
+![image](https://raw.githubusercontent.com/oniondelta/Onion_Rime_Files/main/img/demo_bpmf_pure.gif)
 
 ---
-【前言】
+
+## 【前言】
 
 『注音 洋蔥 純注音版』為精簡方案，許多功能無設置，詞庫不大，輕量易安裝，供熟悉試用 Rime 輸入方式。
 
 Rime 架構不同一般電腦注音，無法調成一模一樣！不適合打長長一句在上屏！
 
-如適應，推薦[『注音 洋蔥 plus 版』](https://deltazone.pixnet.net/blog/post/343650692)，中文詞庫多了 40 萬條目，增加許多功能！
+如適應，推薦『注音 洋蔥 plus 版』，中文詞庫多了 40 萬條目，增加許多功能！
 
-常用日文、韓文、英文…等外語者，推薦[『注音 洋蔥 mix‧in 版』](https://deltazone.pixnet.net/blog/post/347368709)！
+常用日文、韓文、英文…等外語者，推薦『注音 洋蔥 mix‧in 版』！
 
 這邊使用出字正常，出問題多是設定檔案放錯位置、軟體問題、拿封裝舊核心 librime 的輸入法。
 
@@ -23,7 +24,7 @@ Linux 上除個別網友自行封裝，ibus-rime、fcitx-rime 核心都缺失掛
 
 ---
 
-【特點】
+## 【特點】
 
 ＊特點1（手機Google注音－簡化輸入）：
 
@@ -51,8 +52,7 @@ PS：此項簡化不是為了輸入而設，是為了防止空碼所造成之問
 
 ---
 
-
-【輸入使用說明】
+## 【輸入使用說明】
 
 ＊注意1：
 
