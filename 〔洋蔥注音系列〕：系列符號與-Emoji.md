@@ -6,9 +6,9 @@
 
 嵌入《系列符號》，爬打 emoji 、一般符號、顏文字「集」（系列符號）
 
-![圖片](https://user-images.githubusercontent.com/54584047/209662786-fc4af63f-db0b-46dc-9390-aa733402de97.png)
+單按「 \` 」，出現許多〔分類〕，用這些〔分類〕的〔首字母輸入〕，調出該系列 emoji 和 一般符號。
 
- > 單按「 \` 」，出現許多〔分類〕，用這些〔分類〕的〔首字母輸入〕，調出該系列 emoji 和 一般符號。
+![圖片](https://user-images.githubusercontent.com/54584047/209662786-fc4af63f-db0b-46dc-9390-aa733402de97.png)
  
 
 ### ＊ 「 \`」「首字母輸入」
