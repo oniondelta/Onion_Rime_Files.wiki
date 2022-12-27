@@ -74,6 +74,7 @@
 
     ![圖片](https://user-images.githubusercontent.com/54584047/209670382-3c74220f-2940-46be-b9a9-8e3ad7a48c2f.png)
     ![圖片](https://user-images.githubusercontent.com/54584047/209670389-b6af9e14-08e6-43bf-a57d-710709e3ef2c.png)
+
     ![圖片](https://user-images.githubusercontent.com/54584047/209670406-469383ba-112e-4552-a417-d60b648118be.png)
     ![圖片](https://user-images.githubusercontent.com/54584047/209670425-24da6842-30d1-42c4-a051-b1b2bca78899.png)
 
@@ -91,9 +92,11 @@
  - 「 ' 」「 / 」「 o 」接「 0-7 」，Unicode 內碼（Oct）
 
     ![圖片](https://user-images.githubusercontent.com/54584047/209672723-4aaff326-66ac-4da9-9812-f997ef4bb341.png)
+    ![圖片](https://user-images.githubusercontent.com/54584047/209674014-22866504-9921-46a4-be37-9644aed876b1.png)
 
     ![圖片](https://user-images.githubusercontent.com/54584047/209672883-e5105b3f-1be4-4887-82e9-4069e187bf0d.png)
-    ![圖片](https://user-images.githubusercontent.com/54584047/209670988-84b66197-7043-4021-bb93-278e0c823185.png)
-    ![圖片](https://user-images.githubusercontent.com/54584047/209671001-682a4810-e1ac-485c-ad57-160b8361a9b9.png)
-    ![圖片](https://user-images.githubusercontent.com/54584047/209671014-38aef707-d243-47a1-b83f-eefb089cbfae.png)
+    ![圖片](https://user-images.githubusercontent.com/54584047/209673451-ce881b8d-0858-425d-8f63-ffddda446477.png)
+
+    ![圖片](https://user-images.githubusercontent.com/54584047/209673624-a48ad4bc-968a-4508-8acb-3a6e4714d4ab.png)
+    ![圖片](https://user-images.githubusercontent.com/54584047/209673731-30134332-b7ef-4a49-bcf7-870833dcda6a.png)
 
