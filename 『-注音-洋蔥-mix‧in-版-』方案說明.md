@@ -64,7 +64,7 @@
 
       > 《韓語》編碼為[韓文 HNC 鍵位](https://github.com/oniondelta/Hangul_Rime_Files/blob/master/Hangul_HNC/README.md)
 
-    #### 《拉丁字母》全碼
+    #### 《拉丁》全碼
 
     - ※ 
 
@@ -98,7 +98,7 @@
 
     #### 多國語言編碼參考
 
-    - 拉丁字母：[洋蔥西歐字母形碼介紹](https://github.com/oniondelta/Latin_Greek_Cyrillic_Rime_Files/blob/main/README_introduction.md)、[洋蔥西歐字母形碼範例說明](https://github.com/oniondelta/Latin_Greek_Cyrillic_Rime_Files/blob/main/README_explanation.md)
+    - 拉丁：[洋蔥西歐字母形碼介紹](https://github.com/oniondelta/Latin_Greek_Cyrillic_Rime_Files/blob/main/README_introduction.md)、[洋蔥西歐字母形碼範例說明](https://github.com/oniondelta/Latin_Greek_Cyrillic_Rime_Files/blob/main/README_explanation.md)
 
     - 韓文：[韓文 HNC 鍵位](https://github.com/oniondelta/Hangul_Rime_Files/blob/master/Hangul_HNC/README.md)
 
@@ -159,7 +159,7 @@
       〔全碼〕：「b」「h」「/」「/」「7」。
       ```
 
-    #### 《拉丁字母》簡化
+    #### 《拉丁》簡化
 
     - 〈小寫〉可不打〔次後綴〕，只打〔語言補碼〕，但視為〔全碼〕
 
@@ -258,7 +258,7 @@
 
       「 . 」「 ; 」「 6 」⇨「。」（另編「o」「v」「6」）
 
-    #### 《拉丁字母》標點符號
+    #### 《拉丁》標點符號
 
     - 可省略〔語言補碼〕，為〔簡化打法〕
 
