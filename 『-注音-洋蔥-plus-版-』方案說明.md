@@ -175,8 +175,6 @@ Windows 用戶請注意！使用該功能請置入文件中提供的 custom.yaml
 
  - 《韓語》編碼為[韓文 HNC 鍵位](https://github.com/oniondelta/Hangul_Rime_Files/blob/master/Hangul_HNC/README.md)
 
- - 一般韓語啟始鍵後直接輸入即可。
-
  - 後綴「 / 」，調出《韓語》諺文基礎字母。
 
  - 後綴「 / 」「 / 」，調出《韓語》諺文舊基礎字母。（會相互合併成一字之字母）
