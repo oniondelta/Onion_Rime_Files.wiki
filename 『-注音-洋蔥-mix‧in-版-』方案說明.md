@@ -44,7 +44,7 @@
 
       `「字碼」+「 / 」+「 / 」+「 7 ( ˙ 輕聲)」⇨ 《韓語其他諺文單音字母》(該字母可能會彼此合併)`
 
-      > 20220322 更新改用〈韓文 HNC 羅馬字〉鍵位，[參考連結](https://github.com/oniondelta/Hangul_Rime_Files/blob/master/Hangul_HNC/README.md)
+      > 《韓語》編碼為[韓文 HNC 鍵位](https://github.com/oniondelta/Hangul_Rime_Files/blob/master/Hangul_HNC/README.md)
 
       > 例：d a i 7 ⇨ 대     b i 7 ⇨ 비
 
