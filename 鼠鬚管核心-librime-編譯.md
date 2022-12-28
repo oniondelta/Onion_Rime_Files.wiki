@@ -2,7 +2,7 @@
 
 * 下載安裝 Xcode
 
-  https://itunes.apple.com/tw/app/xcode/id497799835?mt=12
+  > https://itunes.apple.com/tw/app/xcode/id497799835?mt=12
 
 * 安裝 Xcode Command Line Tools
 
