@@ -73,7 +73,7 @@
 
 * 編譯後 librime 檔案位置
 
-  `/Users/〔使用者名稱〕/librime/build/lib/Release/librime.1.7.3.dylib`
+  > `/Users/〔使用者名稱〕/librime/build/lib/Release/librime.1.7.3.dylib`
 
 
 ## 替換更新 librime 核心
