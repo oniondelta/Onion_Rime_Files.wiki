@@ -50,11 +50,11 @@
 
 - 進入「電腦RIME方案」選取欲使用方案（設定檔）資料夾。
 
-- 把內含文件通通放入『 用戶設定 (Rime) 』資料夾。
+- 把內含文件通通放入『 用戶設定 (Rime) 』資料夾：
 
-  `※ MAC路徑：~/Library/Rime/`
+  > ※ MAC路徑：`~/Library/Rime/`
 
-  `※ Windows路徑：C:\Users\使用者名稱\AppData\Roaming\Rime`
+  > ※ Windows路徑：`C:\Users\使用者名稱\AppData\Roaming\Rime`
 
 - 如方案含 opencc 資料夾，整個放入，如 rime 資料夾內已有 opencc 資料夾，移動裡面文件。
 
