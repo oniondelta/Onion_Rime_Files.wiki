@@ -72,3 +72,4 @@ opencc 掛載《 emoji 》（單一符號）
     ![圖片](https://user-images.githubusercontent.com/54584047/209662565-8c6f3fc6-28ff-4541-bc40-a2b64084db2f.png)
 
     > 例：打「笑」，選單中會出現😄️（笑）相關的 emoji。
+
