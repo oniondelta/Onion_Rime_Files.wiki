@@ -1,6 +1,6 @@
 文件檔案中已清空字碼表，不能直接使用！
 
-『 洋蔥版 形碼 mixin 版 』用到最新 librime-lua 200 函數，需自行編譯 Rime 主程式！
+『 洋蔥版 形碼 mixin 版 』用到最新 librime-lua 200 函數，需自行編譯 Rime＋最新 librime-lua 主程式，才不會報錯！
 
 
 ## 【圖示範例】
