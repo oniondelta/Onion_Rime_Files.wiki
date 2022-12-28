@@ -313,7 +313,7 @@
 
     洋蔥 mix‧in 方案內嵌拉丁字母編碼（原創自製），只要用到拉丁字母之語言（英文、法文、德文、西班牙文、捷克文、越南文、台羅文……等）都可與注音同時混打（不用切換輸入法）。但輸入英文外的其他拉丁相關語言需不斷選字，待電腦記憶。可新增該語言的「詞庫檔」去 mapping 打出來的字（方案已嵌入英文詞庫檔，故英語輸入較精準），就可減少選字問題。該外語「詞庫檔」可掛接於 bo_mixin.extended.dict.yaml 中「 import_tables: 」之下。小狼毫（Win）掛載太多詞條，會發生無法完成「部署」情況，此時可「#」把不常用詞庫遮屏。以下為預設拉丁語系詞庫：
 
-    ```
+    ```yaml
     import_tables:
       - phrases.en_o_w  #英文品牌名稱等其他
       - phrases.la_py_w  #漢語拼音詞庫
@@ -427,7 +427,7 @@
 
  - [ 3 ] ：調出 easy 英文（英翻中）
 
-    > Windows 用戶請注意！使用該功能請置入這邊提供的 custom.yaml 檔，避免程式崩潰，請見[說明](https://github.com/oniondelta/Onion_Rime_Files/wiki/%E6%B4%8B%E8%94%A5%E7%89%88%E9%9B%BB%E8%85%A6-Rime-%E6%96%B9%E6%A1%88%E5%AE%89%E8%A3%9D%E8%88%87%E4%BF%AE%E6%94%B9#%E5%9C%A8-windows-%E4%B8%8A%E4%BD%BF%E7%94%A8%E6%B4%8B%E8%94%A5%E6%B3%A8%E9%9F%B3-plus-%E7%89%88%E5%92%8C-mixin-%E7%89%88%E8%AB%8B%E6%B3%A8%E6%84%8F)！）
+    > Windows 用戶請注意！使用該功能請置入這邊提供的 custom.yaml 檔，避免程式崩潰，請見[說明](https://github.com/oniondelta/Onion_Rime_Files/wiki/%E6%B4%8B%E8%94%A5%E7%89%88%E9%9B%BB%E8%85%A6-Rime-%E6%96%B9%E6%A1%88%E5%AE%89%E8%A3%9D%E8%88%87%E4%BF%AE%E6%94%B9#%E5%9C%A8-windows-%E4%B8%8A%E4%BD%BF%E7%94%A8%E6%B4%8B%E8%94%A5%E6%B3%A8%E9%9F%B3-plus-%E7%89%88%E5%92%8C-mixin-%E7%89%88%E8%AB%8B%E6%B3%A8%E6%84%8F)！
 
  - [ 4 ] ：調出 純日語（如同一般日語輸入法，可用假名拼寫漢字）
 
