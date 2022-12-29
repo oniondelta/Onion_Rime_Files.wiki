@@ -60,9 +60,7 @@ Windows 用戶請注意！使用該功能請置入文件中提供的 custom.yaml
 
       - Windows 整頁提示碼太多程式會崩潰，故精簡注釋，如下圖。
 
-
-        <img src="https://user-images.githubusercontent.com/54584047/209653551-4ee0a085-2001-449e-abc3-32a2fe7af35f.png" alt="Cover" width="80%"/>
-
+        <img src="https://user-images.githubusercontent.com/54584047/209653551-4ee0a085-2001-449e-abc3-32a2fe7af35f.png" alt="Cover" width="50%"/>
 
         ↑上圖為舊版
 
@@ -70,7 +68,7 @@ Windows 用戶請注意！使用該功能請置入文件中提供的 custom.yaml
 
         如多行分段造成選字色塊跑掉，可設 squirrel.custom.yaml 中的 style/line_spacing: 1 ，或調整字型
 
-        ![圖片](https://user-images.githubusercontent.com/54584047/209653690-bfdebc4a-e41f-4801-8c04-a770f681d7fe.png)
+        <img src="https://user-images.githubusercontent.com/54584047/209653690-bfdebc4a-e41f-4801-8c04-a770f681d7fe.png" alt="Cover" width="30%"/>
 
 ### ＊ 啟始鍵「 4 」《拉丁》
 
