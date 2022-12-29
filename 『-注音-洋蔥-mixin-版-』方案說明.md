@@ -82,9 +82,9 @@
 
       > 「 ; 」「 ; 」為〈組合變音標記〉〔次後綴〕
 
-      ![圖片](https://user-images.githubusercontent.com/54584047/209621409-12c41070-f81c-47e3-af6b-7261c363141a.png)
-      ![圖片](https://user-images.githubusercontent.com/54584047/209621420-e4e3ae57-b616-419d-92ca-ba03d9468690.png)
-      ![圖片](https://user-images.githubusercontent.com/54584047/209621432-7eaa3e9a-99c8-4fd3-8345-179a44126ac6.png)
+      <img src="https://user-images.githubusercontent.com/54584047/209621409-12c41070-f81c-47e3-af6b-7261c363141a.png" alt="Cover" height= 130 />
+      <img src="https://user-images.githubusercontent.com/54584047/209621420-e4e3ae57-b616-419d-92ca-ba03d9468690.png" alt="Cover" height= 130 />
+      <img src="https://user-images.githubusercontent.com/54584047/209621432-7eaa3e9a-99c8-4fd3-8345-179a44126ac6.png" alt="Cover" height= 250 /><br>
 
       ↑〔全碼〕打外語，依序日語、韓語、拉丁
 
@@ -188,9 +188,9 @@
       〔全碼〕：「o」「 ; 」「 ; 」「空格」
       ```
 
-      ![圖片](https://user-images.githubusercontent.com/54584047/209625620-6875e675-1a2d-4565-9de9-1a3c91df0bed.png)
-      ![圖片](https://user-images.githubusercontent.com/54584047/209625674-91ce619a-0032-462f-b314-52a9e1747083.png)
-      ![圖片](https://user-images.githubusercontent.com/54584047/209625724-494c8039-76da-4d99-ae4c-22b08d301831.png)
+      <img src="https://user-images.githubusercontent.com/54584047/209625620-6875e675-1a2d-4565-9de9-1a3c91df0bed.png" alt="Cover" height= 250 />
+      <img src="https://user-images.githubusercontent.com/54584047/209625674-91ce619a-0032-462f-b314-52a9e1747083.png" alt="Cover" height= 250 />
+      <img src="https://user-images.githubusercontent.com/54584047/209625724-494c8039-76da-4d99-ae4c-22b08d301831.png" alt="Cover" height= 250 /><br>
 
       ↑〔簡化打法〕打外語，依序 日語、韓語、拉丁
 
@@ -217,16 +217,16 @@
 
       > 欲輸入全小寫，也可用「 Shift 」+［ return / Enter ］，直接上屏！
 
-      ![圖片](https://user-images.githubusercontent.com/54584047/209626503-e61dd342-b0b0-4cbf-9577-dccc66ae0f16.png)
-      ![圖片](https://user-images.githubusercontent.com/54584047/209626518-c193f4d5-f583-4880-8e90-5f0de8a62fe8.png)
-      ![圖片](https://user-images.githubusercontent.com/54584047/209626530-df0ded07-c6a6-4eb0-8db2-fb0e88e7566b.png)
-      ![圖片](https://user-images.githubusercontent.com/54584047/209626542-3029fffe-4429-4e1f-8232-dbe39d455d16.png)
-      ![圖片](https://user-images.githubusercontent.com/54584047/209626552-e74e0916-c158-4dce-ae81-95d99f5da6e9.png)
+      <img src="https://user-images.githubusercontent.com/54584047/209626503-e61dd342-b0b0-4cbf-9577-dccc66ae0f16.png" alt="Cover" height= 250 />
+      <img src="https://user-images.githubusercontent.com/54584047/209626518-c193f4d5-f583-4880-8e90-5f0de8a62fe8.png" alt="Cover" height= 250 />
+      <img src="https://user-images.githubusercontent.com/54584047/209626530-df0ded07-c6a6-4eb0-8db2-fb0e88e7566b.png" alt="Cover" height= 250 />
+      <img src="https://user-images.githubusercontent.com/54584047/209626542-3029fffe-4429-4e1f-8232-dbe39d455d16.png" alt="Cover" height= 250 />
+      <img src="https://user-images.githubusercontent.com/54584047/209626552-e74e0916-c158-4dce-ae81-95d99f5da6e9.png" alt="Cover" height= 250 /><br>
 
       ↑拉丁字母大小寫〔次後綴〕補碼
 
-      ![圖片](https://user-images.githubusercontent.com/54584047/209626615-b69d2b62-a758-479a-a71f-a9c7523b98f5.png)
-      ![圖片](https://user-images.githubusercontent.com/54584047/209626625-f23b16c5-3e85-4c40-bd34-3edcf61197d2.png)
+      <img src="https://user-images.githubusercontent.com/54584047/209626615-b69d2b62-a758-479a-a71f-a9c7523b98f5.png" alt="Cover" height= 250 />
+      <img src="https://user-images.githubusercontent.com/54584047/209626625-f23b16c5-3e85-4c40-bd34-3edcf61197d2.png" alt="Cover" height= 250 /><br>
 
       ↑使用〔組合變音標記〕（左：全碼／右：簡化(須先記憶)
 
