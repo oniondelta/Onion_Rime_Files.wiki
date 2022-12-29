@@ -30,8 +30,8 @@
 
     > 不限定只能在開頭打，該設定會產生「 ' 」的標點「、」後，無法接續「ㄥ」的問題，權衡方便性後選擇該模式。
 
-    <img src="https://user-images.githubusercontent.com/54584047/209669567-f4f15136-8df1-4aa7-a832-ff070994cc4e.png" alt="Cover" width="30%"/>
-    <img src="https://user-images.githubusercontent.com/54584047/209669585-350258a3-235c-4f7e-9452-26ece0f811e6.png" alt="Cover" width="30%"/><br>
+    <img src="https://user-images.githubusercontent.com/54584047/209669567-f4f15136-8df1-4aa7-a832-ff070994cc4e.png" alt="Cover" width="35%"/>
+    <img src="https://user-images.githubusercontent.com/54584047/209669585-350258a3-235c-4f7e-9452-26ece0f811e6.png" alt="Cover" width="35%"/><br>
 
     <img src="https://user-images.githubusercontent.com/54584047/209669606-f77eac7c-6a26-4e8f-95a1-2127ecd2bdef.png" alt="Cover" width="30%"/>
     <img src="https://user-images.githubusercontent.com/54584047/209669621-4f81a29a-b53c-45a5-935b-fa6a31453055.png" alt="Cover" width="30%"/>
@@ -58,9 +58,9 @@
 
  - 「 ' 」「 / 」加「 0-9（可含小數點）」，輸入各種格式數字。
 
-    <img src="https://user-images.githubusercontent.com/54584047/209668888-b3b178e7-7061-47b7-901e-e45048f0578c.png" alt="Cover" width="35%"/>
-    <img src="https://user-images.githubusercontent.com/54584047/209668903-cc247fe0-4f02-4ade-b669-ab207b1ba468.png" alt="Cover" width="35%"/>
-    <img src="https://user-images.githubusercontent.com/54584047/209668928-12e76b9b-e93a-4fdf-8b42-9b186817e699.png" alt="Cover" width="35%"/>
+    <img src="https://user-images.githubusercontent.com/54584047/209668888-b3b178e7-7061-47b7-901e-e45048f0578c.png" alt="Cover" width="30%"/>
+    <img src="https://user-images.githubusercontent.com/54584047/209668903-cc247fe0-4f02-4ade-b669-ab207b1ba468.png" alt="Cover" width="38%"/>
+    <img src="https://user-images.githubusercontent.com/54584047/209668928-12e76b9b-e93a-4fdf-8b42-9b186817e699.png" alt="Cover" width="30%"/>
     <img src="https://user-images.githubusercontent.com/54584047/209668948-8bf31747-a8c5-436c-9ee8-19ab8d7659b9.png" alt="Cover" width="35%"/><br>
 
 
