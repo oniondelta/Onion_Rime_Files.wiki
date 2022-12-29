@@ -363,13 +363,13 @@
 
 「 mix‧in 」設置〔語言補碼(後綴)〕和〔次後綴〕目的為：選單混雑中文和外語時，更容易調出想要的語言文字。因〔語言補碼(後綴)〕和〔次後綴〕的鍵位設定有許多想法，故衍伸多個相似方案。理解〔語言補碼(後綴)〕和〔次後綴〕含義，萬變不離其宗，邏輯很簡單。
 
-### ＊ bo_mixin1.schema.yaml ☆注音(洋蔥mix-in版 1 )☆
+### ＊ ☆注音(洋蔥mix-in版 1 )☆ bo_mixin1.schema.yaml
 
  - 為上方說明之方案。
 
     ![圖片](https://user-images.githubusercontent.com/54584047/209632757-4927efeb-4bdb-4ed9-8c3e-1a861851a95f.png)
 
-### ＊ bo_mixin2.schema.yaml ☆注音(洋蔥mix-in版 2 )☆
+### ＊ ☆注音(洋蔥mix-in版 2 )☆ bo_mixin2.schema.yaml
 
  - 與 bo_mixin1.schema.yaml 差異為取消〈大小寫〉和〈平片假名〉的〔次後綴〕，〈大小寫〉和〈平片假名〉個別都分配到一個單獨的〔語言補碼〕（聲調）。
 
@@ -390,7 +390,7 @@
     > 該方案較單純易理解，〈大小寫〉和〈平片假名〉輸入準確，但因上條目因素，分有無〔次後綴〕兩種調出方式。鍵位手順上略輸 bo_mixin1.schema.yaml。
 
 
-### ＊ bo_mixin3.schema.yaml ☆注音(洋蔥mix-in版 3 )☆
+### ＊ ☆注音(洋蔥mix-in版 3 )☆ bo_mixin3.schema.yaml
 
  - 與 bo_mixin1.schema.yaml 差異為外語〔語言補碼(聲調)〕不同。
 
@@ -409,7 +409,7 @@
     > 該方案對各語言輸入時，區分最為確定！但〔語言補碼〕延伸到右方，略影響手順。
 
 
-### ＊ bo_mixin4.schema.yaml ☆注音(洋蔥mix-in版 4 )☆
+### ＊ ☆注音(洋蔥mix-in版 4 )☆ bo_mixin4.schema.yaml
 
  - 與 bo_mixin1.schema.yaml 差異為外語〔語言補碼(聲調)〕都設在「空白鍵」。
 
