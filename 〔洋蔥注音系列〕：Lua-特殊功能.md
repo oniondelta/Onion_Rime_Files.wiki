@@ -35,10 +35,10 @@
 
     <img src="https://user-images.githubusercontent.com/54584047/209669606-f77eac7c-6a26-4e8f-95a1-2127ecd2bdef.png" alt="Cover" height=180 />
     <img src="https://user-images.githubusercontent.com/54584047/209669621-4f81a29a-b53c-45a5-935b-fa6a31453055.png" alt="Cover" height=180 />
-    <img src="https://user-images.githubusercontent.com/54584047/209669637-e2ba4bfe-5c7e-401b-be50-9c25c2b8a775.png" alt="Cover" height=50 /><br>
+    <img src="https://user-images.githubusercontent.com/54584047/209669637-e2ba4bfe-5c7e-401b-be50-9c25c2b8a775.png" alt="Cover" height=60 /><br>
 
     <img src="https://user-images.githubusercontent.com/54584047/209669647-77fc7c2e-1a86-4802-9ab4-a6008cfaf1f7.png" alt="Cover" height=180 />
-    <img src="https://user-images.githubusercontent.com/54584047/209669663-4c9404fd-cf43-4dda-95be-9d08332b9123.png" alt="Cover" height=50 /><br>
+    <img src="https://user-images.githubusercontent.com/54584047/209669663-4c9404fd-cf43-4dda-95be-9d08332b9123.png" alt="Cover" height=60 /><br>
 
     <img src="https://user-images.githubusercontent.com/54584047/209669715-1fd792b3-845a-4cab-b5de-67db80645882.png" alt="Cover" height=180 />
     <img src="https://user-images.githubusercontent.com/54584047/209669726-607e3c67-f552-4d2a-bc3d-8cbb407e82d4.png" alt="Cover" height=180 />
@@ -61,7 +61,7 @@
     <img src="https://user-images.githubusercontent.com/54584047/209668888-b3b178e7-7061-47b7-901e-e45048f0578c.png" alt="Cover" height=180 />
     <img src="https://user-images.githubusercontent.com/54584047/209668903-cc247fe0-4f02-4ade-b669-ab207b1ba468.png" alt="Cover" height=180 />
     <img src="https://user-images.githubusercontent.com/54584047/209668928-12e76b9b-e93a-4fdf-8b42-9b186817e699.png" alt="Cover" height=180 />
-    <img src="https://user-images.githubusercontent.com/54584047/209668948-8bf31747-a8c5-436c-9ee8-19ab8d7659b9.png" alt="Cover" height=100 /><br>
+    <img src="https://user-images.githubusercontent.com/54584047/209668948-8bf31747-a8c5-436c-9ee8-19ab8d7659b9.png" alt="Cover" height=105 /><br>
 
 
  - 「 ` 」加長串的「0-9」，可打出長串阿拉伯數字。
