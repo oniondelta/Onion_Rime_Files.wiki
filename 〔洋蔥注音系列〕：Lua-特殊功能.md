@@ -35,10 +35,10 @@
 
     <img src="https://user-images.githubusercontent.com/54584047/209669606-f77eac7c-6a26-4e8f-95a1-2127ecd2bdef.png" alt="Cover" height=180 />
     <img src="https://user-images.githubusercontent.com/54584047/209669621-4f81a29a-b53c-45a5-935b-fa6a31453055.png" alt="Cover" height=180 />
-    <img src="https://user-images.githubusercontent.com/54584047/209669637-e2ba4bfe-5c7e-401b-be50-9c25c2b8a775.png" alt="Cover" height=60 /><br>
+    <img src="https://user-images.githubusercontent.com/54584047/209669637-e2ba4bfe-5c7e-401b-be50-9c25c2b8a775.png" alt="Cover" height=55 /><br>
 
     <img src="https://user-images.githubusercontent.com/54584047/209669647-77fc7c2e-1a86-4802-9ab4-a6008cfaf1f7.png" alt="Cover" height=180 />
-    <img src="https://user-images.githubusercontent.com/54584047/209669663-4c9404fd-cf43-4dda-95be-9d08332b9123.png" alt="Cover" height=60 /><br>
+    <img src="https://user-images.githubusercontent.com/54584047/209669663-4c9404fd-cf43-4dda-95be-9d08332b9123.png" alt="Cover" height=55 /><br>
 
     <img src="https://user-images.githubusercontent.com/54584047/209669715-1fd792b3-845a-4cab-b5de-67db80645882.png" alt="Cover" height=180 />
     <img src="https://user-images.githubusercontent.com/54584047/209669726-607e3c67-f552-4d2a-bc3d-8cbb407e82d4.png" alt="Cover" height=180 />
@@ -78,11 +78,11 @@
 
  - 「 ' 」「 / 」「 ' 」接「 a-z 」，輸入各種形式開頭大寫字母。
 
-    ![圖片](https://user-images.githubusercontent.com/54584047/209670382-3c74220f-2940-46be-b9a9-8e3ad7a48c2f.png)
-    ![圖片](https://user-images.githubusercontent.com/54584047/209670389-b6af9e14-08e6-43bf-a57d-710709e3ef2c.png)
+    <img src="https://user-images.githubusercontent.com/54584047/209670382-3c74220f-2940-46be-b9a9-8e3ad7a48c2f.png" alt="Cover" height=180 />
+    <img src="https://user-images.githubusercontent.com/54584047/209670389-b6af9e14-08e6-43bf-a57d-710709e3ef2c.png" alt="Cover" height=105 /><br>
 
-    ![圖片](https://user-images.githubusercontent.com/54584047/209670406-469383ba-112e-4552-a417-d60b648118be.png)
-    ![圖片](https://user-images.githubusercontent.com/54584047/209670425-24da6842-30d1-42c4-a051-b1b2bca78899.png)
+    <img src="https://user-images.githubusercontent.com/54584047/209670406-469383ba-112e-4552-a417-d60b648118be.png" alt="Cover" height=180 />
+    <img src="https://user-images.githubusercontent.com/54584047/209670425-24da6842-30d1-42c4-a051-b1b2bca78899.png" alt="Cover" height=180 /><br>
 
 
 ## 【Unicode內碼】
@@ -97,12 +97,12 @@
 
  - 「 ' 」「 / 」「 o 」接「 0-7 」，Unicode 內碼（Oct）
 
-    ![圖片](https://user-images.githubusercontent.com/54584047/209672723-4aaff326-66ac-4da9-9812-f997ef4bb341.png)
-    ![圖片](https://user-images.githubusercontent.com/54584047/209674014-22866504-9921-46a4-be37-9644aed876b1.png)
+    <img src="https://user-images.githubusercontent.com/54584047/209672723-4aaff326-66ac-4da9-9812-f997ef4bb341.png" alt="Cover" height=80 />
+    <img src="https://user-images.githubusercontent.com/54584047/209674014-22866504-9921-46a4-be37-9644aed876b1.png" alt="Cover" height=80 /><br>
 
-    ![圖片](https://user-images.githubusercontent.com/54584047/209672883-e5105b3f-1be4-4887-82e9-4069e187bf0d.png)
-    ![圖片](https://user-images.githubusercontent.com/54584047/209673451-ce881b8d-0858-425d-8f63-ffddda446477.png)
+    <img src="https://user-images.githubusercontent.com/54584047/209672883-e5105b3f-1be4-4887-82e9-4069e187bf0d.png" alt="Cover" height=180 />
+    <img src="https://user-images.githubusercontent.com/54584047/209673451-ce881b8d-0858-425d-8f63-ffddda446477.png" alt="Cover" height=180 /><br>
 
-    ![圖片](https://user-images.githubusercontent.com/54584047/209673624-a48ad4bc-968a-4508-8acb-3a6e4714d4ab.png)
-    ![圖片](https://user-images.githubusercontent.com/54584047/209673731-30134332-b7ef-4a49-bcf7-870833dcda6a.png)
+    <img src="https://user-images.githubusercontent.com/54584047/209673624-a48ad4bc-968a-4508-8acb-3a6e4714d4ab.png" alt="Cover" height=180 />
+    <img src="https://user-images.githubusercontent.com/54584047/209673731-30134332-b7ef-4a49-bcf7-870833dcda6a.png" alt="Cover" height=180 /><br>
 
