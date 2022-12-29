@@ -438,7 +438,7 @@
 
 某些外語不好混雑於一般輸入，容易混淆錯選，還有因先前錯選電腦記憶而 mapping 出奇怪的組合。如：A、А、Α、Ａ，分別為《拉丁》《西里爾》《希臘》《全形》，其 Unicode 編碼不同，增加「起始鍵」前綴去調出特殊外語。
 
- - [ 3 ] ：調出 easy 英文（英翻中）
+ - [ 3 ] ：調出 easy 英文（英漢字典）
 
     > Windows 用戶請注意！使用該功能請置入這邊提供的 custom.yaml 檔，避免程式崩潰，請見[說明](https://github.com/oniondelta/Onion_Rime_Files/wiki/%E6%B4%8B%E8%94%A5%E7%89%88%E9%9B%BB%E8%85%A6-Rime-%E6%96%B9%E6%A1%88%E5%AE%89%E8%A3%9D%E8%88%87%E4%BF%AE%E6%94%B9#%E5%9C%A8-windows-%E4%B8%8A%E4%BD%BF%E7%94%A8%E6%B4%8B%E8%94%A5%E6%B3%A8%E9%9F%B3-plus-%E7%89%88%E5%92%8C-mixin-%E7%89%88%E8%AB%8B%E6%B3%A8%E6%84%8F)！
 
