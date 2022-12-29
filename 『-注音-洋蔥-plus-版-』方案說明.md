@@ -108,9 +108,8 @@ Windows 用戶請注意！使用該功能請置入文件中提供的 custom.yaml
 
       「 / 」「 ; 」⇨「 / 」
 
-
-     ![圖片](https://user-images.githubusercontent.com/54584047/209654571-dac40881-9781-46d4-a6cd-a871de54d3ba.png)
-     ![圖片](https://user-images.githubusercontent.com/54584047/209654597-e46fa928-cb38-4b20-9240-9320082c5d0b.png)
+     <img src="https://user-images.githubusercontent.com/54584047/209654571-dac40881-9781-46d4-a6cd-a871de54d3ba.png" alt="Cover" height= 230 />
+     <img src="https://user-images.githubusercontent.com/54584047/209654597-e46fa928-cb38-4b20-9240-9320082c5d0b.png" alt="Cover" height= 230 /><br>
 
      > 例：「 4 」「 z 」「  f  」，打出「 Ʒ 」。
 
@@ -145,9 +144,8 @@ Windows 用戶請注意！使用該功能請置入文件中提供的 custom.yaml
 
       「 . 」「 ; 」⇨「。」（另編 ov）
 
-
-     ![圖片](https://user-images.githubusercontent.com/54584047/209655929-3f4df634-07fd-4997-a07d-206107628f96.png)
-     ![圖片](https://user-images.githubusercontent.com/54584047/209655950-b6d03cc5-8002-4f36-b22d-25ea0c4c8e9d.png)
+     <img src="https://user-images.githubusercontent.com/54584047/209655929-3f4df634-07fd-4997-a07d-206107628f96.png" alt="Cover" height= 230 />
+     <img src="https://user-images.githubusercontent.com/54584047/209655950-b6d03cc5-8002-4f36-b22d-25ea0c4c8e9d.png" alt="Cover" height= 230 /><br>
 
      > 例：「 6 」「 n 」「 a 」「 n 」「 a 」「 m 」「 i 」可打出「ななみ」。
 
@@ -186,10 +184,10 @@ Windows 用戶請注意！使用該功能請置入文件中提供的 custom.yaml
 
  - 「 / 」可替換成「 q 」。「 ; 」可替換成「 v 」。
 
-     ![圖片](https://user-images.githubusercontent.com/54584047/209656322-c3f4a211-4d58-4543-b047-ea2e17554841.png)
-     ![圖片](https://user-images.githubusercontent.com/54584047/209656340-fca6fa24-8187-4977-bc72-8de47827e19c.png)
-     ![圖片](https://user-images.githubusercontent.com/54584047/209656360-e6560b02-7d13-400d-af7a-2b11b525c416.png)
-     ![圖片](https://user-images.githubusercontent.com/54584047/209656372-d873ca96-e572-4b40-9f0c-bddc6b0fcde8.png)
+     <img src="https://user-images.githubusercontent.com/54584047/209656322-c3f4a211-4d58-4543-b047-ea2e17554841.png" alt="Cover" height= 105 />
+     <img src="https://user-images.githubusercontent.com/54584047/209656340-fca6fa24-8187-4977-bc72-8de47827e19c.png" alt="Cover" height= 75 />
+     <img src="https://user-images.githubusercontent.com/54584047/209656360-e6560b02-7d13-400d-af7a-2b11b525c416.png" alt="Cover" height= 75 />
+     <img src="https://user-images.githubusercontent.com/54584047/209656372-d873ca96-e572-4b40-9f0c-bddc6b0fcde8.png" alt="Cover" height= 230 /><br>
 
      > 例：「 7 」「 d 」「 a 」「 i 」「 m 」「 a 」「 n 」，打出「 대만」（台灣）。
 
@@ -210,8 +208,8 @@ Windows 用戶請注意！使用該功能請置入文件中提供的 custom.yaml
 
  - 後綴「 ; 」「 ; 」，調出〔組合變音標記〕。
 
-     ![圖片](https://user-images.githubusercontent.com/54584047/209656821-ac6442ad-eee9-4f84-9f79-06348ba18881.png)
-     ![圖片](https://user-images.githubusercontent.com/54584047/209656837-0a226dee-3efa-4e1d-bd15-6e64f94a09e6.png)
+     <img src="https://user-images.githubusercontent.com/54584047/209656821-ac6442ad-eee9-4f84-9f79-06348ba18881.png" alt="Cover" height= 140 />
+     <img src="https://user-images.githubusercontent.com/54584047/209656837-0a226dee-3efa-4e1d-bd15-6e64f94a09e6.png" alt="Cover" height= 105 /><br>
 
 
 ### ＊ 啟始鍵「 7 」「 7 」《希臘》
@@ -233,6 +231,7 @@ Windows 用戶請注意！使用該功能請置入文件中提供的 custom.yaml
 
  - 可輸入全形數字。
 
-     ![圖片](https://user-images.githubusercontent.com/54584047/209657137-ffab638c-81a3-4ade-a2b3-0520748e41d5.png)
-     ![圖片](https://user-images.githubusercontent.com/54584047/209657150-3c207623-bde5-4e19-92d3-8179d0ad125b.png)
+     <img src="https://user-images.githubusercontent.com/54584047/209657137-ffab638c-81a3-4ade-a2b3-0520748e41d5.png" alt="Cover" height= 230 />
+     <img src="https://user-images.githubusercontent.com/54584047/209657150-3c207623-bde5-4e19-92d3-8179d0ad125b.png" alt="Cover" height= 230 /><br>
+
 
