@@ -18,7 +18,7 @@
 
  - 外語除非唯一或 Mapping 時，多沉底最後，可於碼表在每個欲提前之單字母（條目）後加詞頻，即可提高候選順序。
 
-    <img src="https://user-images.githubusercontent.com/54584047/209685910-b3019fe8-6912-4e0d-8598-761847b4f5e4.png" alt="Cover" width="50%"/>
+    <img src="https://user-images.githubusercontent.com/54584047/209685910-b3019fe8-6912-4e0d-8598-761847b4f5e4.png" alt="Cover" height=270 />
 
 
 ## 【說明】
