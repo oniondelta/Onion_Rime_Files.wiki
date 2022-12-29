@@ -41,8 +41,8 @@
     <img src="https://user-images.githubusercontent.com/54584047/209669663-4c9404fd-cf43-4dda-95be-9d08332b9123.png" alt="Cover" width="20%"/><br>
 
     <img src="https://user-images.githubusercontent.com/54584047/209669715-1fd792b3-845a-4cab-b5de-67db80645882.png" alt="Cover" width="30%"/>
-    <img src="https://user-images.githubusercontent.com/54584047/209669726-607e3c67-f552-4d2a-bc3d-8cbb407e82d4.png" alt="Cover" width="30%"/>
-    <img src="https://user-images.githubusercontent.com/54584047/209669735-cf18b1b0-c92e-45bb-8fe7-36dfb8c4801c.png" alt="Cover" width="30%"/>
+    <img src="https://user-images.githubusercontent.com/54584047/209669726-607e3c67-f552-4d2a-bc3d-8cbb407e82d4.png" alt="Cover" width="32%"/>
+    <img src="https://user-images.githubusercontent.com/54584047/209669735-cf18b1b0-c92e-45bb-8fe7-36dfb8c4801c.png" alt="Cover" width="32%"/>
     <img src="https://user-images.githubusercontent.com/54584047/209669748-444d7156-df6b-46d5-a812-184af574fb33.png" alt="Cover" width="30%"/><br>
 
 
@@ -59,8 +59,8 @@
  - 「 ' 」「 / 」加「 0-9（可含小數點）」，輸入各種格式數字。
 
     <img src="https://user-images.githubusercontent.com/54584047/209668888-b3b178e7-7061-47b7-901e-e45048f0578c.png" alt="Cover" width="35%"/>
-    <img src="https://user-images.githubusercontent.com/54584047/209668903-cc247fe0-4f02-4ade-b669-ab207b1ba468.png" alt="Cover" width="37%"/>
-    <img src="https://user-images.githubusercontent.com/54584047/209668928-12e76b9b-e93a-4fdf-8b42-9b186817e699.png" alt="Cover" width="37%"/>
+    <img src="https://user-images.githubusercontent.com/54584047/209668903-cc247fe0-4f02-4ade-b669-ab207b1ba468.png" alt="Cover" width="35%"/>
+    <img src="https://user-images.githubusercontent.com/54584047/209668928-12e76b9b-e93a-4fdf-8b42-9b186817e699.png" alt="Cover" width="35%"/>
     <img src="https://user-images.githubusercontent.com/54584047/209668948-8bf31747-a8c5-436c-9ee8-19ab8d7659b9.png" alt="Cover" width="35%"/><br>
 
 
