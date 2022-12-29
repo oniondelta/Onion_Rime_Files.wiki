@@ -40,9 +40,9 @@ Windows 用戶請注意！使用該功能請置入文件中提供的 custom.yaml
 
    - 含大寫單字需打全部碼加後綴「 ; 」或「 ' 」才能調出。
 
-      <img src="https://user-images.githubusercontent.com/54584047/209652981-1a5c7708-a728-4db0-a69d-b0609a1c3e1c.png" alt="Cover" width="25%"/>
-      <img src="https://user-images.githubusercontent.com/54584047/209653008-d5032897-2c73-403c-a0bc-daa6dd53713a.png" alt="Cover" width="25%"/>
-      <img src="https://user-images.githubusercontent.com/54584047/209653023-c6f65893-6990-4b14-a101-d3f780b0853e.png" alt="Cover" width="25%"/>
+      <img src="https://user-images.githubusercontent.com/54584047/209652981-1a5c7708-a728-4db0-a69d-b0609a1c3e1c.png" alt="Cover" width="30%"/>
+      <img src="https://user-images.githubusercontent.com/54584047/209653008-d5032897-2c73-403c-a0bc-daa6dd53713a.png" alt="Cover" width="30%"/>
+      <img src="https://user-images.githubusercontent.com/54584047/209653023-c6f65893-6990-4b14-a101-d3f780b0853e.png" alt="Cover" width="30%"/>
 
       > 例：「 3 」「 t 」「 e 」「 r 」「 r 」「 a 」，一系列「 terra 」小寫英文單字在選單中。
 
