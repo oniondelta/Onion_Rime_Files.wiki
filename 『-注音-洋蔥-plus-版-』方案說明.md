@@ -2,7 +2,11 @@
 
   ![圖片](https://raw.githubusercontent.com/oniondelta/Onion_Rime_Files/main/img/demo_bpmf_plus.gif)
 
+
+## 【鍵位】
+
   ![圖片](https://user-images.githubusercontent.com/54584047/209651956-6034bd69-9815-4015-ab64-a1f736531d56.png)
+
 
 ## 【說明】
 
