@@ -30,20 +30,20 @@
 
     > 不限定只能在開頭打，該設定會產生「 ' 」的標點「、」後，無法接續「ㄥ」的問題，權衡方便性後選擇該模式。
 
-    <img src="https://user-images.githubusercontent.com/54584047/209669567-f4f15136-8df1-4aa7-a832-ff070994cc4e.png" alt="Cover" width="25%"/>
-    <img src="https://user-images.githubusercontent.com/54584047/209669585-350258a3-235c-4f7e-9452-26ece0f811e6.png" alt="Cover" width="25%"/><br>
+    <img src="https://user-images.githubusercontent.com/54584047/209669567-f4f15136-8df1-4aa7-a832-ff070994cc4e.png" alt="Cover" width="30%"/>
+    <img src="https://user-images.githubusercontent.com/54584047/209669585-350258a3-235c-4f7e-9452-26ece0f811e6.png" alt="Cover" width="30%"/><br>
 
-    <img src="https://user-images.githubusercontent.com/54584047/209669606-f77eac7c-6a26-4e8f-95a1-2127ecd2bdef.png" alt="Cover" width="25%"/>
-    <img src="https://user-images.githubusercontent.com/54584047/209669621-4f81a29a-b53c-45a5-935b-fa6a31453055.png" alt="Cover" width="25%"/>
+    <img src="https://user-images.githubusercontent.com/54584047/209669606-f77eac7c-6a26-4e8f-95a1-2127ecd2bdef.png" alt="Cover" width="30%"/>
+    <img src="https://user-images.githubusercontent.com/54584047/209669621-4f81a29a-b53c-45a5-935b-fa6a31453055.png" alt="Cover" width="30%"/>
     <img src="https://user-images.githubusercontent.com/54584047/209669637-e2ba4bfe-5c7e-401b-be50-9c25c2b8a775.png" alt="Cover" width="20%"/><br>
 
-    <img src="https://user-images.githubusercontent.com/54584047/209669647-77fc7c2e-1a86-4802-9ab4-a6008cfaf1f7.png" alt="Cover" width="25%"/>
+    <img src="https://user-images.githubusercontent.com/54584047/209669647-77fc7c2e-1a86-4802-9ab4-a6008cfaf1f7.png" alt="Cover" width="30%"/>
     <img src="https://user-images.githubusercontent.com/54584047/209669663-4c9404fd-cf43-4dda-95be-9d08332b9123.png" alt="Cover" width="20%"/><br>
 
-    <img src="https://user-images.githubusercontent.com/54584047/209669715-1fd792b3-845a-4cab-b5de-67db80645882.png" alt="Cover" width="25%"/>
-    <img src="https://user-images.githubusercontent.com/54584047/209669726-607e3c67-f552-4d2a-bc3d-8cbb407e82d4.png" alt="Cover" width="25%"/>
-    <img src="https://user-images.githubusercontent.com/54584047/209669735-cf18b1b0-c92e-45bb-8fe7-36dfb8c4801c.png" alt="Cover" width="25%"/>
-    <img src="https://user-images.githubusercontent.com/54584047/209669748-444d7156-df6b-46d5-a812-184af574fb33.png" alt="Cover" width="25%"/><br>
+    <img src="https://user-images.githubusercontent.com/54584047/209669715-1fd792b3-845a-4cab-b5de-67db80645882.png" alt="Cover" width="30%"/>
+    <img src="https://user-images.githubusercontent.com/54584047/209669726-607e3c67-f552-4d2a-bc3d-8cbb407e82d4.png" alt="Cover" width="30%"/>
+    <img src="https://user-images.githubusercontent.com/54584047/209669735-cf18b1b0-c92e-45bb-8fe7-36dfb8c4801c.png" alt="Cover" width="30%"/>
+    <img src="https://user-images.githubusercontent.com/54584047/209669748-444d7156-df6b-46d5-a812-184af574fb33.png" alt="Cover" width="30%"/><br>
 
 
 ## 【各種形式數字】
