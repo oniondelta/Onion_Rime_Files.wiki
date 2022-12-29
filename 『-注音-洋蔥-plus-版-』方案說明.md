@@ -40,9 +40,9 @@ Windows 用戶請注意！使用該功能請置入文件中提供的 custom.yaml
 
    - 含大寫單字需打全部碼加後綴「 ; 」或「 ' 」才能調出。
 
-      <img src="https://user-images.githubusercontent.com/54584047/209652981-1a5c7708-a728-4db0-a69d-b0609a1c3e1c.png" alt="Cover" width="30%"/>
-      <img src="https://user-images.githubusercontent.com/54584047/209653008-d5032897-2c73-403c-a0bc-daa6dd53713a.png" alt="Cover" width="30%"/>
-      <img src="https://user-images.githubusercontent.com/54584047/209653023-c6f65893-6990-4b14-a101-d3f780b0853e.png" alt="Cover" width="30%"/>
+      <img src="https://user-images.githubusercontent.com/54584047/209652981-1a5c7708-a728-4db0-a69d-b0609a1c3e1c.png" alt="Cover" height=300 />
+      <img src="https://user-images.githubusercontent.com/54584047/209653008-d5032897-2c73-403c-a0bc-daa6dd53713a.png" alt="Cover" height=260 />
+      <img src="https://user-images.githubusercontent.com/54584047/209653023-c6f65893-6990-4b14-a101-d3f780b0853e.png" alt="Cover" height=260 />
 
       > 例：「 3 」「 t 」「 e 」「 r 」「 r 」「 a 」，一系列「 terra 」小寫英文單字在選單中。
 
@@ -52,7 +52,7 @@ Windows 用戶請注意！使用該功能請置入文件中提供的 custom.yaml
 
       - 可如一般〔英漢字典〕，以字母 A~Z 排序，不以字數，如下圖。效能較吃重，「 control 」+「 ` 」點選「無→序」可開關。
 
-        <img src="https://user-images.githubusercontent.com/54584047/209653446-f9bae8d4-9f0e-48eb-a2bd-8c22475ef95e.png" alt="Cover" width="30%"/>
+        <img src="https://user-images.githubusercontent.com/54584047/209653446-f9bae8d4-9f0e-48eb-a2bd-8c22475ef95e.png" alt="Cover" height=300 />
 
       - 翻譯只在小寫。全大寫和大小寫混雜單字無翻譯。
 
@@ -60,7 +60,7 @@ Windows 用戶請注意！使用該功能請置入文件中提供的 custom.yaml
 
       - Windows 整頁提示碼太多程式會崩潰，故精簡注釋，如下圖。
 
-        <img src="https://user-images.githubusercontent.com/54584047/209653551-4ee0a085-2001-449e-abc3-32a2fe7af35f.png" alt="Cover" width="50%"/>
+        <img src="https://user-images.githubusercontent.com/54584047/209653551-4ee0a085-2001-449e-abc3-32a2fe7af35f.png" alt="Cover" height=200 />
 
         ↑上圖為舊版
 
@@ -68,7 +68,7 @@ Windows 用戶請注意！使用該功能請置入文件中提供的 custom.yaml
 
         如多行分段造成選字色塊跑掉，可設 squirrel.custom.yaml 中的 style/line_spacing: 1 ，或調整字型
 
-        <img src="https://user-images.githubusercontent.com/54584047/209653690-bfdebc4a-e41f-4801-8c04-a770f681d7fe.png" alt="Cover" width="40%"/>
+        <img src="https://user-images.githubusercontent.com/54584047/209653690-bfdebc4a-e41f-4801-8c04-a770f681d7fe.png" alt="Cover" height=400 />
 
 ### ＊ 啟始鍵「 4 」《拉丁》
 
