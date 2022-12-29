@@ -61,7 +61,7 @@
     <img src="https://user-images.githubusercontent.com/54584047/209668888-b3b178e7-7061-47b7-901e-e45048f0578c.png" alt="Cover" height=180 />
     <img src="https://user-images.githubusercontent.com/54584047/209668903-cc247fe0-4f02-4ade-b669-ab207b1ba468.png" alt="Cover" height=180 />
     <img src="https://user-images.githubusercontent.com/54584047/209668928-12e76b9b-e93a-4fdf-8b42-9b186817e699.png" alt="Cover" height=180 />
-    <img src="https://user-images.githubusercontent.com/54584047/209668948-8bf31747-a8c5-436c-9ee8-19ab8d7659b9.png" alt="Cover" height=95 /><br>
+    <img src="https://user-images.githubusercontent.com/54584047/209668948-8bf31747-a8c5-436c-9ee8-19ab8d7659b9.png" alt="Cover" height=100 /><br>
 
 
  - 「 ` 」加長串的「0-9」，可打出長串阿拉伯數字。
