@@ -346,7 +346,7 @@
  - 上下分行之同顯模式（方案預設）不適合  style/inline_preedit:  為 true 形式。
 
     <img src="https://user-images.githubusercontent.com/54584047/209631880-098cd679-0ec9-4e20-b617-84d7e16e7de5.png" alt="Cover" width="40%"/>
-    <img src="https://user-images.githubusercontent.com/54584047/209943023-0a8b255c-339b-4b63-a6f4-d6f050b58abe.png" alt="Cover" width="40%"/>
+    <img src="https://user-images.githubusercontent.com/54584047/209943023-0a8b255c-339b-4b63-a6f4-d6f050b58abe.png" alt="Cover" width="17%"/>
 
     ↑方案預設 注音和英文編碼同顯（ Mac 適用）
 
