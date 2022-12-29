@@ -6,6 +6,8 @@
 
 ↑〔日〕〔韓〕〔中〕〔英〕一次連打！
 
+## 【鍵位】
+
 ![圖片](https://user-images.githubusercontent.com/54584047/209621176-2ef5fe23-5a80-407e-a079-59d6753d9abb.png)
 
 ## 【說明】
