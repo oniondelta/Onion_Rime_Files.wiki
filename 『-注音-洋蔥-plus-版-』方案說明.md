@@ -226,6 +226,9 @@ Windows 用戶請注意！使用該功能請置入文件中提供的 custom.yaml
 
  - 後綴「 ; 」調出大寫字母。
 
+     <img src="https://user-images.githubusercontent.com/54584047/210428815-66c7bc54-f898-4e87-9cf8-c80f268c6cb0.png" alt="Cover" height= 105 />
+     <img src="https://user-images.githubusercontent.com/54584047/210428607-37dbe851-7056-4e66-874c-7eed0bcbf402.png" alt="Cover" height= 105 /><br>
+
 
 ### ＊ 啟始鍵「 ] 」「 [ 」《英數全形》
 
