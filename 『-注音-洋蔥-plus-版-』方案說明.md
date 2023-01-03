@@ -149,15 +149,17 @@ Windows 用戶請注意！使用該功能請置入文件中提供的 custom.yaml
       「 . 」「 ; 」⇨「。」（另編 ov）
 
      <img src="https://user-images.githubusercontent.com/54584047/209655929-3f4df634-07fd-4997-a07d-206107628f96.png" alt="Cover" height= 230 />
-     <img src="https://user-images.githubusercontent.com/54584047/209655950-b6d03cc5-8002-4f36-b22d-25ea0c4c8e9d.png" alt="Cover" height= 230 /><br>
+     <img src="https://user-images.githubusercontent.com/54584047/209655950-b6d03cc5-8002-4f36-b22d-25ea0c4c8e9d.png" alt="Cover" height= 230 />
+     <img src="https://user-images.githubusercontent.com/54584047/210426000-41157291-7f12-4eb8-992c-a089356af6c8.png" alt="Cover" height= 105 />
+     <img src="https://user-images.githubusercontent.com/54584047/210426621-d087434d-9140-4724-a23c-21eb9cd75224.png" alt="Cover" height= 200 /><br>
 
      > 例：「 6 」「 n 」「 a 」「 n 」「 a 」「 m 」「 i 」可打出「ななみ」。
 
      > 例：「 6 」「 s 」「 a 」「 k 」「 e 」「 ; 」，調出 日語「さけ」對映的漢字「酒」。
 
-     > 例：「 6 」「 t 」「 e 」「 . 」「 , 」，調出半形片假名「 ﾃ 」。
-
      > 例：「 6 」「 t 」「 e 」「 n 」「 . 」「 . 」，調出半形濁点和半濁点的組合字符。
+
+     > 例：「 6 」「 r 」「 y 」「 o 」「 u 」「 r 」「 i 」「 . 」「 , 」，調出半形片假名「 ﾘｮｳﾘ 」。
 
      > 更新版因節省部屬時間，去除漢字中促音和拗音轉寫，部屬時間約三分鐘上下。
 
