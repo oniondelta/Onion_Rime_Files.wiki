@@ -54,11 +54,15 @@ Windows 用戶請注意！使用該功能請置入文件中提供的 custom.yaml
 
       > 例：「 3 」「 t 」「 e 」「 r 」「 r 」「 a 」「 ' 」，調出首字母大寫或大小寫混合，如：「 Terra 」。
 
-      - 可如一般〔英漢字典〕，以字母 A~Z 排序，不以字數，如下圖。效能較吃重，「 control 」+「 ` 」點選「無→序」可開關。
+      - 可如一般〔英漢字典〕，以字母 A~Z 排序，不以字數長短，如下圖。
+
+      - 承上，「 control 」+「 ` 」點選「無→序」可開關，或快捷鍵「 control 」+「 ] 」。但某些字母開頭單字數量太龐大，極吃效能，甚至出現漏出字母的 bug。
+
+      - 建議打長一點，再用快捷鍵「 control 」+「 ] 」轉換爬找，可避免上述效能不及出現的 bug。
 
         <img src="https://user-images.githubusercontent.com/54584047/209653446-f9bae8d4-9f0e-48eb-a2bd-8c22475ef95e.png" alt="Cover" height=300 /><br>
 
-      - 翻譯只在小寫。全大寫和大小寫混雜單字無翻譯。
+      - 貼近字典爬找精神，翻譯只在小寫。全大寫和大小寫混雜單字無翻譯。
 
       - 內含 120 萬大小寫單字 40 萬翻譯條目。
 
@@ -215,7 +219,8 @@ Windows 用戶請注意！使用該功能請置入文件中提供的 custom.yaml
  - 後綴「 ; 」「 ; 」，調出〔組合變音標記〕。
 
      <img src="https://user-images.githubusercontent.com/54584047/209656821-ac6442ad-eee9-4f84-9f79-06348ba18881.png" alt="Cover" height= 140 />
-     <img src="https://user-images.githubusercontent.com/54584047/209656837-0a226dee-3efa-4e1d-bd15-6e64f94a09e6.png" alt="Cover" height= 105 /><br>
+     <img src="https://user-images.githubusercontent.com/54584047/209656837-0a226dee-3efa-4e1d-bd15-6e64f94a09e6.png" alt="Cover" height= 105 />
+     <img src="https://user-images.githubusercontent.com/54584047/210429136-8847408c-135b-477b-9937-785217887db3.png" alt="Cover" height= 75 /><br>
 
 
 ### ＊ 啟始鍵「 7 」「 7 」《希臘》
