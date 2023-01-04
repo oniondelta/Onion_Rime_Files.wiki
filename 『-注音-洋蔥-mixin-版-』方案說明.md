@@ -225,12 +225,12 @@
       <img src="https://user-images.githubusercontent.com/54584047/209626542-3029fffe-4429-4e1f-8232-dbe39d455d16.png" alt="Cover" height= 250 />
       <img src="https://user-images.githubusercontent.com/54584047/209626552-e74e0916-c158-4dce-ae81-95d99f5da6e9.png" alt="Cover" height= 250 /><br>
 
-      ↑拉丁字母大小寫〔次後綴〕補碼
+      ↑ 拉丁字母大小寫〔次後綴〕補碼
 
       <img src="https://user-images.githubusercontent.com/54584047/209626615-b69d2b62-a758-479a-a71f-a9c7523b98f5.png" alt="Cover" height= 250 />
       <img src="https://user-images.githubusercontent.com/54584047/209626625-f23b16c5-3e85-4c40-bd34-3edcf61197d2.png" alt="Cover" height= 250 /><br>
 
-      ↑使用〔組合變音標記〕（左：全碼／右：簡化(須先記憶)
+      ↑ 使用〔組合變音標記〕（左：全碼／右：簡化(須先記憶)
 
 
 ### ＊ 只顯示〔全碼〕之情形
