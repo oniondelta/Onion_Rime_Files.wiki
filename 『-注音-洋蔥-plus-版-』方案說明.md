@@ -56,9 +56,9 @@ Windows 用戶請注意！使用該功能請置入文件中提供的 custom.yaml
 
       - 可如一般〔英漢字典〕，以字母 A~Z 排序，不以字數長短，如下圖。
 
-      - 承上，「 control 」+「 ` 」點選「無→序」可開關，或快捷鍵「 control 」+「 ] 」。但某些字母開頭單字數量太龐大，極吃效能，甚至出現漏出字母的 bug。
+      - 承上，「 control 」+「 ` 」點選「無排 → 序排」可開關，或快捷鍵「 control 」+「 ] 」。
 
-      - 建議打長一點，再用快捷鍵「 control 」+「 ] 」轉換爬找，可避免上述效能不及出現的 bug。
+      - 某些字母，如：「s」，開頭單字數量太龐大，再用「序排」轉換極吃效能，甚至出現漏出字母的 bug。 建議打長一點，再用快捷鍵「 control 」+「 ] 」轉換爬找，可避免效能不及產生的 bug。
 
         <img src="https://user-images.githubusercontent.com/54584047/209653446-f9bae8d4-9f0e-48eb-a2bd-8c22475ef95e.png" alt="Cover" height=300 /><br>
 
