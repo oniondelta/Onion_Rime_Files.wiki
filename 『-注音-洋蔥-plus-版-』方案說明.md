@@ -62,21 +62,25 @@ Windows 用戶請注意！使用該功能請置入文件中提供的 custom.yaml
 
         <img src="https://user-images.githubusercontent.com/54584047/209653446-f9bae8d4-9f0e-48eb-a2bd-8c22475ef95e.png" alt="Cover" height=300 /><br>
 
+        ↑ 同一般英漢字典，以字母 A~Z 排序
+
       - 貼近字典爬找精神，翻譯只在小寫。全大寫和大小寫混雜單字無翻譯。
 
       - 內含 120 萬大小寫單字 40 萬翻譯條目。
 
       - Windows 整頁提示碼太多程式會崩潰，故精簡注釋，如下圖。
 
-        <img src="https://user-images.githubusercontent.com/54584047/209653551-4ee0a085-2001-449e-abc3-32a2fe7af35f.png" alt="Cover" height=200 /><br>
+        <img src="https://user-images.githubusercontent.com/54584047/210483240-53899054-59cc-44e0-b3d6-f638c3798995.png" alt="Cover" height=200 /><br>
 
-        ↑上圖為舊版
+        ↑ Windows 精簡注釋
 
       - Mac 可完整顯示，且可多行分段，如下圖。
 
-        如多行分段造成選字色塊跑掉，可設 squirrel.custom.yaml 中的 style/line_spacing: 1 ，或調整字型
+        如多行分段造成選字色塊跑掉，可設 squirrel.custom.yaml 中的 style/line_spacing: 1 ，或調整字型。
 
         <img src="https://user-images.githubusercontent.com/54584047/209653690-bfdebc4a-e41f-4801-8c04-a770f681d7fe.png" alt="Cover" height=400 /><br>
+
+        ↑ Mac 完整顯示
 
 ### ＊ 啟始鍵「 4 」《拉丁》
 
