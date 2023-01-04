@@ -458,6 +458,6 @@
 
  - 「 ] 」「 [ 」 ：調出 全形字母（可輸入全形數字）
 
-    > 詳細參看『 注音 洋蔥 plus 版 』同功能[相關說明](https://github.com/oniondelta/Onion_Rime_Files/wiki/%E3%80%8E-%E6%B3%A8%E9%9F%B3-%E6%B4%8B%E8%94%A5-plus-%E7%89%88-%E3%80%8F%E6%96%B9%E6%A1%88%E8%AA%AA%E6%98%8E#-%E5%95%9F%E5%A7%8B%E9%8D%B5----%E8%8B%B1%E6%95%B8%E5%85%A8%E5%BD%A2)。（只差啟始鍵不同）
+    > 詳細參看『 注音 洋蔥 plus 版 』同功能[相關說明](https://github.com/oniondelta/Onion_Rime_Files/wiki/%E3%80%8E-%E6%B3%A8%E9%9F%B3-%E6%B4%8B%E8%94%A5-plus-%E7%89%88-%E3%80%8F%E6%96%B9%E6%A1%88%E8%AA%AA%E6%98%8E#-%E5%95%9F%E5%A7%8B%E9%8D%B5----%E8%8B%B1%E6%95%B8%E5%85%A8%E5%BD%A2)。
 
 
