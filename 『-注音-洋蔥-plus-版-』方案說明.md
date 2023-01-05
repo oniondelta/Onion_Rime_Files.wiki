@@ -47,8 +47,8 @@ Windows 用戶請注意！使用該功能請置入文件中提供的 custom.yaml
    - 「 a-z 」＋「 ; 」「 ; 」調出首字母大寫或大小寫混合。
 
       <img src="https://user-images.githubusercontent.com/54584047/209652981-1a5c7708-a728-4db0-a69d-b0609a1c3e1c.png" alt="Cover" height=300 />
-      <img src="https://user-images.githubusercontent.com/54584047/210781539-a7260c0c-c6b8-4537-8b28-07e33136d5e3.png" alt="Cover" height=70 />
-      <img src="https://user-images.githubusercontent.com/54584047/210781557-09dc209e-259f-4701-8f55-8f7d06b08b55.png" alt="Cover" height=70 /><br>
+      <img src="https://user-images.githubusercontent.com/54584047/210781539-a7260c0c-c6b8-4537-8b28-07e33136d5e3.png" alt="Cover" height=60 />
+      <img src="https://user-images.githubusercontent.com/54584047/210781557-09dc209e-259f-4701-8f55-8f7d06b08b55.png" alt="Cover" height=60 /><br>
 
       > 例：「 3 」「 t 」「 e 」「 r 」「 r 」「 a 」，一系列「 terra 」小寫英文單字在選單中。
 
