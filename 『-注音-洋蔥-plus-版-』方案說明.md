@@ -34,37 +34,37 @@
 
 Windows 用戶請注意！使用該功能請置入文件中提供的 custom.yaml 檔，避免程式崩潰，請見[相關說明](https://github.com/oniondelta/Onion_Rime_Files/wiki/%E6%B4%8B%E8%94%A5%E7%89%88%E9%9B%BB%E8%85%A6-Rime-%E6%96%B9%E6%A1%88%E5%AE%89%E8%A3%9D%E8%88%87%E4%BF%AE%E6%94%B9#%E5%9C%A8-windows-%E4%B8%8A%E4%BD%BF%E7%94%A8%E6%B4%8B%E8%94%A5%E6%B3%A8%E9%9F%B3-plus-%E7%89%88%E5%92%8C-mixin-%E7%89%88%E8%AB%8B%E6%B3%A8%E6%84%8F)！
 
-   - 提示碼 ( comment ) 作為英漢字典（英翻中注釋）。
+   - 提示碼 ( comment ) 作為《英漢字典》英翻中注釋。
 
-   - 方便輸入〔英文單字〕，輸入〔英文單字〕開頭字母就可爬找。
+   - 輸入〔英文單字〕開頭幾個字母即可爬找。
+
+   - 幾經考量，含大寫單字為方便輸入之順便功能，該項目主要精神為《英漢字典》。
+
+   - 含大寫單字，需打全部碼加後綴「 ; 」或「 ; 」「 ; 」才能調出。因防撞碼、版面整潔等考量因素，調出含大寫單字之後綴鍵位設的特殊。
 
    - 「 a-z 」＋「 ; 」調出全大寫。
 
-   - 「 a-z 」＋「 ' 」調出首字母大寫或大小寫混合。
-
-   - 含大寫單字需打全部碼加後綴「 ; 」或「 ' 」才能調出。
+   - 「 a-z 」＋「 ; 」「 ; 」調出首字母大寫或大小寫混合。
 
       <img src="https://user-images.githubusercontent.com/54584047/209652981-1a5c7708-a728-4db0-a69d-b0609a1c3e1c.png" alt="Cover" height=300 />
-      <img src="https://user-images.githubusercontent.com/54584047/209653008-d5032897-2c73-403c-a0bc-daa6dd53713a.png" alt="Cover" height=260 />
-      <img src="https://user-images.githubusercontent.com/54584047/209653023-c6f65893-6990-4b14-a101-d3f780b0853e.png" alt="Cover" height=260 /><br>
+      <img src="https://user-images.githubusercontent.com/54584047/210781539-a7260c0c-c6b8-4537-8b28-07e33136d5e3.png" alt="Cover" height=70 />
+      <img src="https://user-images.githubusercontent.com/54584047/210781557-09dc209e-259f-4701-8f55-8f7d06b08b55.png" alt="Cover" height=70 /><br>
 
       > 例：「 3 」「 t 」「 e 」「 r 」「 r 」「 a 」，一系列「 terra 」小寫英文單字在選單中。
 
       > 例：「 3 」「 t 」「 e 」「 r 」「 r 」「 a 」「 ; 」，調出全大寫，如：「 TERRA 」。
 
-      > 例：「 3 」「 t 」「 e 」「 r 」「 r 」「 a 」「 ' 」，調出首字母大寫或大小寫混合，如：「 Terra 」。
+      > 例：「 3 」「 t 」「 e 」「 r 」「 r 」「 a 」「 ; 」「 ; 」，調出首字母大寫或大小寫混合，如：「 Terra 」。
 
-      - 可如一般〔英漢字典〕，以字母 A~Z 排序，不以字數長短，如下圖。
+      - 初始排序依照字數。先前版本因 comment 注釋與出字兩方案融合為一方案，把注釋字數也算入，使排序出錯，已修正。
 
-      - 承上，「 control 」+「 ` 」點選「無排 → 序排」可開關，或快捷鍵「 control 」+「 ] 」。
+      - 「 control 」+「 ` 」點選「無排 → 序排」可開關，或快捷鍵「 control 」+「 ] 」，可如一般〔英漢字典〕，以字母 A~Z 排序，如下圖。
 
       - 某些字母，如：「s」，開頭單字數量太龐大，再用「序排」轉換極吃效能，甚至出現漏出字母的 bug。 建議打長一點，再用快捷鍵「 control 」+「 ] 」轉換爬找，可避免效能不及產生的 bug。
 
         <img src="https://user-images.githubusercontent.com/54584047/209653446-f9bae8d4-9f0e-48eb-a2bd-8c22475ef95e.png" alt="Cover" height=300 /><br>
 
-        ↑ 同一般英漢字典，以字母 A~Z 排序
-
-      - 原本初始排序應該依照字數，但因 comment 注釋與出字兩方案融合為一方案，把注釋字數也算進去，待修。
+        ↑ 可同一般英漢字典，以字母 A~Z 排序
 
       - 貼近字典爬找精神，翻譯只在小寫。全大寫和大小寫混雜單字無翻譯。
 
