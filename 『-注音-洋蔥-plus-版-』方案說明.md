@@ -70,7 +70,7 @@ Windows 用戶請注意！使用該功能請置入文件中提供的 custom.yaml
 
       - Windows 整頁提示碼太多程式會崩潰，故精簡注釋，如下圖。
 
-        <img src="https://user-images.githubusercontent.com/54584047/210483240-53899054-59cc-44e0-b3d6-f638c3798995.png" alt="Cover" height=200 /><br>
+        <img src="https://user-images.githubusercontent.com/54584047/210974447-b4d367fe-42de-4256-bd1f-5f805f79208f.png" alt="Cover" height=200 /><br>
 
         ↑ Windows 精簡注釋
 
