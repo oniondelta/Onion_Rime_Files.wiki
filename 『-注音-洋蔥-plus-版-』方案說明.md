@@ -130,7 +130,7 @@ Windows 用戶請注意！使用該功能請置入文件中提供的 custom.yaml
 
 ### ＊ 啟始鍵「 6 」《日語》
 
-   - 《日語》編碼以標準羅馬字輸入。
+   - 《日語》編碼以[標準羅馬字輸入](https://github.com/oniondelta/Onion_Rime_Files/blob/main/img/Gojuuon.jpg)。
 
    - 後綴「 , 」調出〔平假名〕。
 
