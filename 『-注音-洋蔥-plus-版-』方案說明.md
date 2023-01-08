@@ -28,7 +28,7 @@
 
      - 韓文：[韓文 HNC 鍵位](https://github.com/oniondelta/Hangul_Rime_Files/blob/master/Hangul_HNC/README.md)
 
-     - 日文：一般日語標準羅馬字輸入。
+     - 日文：一般日語[標準羅馬字輸入](https://github.com/oniondelta/Onion_Rime_Files/blob/main/img/Gojuuon.jpg)。
 
 ### ＊ 啟始鍵「 3 」《英漢字典》
 
