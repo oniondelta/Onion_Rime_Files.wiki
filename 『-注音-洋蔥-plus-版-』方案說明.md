@@ -28,7 +28,7 @@
 
      - 韓文：[韓文 HNC 鍵位](https://github.com/oniondelta/Hangul_Rime_Files/blob/master/Hangul_HNC/README.md)
 
-     - 日文：一般日語[標準羅馬字輸入](https://github.com/oniondelta/Onion_Rime_Files/blob/main/img/Gojuuon.jpg)
+     - 日文：[日語羅馬字輸入](https://github.com/oniondelta/Onion_Rime_Files/blob/main/img/Gojuuon.jpg)
 
 ### ＊ 啟始鍵「 3 」《英漢字典》
 
@@ -86,7 +86,7 @@ Windows 用戶請注意！使用該功能請置入文件中提供的 custom.yaml
 
    - 《拉丁字母》含 拉丁（英文）、萬國音標、KK音標各種〔帶音調〕或〔變體〕字母。內建詞庫，可準確打出〔帶調‧拼音〕。
 
-   - 《拉丁字母》編碼可參看：[洋蔥西歐字母形碼介紹](https://github.com/oniondelta/Latin_Greek_Cyrillic_Rime_Files/blob/main/README_introduction.md)、[洋蔥西歐字母形碼範例說明](https://github.com/oniondelta/Latin_Greek_Cyrillic_Rime_Files/blob/main/README_explanation.md)
+   - 《拉丁字母》編碼參看：[洋蔥西歐字母形碼介紹](https://github.com/oniondelta/Latin_Greek_Cyrillic_Rime_Files/blob/main/README_introduction.md)、[洋蔥西歐字母形碼範例說明](https://github.com/oniondelta/Latin_Greek_Cyrillic_Rime_Files/blob/main/README_explanation.md)
 
    - 後綴「 / 」調出〔小寫字母〕。（或無法以大小寫分類字母）
 
@@ -130,7 +130,7 @@ Windows 用戶請注意！使用該功能請置入文件中提供的 custom.yaml
 
 ### ＊ 啟始鍵「 6 」《日語》
 
-   - 《日語》編碼以[標準羅馬字輸入](https://github.com/oniondelta/Onion_Rime_Files/blob/main/img/Gojuuon.jpg)
+   - 《日語》編碼以[日語羅馬字輸入](https://github.com/oniondelta/Onion_Rime_Files/blob/main/img/Gojuuon.jpg)
 
    - 後綴「 , 」調出〔平假名〕。
 
