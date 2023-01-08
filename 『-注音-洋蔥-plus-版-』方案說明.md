@@ -28,7 +28,7 @@
 
      - 韓文：[韓文 HNC 鍵位](https://github.com/oniondelta/Hangul_Rime_Files/blob/master/Hangul_HNC/README.md)
 
-     - 日文：一般日語[標準羅馬字輸入](https://github.com/oniondelta/Onion_Rime_Files/blob/main/img/Gojuuon.jpg)。
+     - 日文：一般日語[標準羅馬字輸入](https://github.com/oniondelta/Onion_Rime_Files/blob/main/img/Gojuuon.jpg)
 
 ### ＊ 啟始鍵「 3 」《英漢字典》
 
@@ -130,7 +130,7 @@ Windows 用戶請注意！使用該功能請置入文件中提供的 custom.yaml
 
 ### ＊ 啟始鍵「 6 」《日語》
 
-   - 《日語》編碼以[標準羅馬字輸入](https://github.com/oniondelta/Onion_Rime_Files/blob/main/img/Gojuuon.jpg)。
+   - 《日語》編碼以[標準羅馬字輸入](https://github.com/oniondelta/Onion_Rime_Files/blob/main/img/Gojuuon.jpg)
 
    - 後綴「 , 」調出〔平假名〕。
 
