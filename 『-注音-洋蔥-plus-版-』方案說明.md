@@ -42,19 +42,25 @@ Windows 用戶請注意！使用該功能請置入文件中提供的 custom.yaml
 
    - 含大寫單字，需打全部碼加後綴「 ; 」或「 ; 」「 ; 」才能調出。防撞碼、版面整潔等考量因素，故後綴鍵位如此設置。
 
+   - 含片語詞彙，空格不需輸入，直接連打即可。
+
    - 「 a-z 」＋「 ; 」調出全大寫。
 
    - 「 a-z 」＋「 ; 」「 ; 」調出首字母大寫或大小寫混合。
 
       <img src="https://user-images.githubusercontent.com/54584047/209652981-1a5c7708-a728-4db0-a69d-b0609a1c3e1c.png" alt="Cover" height=300 />
       <img src="https://user-images.githubusercontent.com/54584047/210781539-a7260c0c-c6b8-4537-8b28-07e33136d5e3.png" alt="Cover" height=60 />
-      <img src="https://user-images.githubusercontent.com/54584047/210781557-09dc209e-259f-4701-8f55-8f7d06b08b55.png" alt="Cover" height=60 /><br>
+      <img src="https://user-images.githubusercontent.com/54584047/210781557-09dc209e-259f-4701-8f55-8f7d06b08b55.png" alt="Cover" height=60 />
+      <img src="https://user-images.githubusercontent.com/54584047/211678292-2d8822dd-9fab-49cb-b825-fb950b0f4747.png" alt="Cover" height=260 /><br>
 
-      > 例：「 3 」「 t 」「 e 」「 r 」「 r 」「 a 」一系列「 terra 」小寫英文單字在選單中。
+
+      > 例：「 3 」「 t 」「 e 」「 r 」「 r 」「 a 」一系列「 terra 」開頭小寫英文單字在選單中。
 
       > 例：「 3 」「 t 」「 e 」「 r 」「 r 」「 a 」「 ; 」調出全大寫，如：「 TERRA 」。
 
       > 例：「 3 」「 t 」「 e 」「 r 」「 r 」「 a 」「 ; 」「 ; 」調出首字母大寫或大小寫混合，如：「 Terra 」。
+
+      > 例：「 3 」「 a 」「 l 」「 i 」「 t 」「 t 」「 l 」「 e 」一系列「 a little 」開頭小寫英文片語在選單中。
 
       - 初始排序依照字數。先前版本因 comment 注釋與出字兩方案融合為一方案，把注釋字數也算入，使排序出錯，已修正。
 
@@ -66,7 +72,7 @@ Windows 用戶請注意！使用該功能請置入文件中提供的 custom.yaml
 
         ↑ 可同一般英漢字典，以字母 A~Z 排序
 
-      - 內含 120 萬大小寫單字 40 萬翻譯條目。
+      - 內含 120 萬大小寫單字 40 萬翻譯條目；近 80 萬大小寫片語 36 萬多翻譯條目。
 
       - Windows 整頁提示碼太多程式會崩潰，故精簡注釋，如下圖。
 
