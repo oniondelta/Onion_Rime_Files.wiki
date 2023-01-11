@@ -44,20 +44,25 @@ Windows 用戶請注意！使用該功能請置入文件中提供的 custom.yaml
 
    - 含片語詞彙，空格輸入「 , 」。
 
-   - 「 a-z 」＋「 ; 」調出全大寫。
+   - 「 a-z 」＋「 ; 」調出首字母大寫或大小寫混合。
 
-   - 「 a-z 」＋「 ; 」「 ; 」調出首字母大寫或大小寫混合。
+   - 「 a-z 」＋「 ; 」「 ; 」調出全大寫。
+
+   - 「 a-z 」＋「 ; 」「 / 」全小寫，不限定字典裡的字彙。
+
+   - 「 a-z 」＋「 ; 」「 ' 」全小寫，不限定字典裡的字彙。
+
 
       <img src="https://user-images.githubusercontent.com/54584047/209652981-1a5c7708-a728-4db0-a69d-b0609a1c3e1c.png" alt="Cover" height=300 />
-      <img src="https://user-images.githubusercontent.com/54584047/210781539-a7260c0c-c6b8-4537-8b28-07e33136d5e3.png" alt="Cover" height=60 />
-      <img src="https://user-images.githubusercontent.com/54584047/210781557-09dc209e-259f-4701-8f55-8f7d06b08b55.png" alt="Cover" height=60 />
+      <img src="https://user-images.githubusercontent.com/54584047/211907833-6f737016-a8b1-406e-b21d-e2a1695806ed.png" alt="Cover" height=60 />
+      <img src="https://user-images.githubusercontent.com/54584047/211907944-dd536ae7-167e-4adc-a6f6-04442839003c.png" alt="Cover" height=60 />
       <img src="https://user-images.githubusercontent.com/54584047/211877259-8fd92323-4b71-4452-85b7-dce2d51ce29e.png" alt="Cover" height=260 /><br>
 
       > 例：「 3 」「 t 」「 e 」「 r 」「 r 」「 a 」一系列「 terra 」開頭小寫英文單字在選單中。
 
-      > 例：「 3 」「 t 」「 e 」「 r 」「 r 」「 a 」「 ; 」調出全大寫，如：「 TERRA 」。
+      > 例：「 3 」「 t 」「 e 」「 r 」「 r 」「 a 」「 ; 」首字母大寫或大小寫混合，如：「 Terra 」。
 
-      > 例：「 3 」「 t 」「 e 」「 r 」「 r 」「 a 」「 ; 」「 ; 」調出首字母大寫或大小寫混合，如：「 Terra 」。
+      > 例：「 3 」「 t 」「 e 」「 r 」「 r 」「 a 」「 ; 」「 ; 」全大寫，如：「 TERRA 」。
 
       > 例：「 3 」「 a 」「 , 」「 l 」「 i 」「 t 」「 t 」「 l 」「 e 」一系列「 a little 」開頭小寫英文片語在選單中。
 
