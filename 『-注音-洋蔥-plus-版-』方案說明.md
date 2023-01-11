@@ -44,14 +44,13 @@ Windows 用戶請注意！使用該功能請置入文件中提供的 custom.yaml
 
    - 含片語詞彙，空格輸入「 , 」。
 
-   - 「 a-z 」＋「 ; 」調出首字母大寫或大小寫混合。
+   - 「 a-z 」＋「 ; 」首字母大寫或大小寫混合。
 
-   - 「 a-z 」＋「 ; 」「 ; 」調出全大寫。
+   - 「 a-z 」＋「 ; 」「 ; 」全大寫。
+
+   - 「 a-z 」＋「 ; 」「 ' 」首字母大寫，同時空格後也大寫。
 
    - 「 a-z 」＋「 ; 」「 / 」全小寫，不限定字典裡的字彙。
-
-   - 「 a-z 」＋「 ; 」「 ' 」全小寫，不限定字典裡的字彙。
-
 
       <img src="https://user-images.githubusercontent.com/54584047/209652981-1a5c7708-a728-4db0-a69d-b0609a1c3e1c.png" alt="Cover" height=300 />
       <img src="https://user-images.githubusercontent.com/54584047/211907833-6f737016-a8b1-406e-b21d-e2a1695806ed.png" alt="Cover" height=60 />
