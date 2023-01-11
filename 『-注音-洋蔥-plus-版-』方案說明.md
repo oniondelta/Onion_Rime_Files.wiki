@@ -40,9 +40,9 @@ Windows 用戶請注意！使用該功能請置入文件中提供的 custom.yaml
 
    - 可輸入含大寫單字為方便之附帶功能，該項目主要精神為《英漢字典》。為同字典爬找精神，翻譯只在小寫。全大寫和大小寫混雜單字無翻譯。
 
-   - 含大寫單字，需打全部碼加後綴「 ; 」或「 ; 」「 ; 」才能調出。防撞碼、版面整潔等考量因素，故後綴鍵位如此設置。
+   - 含大寫單字，加後綴「 ; 」或「 ; 」「 ; 」調出。
 
-   - 含片語詞彙，空格不需輸入，直接連打即可。
+   - 含片語詞彙，空格輸入「 , 」。
 
    - 「 a-z 」＋「 ; 」調出全大寫。
 
@@ -51,8 +51,7 @@ Windows 用戶請注意！使用該功能請置入文件中提供的 custom.yaml
       <img src="https://user-images.githubusercontent.com/54584047/209652981-1a5c7708-a728-4db0-a69d-b0609a1c3e1c.png" alt="Cover" height=300 />
       <img src="https://user-images.githubusercontent.com/54584047/210781539-a7260c0c-c6b8-4537-8b28-07e33136d5e3.png" alt="Cover" height=60 />
       <img src="https://user-images.githubusercontent.com/54584047/210781557-09dc209e-259f-4701-8f55-8f7d06b08b55.png" alt="Cover" height=60 />
-      <img src="https://user-images.githubusercontent.com/54584047/211678292-2d8822dd-9fab-49cb-b825-fb950b0f4747.png" alt="Cover" height=260 /><br>
-
+      <img src="https://user-images.githubusercontent.com/54584047/211877259-8fd92323-4b71-4452-85b7-dce2d51ce29e.png" alt="Cover" height=260 /><br>
 
       > 例：「 3 」「 t 」「 e 」「 r 」「 r 」「 a 」一系列「 terra 」開頭小寫英文單字在選單中。
 
@@ -60,13 +59,13 @@ Windows 用戶請注意！使用該功能請置入文件中提供的 custom.yaml
 
       > 例：「 3 」「 t 」「 e 」「 r 」「 r 」「 a 」「 ; 」「 ; 」調出首字母大寫或大小寫混合，如：「 Terra 」。
 
-      > 例：「 3 」「 a 」「 l 」「 i 」「 t 」「 t 」「 l 」「 e 」一系列「 a little 」開頭小寫英文片語在選單中。
+      > 例：「 3 」「 a 」「 , 」「 l 」「 i 」「 t 」「 t 」「 l 」「 e 」一系列「 a little 」開頭小寫英文片語在選單中。
 
-      - 內含 120 萬大小寫單字 40 萬翻譯條目；近 80 萬大小寫片語 36 萬多翻譯條目。
+      - 含 88 萬單字片語；76 萬多翻譯條目。非特殊大寫和首字母大寫用 lua 功能生成。
 
       - 初始排序依照字數。
 
-      - 「 control 」+「 ` 」點選「無排 → 序排」可開關，或快捷鍵「 control 」+「 ] 」，可如一般〔英漢字典〕，以字母 A~Z 排序，該狀態無片語詞彙。
+      - 「 control 」+「 ` 」點選「無排 → 序排」或快捷鍵「 control 」+「 ] 」，可如一般〔英漢字典〕，以字母 A~Z 排序。
 
       - 某些字母，如：「s」，開頭單字數量太龐大，再用「序排」轉換極吃效能，甚至出現漏出字母的 bug。打長一點，再用快捷鍵「 control 」+「 ] 」轉換爬找，避免效能不及產生 bug。
 
