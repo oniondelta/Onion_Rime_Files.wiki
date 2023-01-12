@@ -60,7 +60,7 @@
 
       > 「 / 」「 / 」為〈其他單音字母〉〔次後綴〕(可能會彼此合併)
 
-      > 《韓語》編碼為[韓文 HNC 鍵位](https://github.com/oniondelta/Hangul_Rime_Files/blob/master/Hangul_HNC/README.md)
+      > 《韓語》編碼為[韓文 HNC 鍵位](https://github.com/oniondelta/Hangul_Rime_Files/blob/main/Hangul_HNC/README.md)
 
     #### 《拉丁》全碼
 
@@ -96,7 +96,7 @@
 
     - 拉丁：[洋蔥西歐字母形碼介紹](https://github.com/oniondelta/Latin_Greek_Cyrillic_Rime_Files/blob/main/README_introduction.md)、[洋蔥西歐字母形碼範例說明](https://github.com/oniondelta/Latin_Greek_Cyrillic_Rime_Files/blob/main/README_explanation.md)
 
-    - 韓文：[韓文 HNC 鍵位](https://github.com/oniondelta/Hangul_Rime_Files/blob/master/Hangul_HNC/README.md)
+    - 韓文：[韓文 HNC 鍵位](https://github.com/oniondelta/Hangul_Rime_Files/blob/main/Hangul_HNC/README.md)
 
     - 日文：[日語羅馬字輸入](https://github.com/oniondelta/Onion_Rime_Files/blob/main/img/Gojuuon.jpg)
 
