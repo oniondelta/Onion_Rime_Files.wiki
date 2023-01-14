@@ -78,6 +78,10 @@
 
  - 「 ' 」「 / 」「 ' 」接「 a-z 」，輸入各種形式開頭大寫字母。
 
+ - 輸入「 , 」為空格。
+
+ - 輸入符號「 - 」、「 ' 」、「 . 」、「 / 」可出相同符號。
+
     <img src="https://user-images.githubusercontent.com/54584047/209670382-3c74220f-2940-46be-b9a9-8e3ad7a48c2f.png" alt="Cover" height=180 />
     <img src="https://user-images.githubusercontent.com/54584047/209670389-b6af9e14-08e6-43bf-a57d-710709e3ef2c.png" alt="Cover" height=105 /><br>
 
