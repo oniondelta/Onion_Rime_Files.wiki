@@ -55,7 +55,7 @@ Windows 用戶請注意！使用該功能請置入文件中提供的 custom.yaml
    - 「 a-z 」＋「 ; 」「 / 」全小寫，不限定字典裡的字彙。
 
       <img src="https://user-images.githubusercontent.com/54584047/209652981-1a5c7708-a728-4db0-a69d-b0609a1c3e1c.png" alt="Cover" height=300 />
-      <img src="https://user-images.githubusercontent.com/54584047/211877259-8fd92323-4b71-4452-85b7-dce2d51ce29e.png" alt="Cover" height=260 />
+      <img src="https://user-images.githubusercontent.com/54584047/212472781-f4475335-0074-4ff2-b40e-ed1ac6381857.png" alt="Cover" height=260 />
       <img src="https://user-images.githubusercontent.com/54584047/211907833-6f737016-a8b1-406e-b21d-e2a1695806ed.png" alt="Cover" height=60 />
       <img src="https://user-images.githubusercontent.com/54584047/211907944-dd536ae7-167e-4adc-a6f6-04442839003c.png" alt="Cover" height=60 /><br>
 
