@@ -49,6 +49,8 @@
 
 - 置換鼠鬚管 librime 核心：
 
+  > 解壓縮 `rime-xxxx-macOS.tar.bz2` 於底下 `dist/lib` 尋找 `librime.x.x.x.dylib` 檔
+
   > `librime.1.7.3.dylib` 或 `librime.1.8.3.dylib` 更名為 `librime.1.dylib`
 
   > 於 `/Library/Input Methods/Squirrel.app/Contents/Frameworks` 置換 `librime.1.dylib` 同名檔案
@@ -88,6 +90,8 @@
     > 如上方變舊版可從該處找尋更新版：https://github.com/hchunhui/librime-lua/actions
 
 - 置換小狼毫 librime 核心：
+
+  > 解壓縮 `rime-xxxx-Windows.7z` 於底下 `dist/lib` 尋找 `rime.dll` 檔
 
   > 於 `C:\Program Files (x86)\Rime\weasel-0.14.3\` 置換 `rime.dll` 同名檔案。
 
