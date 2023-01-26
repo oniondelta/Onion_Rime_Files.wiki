@@ -15,7 +15,7 @@
 
 自行編譯最新版，所有選項切換時都會顯示狀態。
 
-有用到 librime-charcode 不好附加，如有用到，推薦依賴官方編譯版，用替換 librime 核心方式。
+有用到 librime-charcode 不好在編譯時附加，如有用到，可用替換 librime 核心方式。
 
 編譯方法請見：[鼠鬚管主程式編譯](https://github.com/oniondelta/Onion_Rime_Files/wiki/%E9%BC%A0%E9%AC%9A%E7%AE%A1%E4%B8%BB%E7%A8%8B%E5%BC%8F%E7%B7%A8%E8%AD%AF)
 
