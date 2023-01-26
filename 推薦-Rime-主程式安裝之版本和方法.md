@@ -49,9 +49,9 @@
 
 - 置換鼠鬚管 librime 核心：
 
-  > 解壓縮 `rime-xxxx-macOS.tar.bz2` 於底下 `dist/lib` 尋找 `librime.x.x.x.dylib` 檔
+  > 解壓縮 `rime-xxxx-macOS.tar.bz2` 於底下 `dist/lib` 尋找 `librime.x.x.x.dylib`（ librime.1.7.3.dylib 或 librime.1.8.3.dylib ）
 
-  > `librime.1.7.3.dylib` 或 `librime.1.8.3.dylib` 更名為 `librime.1.dylib`
+  > `librime.x.x.x.dylib` 更名為 `librime.1.dylib`
 
   > 於 `/Library/Input Methods/Squirrel.app/Contents/Frameworks` 置換 `librime.1.dylib` 同名檔案
 
