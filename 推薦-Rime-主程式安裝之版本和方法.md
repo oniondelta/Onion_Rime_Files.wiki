@@ -31,7 +31,7 @@
 
     > 內含 librime-octagram、librime-lua、librime-charcode 三個功能插件。
 
-    > 需登入 GitHub。
+    > 以下連結須登入 GitHub，否則無法下載！
 
     > https://github.com/rime/librime/suites/10581767960/artifacts/527049694
 
@@ -41,7 +41,7 @@
 
     > 此版 librime 核心沒封裝 librime-octagram 和 librime-charcode 功能插件。
 
-    > 需登入 GitHub。
+    > 以下連結須登入 GitHub，否則無法下載！
 
     > https://github.com/hchunhui/librime-lua/suites/10375614145/artifacts/511845526
 
@@ -71,7 +71,7 @@
 
     > 內含 librime-octagram、librime-lua、librime-charcode 三個功能插件。
 
-    > 需登入 GitHub。
+    > 以下連結須登入 GitHub，否則無法下載！
 
     > https://github.com/rime/librime/suites/10581767960/artifacts/527049694
 
@@ -81,7 +81,7 @@
 
     > 此版 librime 核心沒封裝 librime-octagram 和 librime-charcode 功能插件。
 
-    > 需登入 GitHub。
+    > 以下連結須登入 GitHub，否則無法下載！
 
     > https://github.com/hchunhui/librime-lua/suites/10375614145/artifacts/511845526
 
