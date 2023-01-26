@@ -11,11 +11,11 @@
 
 ### 自行編譯：
 
-鼠鬚管官方編譯版本，在簡繁、中英等預設選項切換時會顯示狀態，但自行設定之選項則不顯示。
+鼠鬚管官方編譯版本，在簡繁、中英等預設選項切換時會顯示狀態，其他方式之前測試好像會不顯示？！
 
 自行編譯最新版，所有選項切換時都會顯示狀態。
 
-還有下方說明外掛組件是否齊全和版本新舊因素，自行編譯其問題皆全解決。
+有用到 librime-charcode 不好附加，如有用到，推薦依賴官方編譯版，用替換 librime 核心方式。
 
 編譯方法請見：[鼠鬚管主程式編譯](https://github.com/oniondelta/Onion_Rime_Files/wiki/%E9%BC%A0%E9%AC%9A%E7%AE%A1%E4%B8%BB%E7%A8%8B%E5%BC%8F%E7%B7%A8%E8%AD%AF)
 
@@ -27,27 +27,29 @@
 
 - 下載較新 librime 核心（兩版本依需擇一下載即可）：
 
-  - 含最新版 librime-lua 之核心（推薦）：
+  - librime 官方下載（推薦）：
 
-    > 確保 librime-lua 版本為最新。
+    > 內含 librime-octagram、librime-lua、librime-charcode 三個功能插件。
 
-    > 此版 librime 核心沒封裝 librime-octagram 該外掛。
+    > 需登入 GitHub。
 
-    > https://github.com/hchunhui/librime-lua/suites/9748346318/artifacts/467986280
+    > https://github.com/rime/librime/suites/10581767960/artifacts/527049694
+
+    > 如上方變舊版可從該處找尋更新版：https://github.com/rime/librime/actions
+
+  - librime-lua 官方下載：
+
+    > 此版 librime 核心沒封裝 librime-octagram 和 librime-charcode 功能插件。
+
+    > 需登入 GitHub。
+
+    > https://github.com/hchunhui/librime-lua/suites/10375614145/artifacts/511845526
 
     > 如上方變舊版可從該處找尋更新版：https://github.com/hchunhui/librime-lua/actions
 
-  - 含 librime-octagram 之核心：
-
-    > 如有用到 librime-octagram 該功能插件，可從 Rime 官方下載更新版 librime 核心。
-
-    > 下載含 plusins 字眼版本才含外掛插件，但該版 librime-lua 版本舊了許多。
-
-    > https://github.com/rime/librime/releases
-
 - 置換鼠鬚管 librime 核心：
 
-  > `librime.1.7.3.dylib` 更名為 `librime.1.dylib`
+  > `librime.1.7.3.dylib` 或 `librime.1.8.3.dylib` 更名為 `librime.1.dylib`
 
   > 於 `/Library/Input Methods/Squirrel.app/Contents/Frameworks` 置換 `librime.1.dylib` 同名檔案
 
@@ -65,23 +67,25 @@
 
 - 下載較新 librime 核心（兩版本依需擇一下載即可）：
 
-  - 含最新版 librime-lua 之核心（推薦）：
+  - librime 官方下載（推薦）：
 
-    > 確保 librime-lua 版本為最新。
+    > 內含 librime-octagram、librime-lua、librime-charcode 三個功能插件。
 
-    > 此版 librime 核心沒封裝 librime-octagram 該外掛。
+    > 需登入 GitHub。
 
-    > https://github.com/hchunhui/librime-lua/suites/9748346318/artifacts/467986280
+    > https://github.com/rime/librime/suites/10581767960/artifacts/527049694
+
+    > 如上方變舊版可從該處找尋更新版：https://github.com/rime/librime/actions
+
+  - librime-lua 官方下載：
+
+    > 此版 librime 核心沒封裝 librime-octagram 和 librime-charcode 功能插件。
+
+    > 需登入 GitHub。
+
+    > https://github.com/hchunhui/librime-lua/suites/10375614145/artifacts/511845526
 
     > 如上方變舊版可從該處找尋更新版：https://github.com/hchunhui/librime-lua/actions
-
-  - 含 librime-octagram 之核心：
-
-    > 如有用到 librime-octagram 該功能插件，可從 Rime 官方下載更新版 librime 核心。
-
-    > 下載含 plusins 字眼版本才含外掛插件，但該版 librime-lua 版本舊了許多。
-
-    > https://github.com/rime/librime/releases
 
 - 置換小狼毫 librime 核心：
 
