@@ -1,6 +1,6 @@
 ## 前言
 
-官方於各系統編譯之核心版本不一，網友編譯版本紛多。其 librime 核心新舊和其外掛組件（如：librime-lua）有無和版本新舊不一定符合相容方案設置，故說明之。
+官方於各系統編譯之核心版本不一，網友編譯版本紛多。其 librime 核心新舊和其外掛組件（如：librime-lua）有無、版本新舊，不一定相容方案設置，故說明之。
 
 不是相同 Rime 主程式版本號，內容功能就一樣，參看：[Rime 入門需知](https://github.com/oniondelta/Onion_Rime_Files/wiki/Rime-%E5%85%A5%E9%96%80%E9%9C%80%E7%9F%A5)
 
@@ -9,6 +9,8 @@
 ## Mac 鼠鬚管
 
 以下「自行編譯」或「依賴官方編譯版」，兩者擇其一即可。
+
+20230131 直接使用[官方最新編譯](https://github.com/rime/squirrel/releases)即可相容方案設置。之後如果本方案設置使用新功能或函數，再使用下列方法。
 
 ### 自行編譯：
 
@@ -50,7 +52,7 @@
 
   > 於 `/Library/Input Methods/Squirrel.app/Contents/Frameworks` 置換 `librime.1.dylib` 同名檔案
 
-- 完成後『務必重開機』
+- 完成後『建議重開機』
 
 ## Win 小狼毫
 
@@ -84,10 +86,14 @@
 
 - 置換小狼毫 librime 核心：
 
+  > 於「工作管理員」把「小狼毫算法服務」結束工作。
+
   > 解壓縮 `rime-xxxx-Windows.7z` 於底下 `dist/lib` 尋找 `rime.dll` 檔
 
   > 於 `C:\Program Files (x86)\Rime\weasel-0.14.3\` 置換 `rime.dll` 同名檔案。
 
-- 完成後『務必重開機』
+  > 點擊開始選單「小狼毫輸入法」中的「小狼毫算法服務」和「【小狼毫】重新部署」。
+
+- 完成後『建議重開機』
 
 
