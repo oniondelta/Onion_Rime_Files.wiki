@@ -30,7 +30,7 @@
 
     > 內含 librime-octagram、librime-lua、librime-charcode 三個功能插件。
 
-    > https://github.com/rime/librime/releases/tag/1.8.3
+    > https://github.com/rime/librime/releases
 
     > 可從該處找尋更新版：https://github.com/rime/librime/actions ，須登入 GitHub，否則無法下載！
 
@@ -70,7 +70,7 @@
 
     > 內含 librime-octagram、librime-lua、librime-charcode 三個功能插件。
 
-    > https://github.com/rime/librime/releases/tag/1.8.3
+    > https://github.com/rime/librime/releases
 
     > 可從該處找尋更新版：https://github.com/rime/librime/actions ，須登入 GitHub，否則無法下載！
 
