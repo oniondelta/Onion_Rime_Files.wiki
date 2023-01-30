@@ -1,6 +1,6 @@
 ## 前言
 
-官方編譯版本太舊，網友編譯版本紛多。其 librime 核心新舊和其外掛組件（如：librime-lua）有無和版本新舊不一定符合需求，故說明之。
+官方於各系統編譯之核心版本不一，網友編譯版本紛多。其 librime 核心新舊和其外掛組件（如：librime-lua）有無和版本新舊不一定符合相容方案設置，故說明之。
 
 不是相同 Rime 主程式版本號，內容功能就一樣，參看：[Rime 入門需知](https://github.com/oniondelta/Onion_Rime_Files/wiki/Rime-%E5%85%A5%E9%96%80%E9%9C%80%E7%9F%A5)
 
