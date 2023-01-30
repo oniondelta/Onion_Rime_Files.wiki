@@ -52,6 +52,8 @@
 
   > 於 `/Library/Input Methods/Squirrel.app/Contents/Frameworks` 置換 `librime.1.dylib` 同名檔案
 
+  > 「重新部署」
+
 - 完成後『建議重開機』
 
 ## Win 小狼毫
