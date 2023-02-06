@@ -122,3 +122,5 @@
 
    > 運算符可用英文輸入：‹+ a› ‹- r› ‹* x› ‹/ v› ‹^ s› ‹ ( q› ‹ ) w› 
 
+    <img src="https://user-images.githubusercontent.com/54584047/217095355-60ac4e67-5b60-49ca-b5a7-12a40172e048.png" alt="Cover" height=90 /><br>
+
