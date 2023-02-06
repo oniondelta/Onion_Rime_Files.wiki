@@ -117,6 +117,6 @@
 
    > 觸發條件為數字後加運算符。
 
-   > 運算符可用英文輸入：‹+ a› ‹- r› ‹* x› ‹/ v› ‹^ s› ‹ ( q› ‹ ) w› 
+   > 運算符可用英文輸入：‹ + a› ‹ - r› ‹ * x› ‹ / v› ‹ ^ s› ‹ ( q› ‹ ) w› 
 
     <img src="https://user-images.githubusercontent.com/54584047/217096580-6c7c82bc-3ead-4c16-bdef-2047cd730b57.png" alt="Cover" height=90 /><br>
