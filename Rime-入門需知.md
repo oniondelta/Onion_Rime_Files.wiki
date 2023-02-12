@@ -53,6 +53,7 @@
   > %APPDATA%\Rime  ( Windows 小狼毫 )
   > ~/Library/Rime  ( Mac OS 鼠鬚管 )
   > ~/.config/ibus/rime  ( Linux 中州韻 )
+  > ~/.local/share/fcitx5/rime ( Linux )
   > ~/.config/fcitx/rime  ( Linux )
   > ```
 
