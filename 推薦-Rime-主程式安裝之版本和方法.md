@@ -64,7 +64,11 @@
 
   > 該版最大特色為候選框可設定圓角和陰影。
 
-  > https://github.com/fxliang/weasel/releases
+  > 該版較舊版本：https://github.com/fxliang/weasel/releases
+
+  > 該版於上方連結 releases 中好似不再發佈更新，改至 https://github.com/fxliang/weasel/actions ，需登入 GitHub。
+
+  > 該版最新 librime 核心和 librime-lua 已經為最新，如沒用到其他插件，可不用進行下面動作。
 
 - 下載較新 librime 核心（兩版本依需擇一下載即可）：
 
