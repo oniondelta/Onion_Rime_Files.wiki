@@ -68,7 +68,7 @@
 
   > 該版於上方連結 releases 中好似不再發佈更新，改至 https://github.com/fxliang/weasel/actions ，需登入 GitHub。
 
-  > 該版最新 librime 核心和 librime-lua 已經為最新，如沒用到其他外掛組件，可不用進行下面動作。
+  > 20230411 該版最新 librime 核心和 librime-lua 已經為最新，除非有進一步更新，可不用進行下面動作。
 
 - 下載較新 librime 核心（兩版本依需擇一下載即可）：
 
