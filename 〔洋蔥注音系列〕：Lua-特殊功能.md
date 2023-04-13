@@ -55,10 +55,11 @@
 
     > 數字可含小數點和負號。
 
-    <img src="https://user-images.githubusercontent.com/54584047/209668888-b3b178e7-7061-47b7-901e-e45048f0578c.png" alt="Cover" height=180 />
-    <img src="https://user-images.githubusercontent.com/54584047/209668903-cc247fe0-4f02-4ade-b669-ab207b1ba468.png" alt="Cover" height=180 />
-    <img src="https://user-images.githubusercontent.com/54584047/209668928-12e76b9b-e93a-4fdf-8b42-9b186817e699.png" alt="Cover" height=180 />
-    <img src="https://user-images.githubusercontent.com/54584047/209668948-8bf31747-a8c5-436c-9ee8-19ab8d7659b9.png" alt="Cover" height=105 /><br>
+    <img src="https://user-images.githubusercontent.com/54584047/231754556-26f7ea6f-8b6e-46c7-9325-d45d9f54860b.png" alt="Cover" height=180 />
+    <img src="https://user-images.githubusercontent.com/54584047/231754716-6b15484a-daeb-4daa-bc02-ab2cba8b2ef4.png" alt="Cover" height=180 />
+    <img src="https://user-images.githubusercontent.com/54584047/231754965-0d1ca3d4-db93-4d6b-ace4-051f6edd4c62.png" alt="Cover" height=180 />
+    <img src="https://user-images.githubusercontent.com/54584047/231755255-7fa6d382-9fdb-4a20-8b30-4da03f9b788c.png" alt="Cover" height=180 />
+    <img src="https://user-images.githubusercontent.com/54584047/231755360-6b7d9a70-047f-462d-8772-b787584b942e.png" alt="Cover" height=60 /><br>
 
 
  - 「 ` 」加長串的「0-9」，可打出長串阿拉伯數字。
@@ -81,10 +82,11 @@
  - 啟始鍵後輸入符號「 - 」、「 ' 」、「 . 」、「 , 」、「 / 」可出相同符號。
 
     <img src="https://user-images.githubusercontent.com/54584047/209670382-3c74220f-2940-46be-b9a9-8e3ad7a48c2f.png" alt="Cover" height=180 />
-    <img src="https://user-images.githubusercontent.com/54584047/209670389-b6af9e14-08e6-43bf-a57d-710709e3ef2c.png" alt="Cover" height=105 /><br>
+    <img src="https://user-images.githubusercontent.com/54584047/231756320-8413d649-7c42-46e0-84fb-e215669b2245.png" alt="Cover" height=160 /><br>
 
-    <img src="https://user-images.githubusercontent.com/54584047/209670406-469383ba-112e-4552-a417-d60b648118be.png" alt="Cover" height=180 />
-    <img src="https://user-images.githubusercontent.com/54584047/209670425-24da6842-30d1-42c4-a051-b1b2bca78899.png" alt="Cover" height=180 /><br>
+    <img src="https://user-images.githubusercontent.com/54584047/231756947-241a275c-27d8-4223-9e17-7dba24fcf326.png" alt="Cover" height=180 />
+    <img src="https://user-images.githubusercontent.com/54584047/231757225-aa03180a-4d41-46e7-8fb0-294f74b74f50.png" alt="Cover" height=180 />
+    <img src="https://user-images.githubusercontent.com/54584047/231757502-a571ed72-205a-43f3-b014-98afbeb9094b.png" alt="Cover" height=60 /><br>
 
 
 ## 【Unicode內碼】
