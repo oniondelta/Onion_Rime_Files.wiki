@@ -4,7 +4,7 @@
 
 雙拼版功能啟始鍵「 ' 」「 / 」替換為「 \` 」。
 
-啟始鍵後，可直接用小鍵盤輸入數字，此時小鍵盤作用非選字，為【各種形式數字】和【簡易計算機】。
+啟始鍵後，小鍵盤可直輸數字，此時小鍵盤作用非選字，為[【各種形式數字】](https://github.com/oniondelta/Onion_Rime_Files/wiki/%E3%80%94%E6%B4%8B%E8%94%A5%E6%B3%A8%E9%9F%B3%E7%B3%BB%E5%88%97%E3%80%95%EF%BC%9ALua-%E7%89%B9%E6%AE%8A%E5%8A%9F%E8%83%BD#%E5%90%84%E7%A8%AE%E5%BD%A2%E5%BC%8F%E6%95%B8%E5%AD%97)和[【簡易計算機】](https://github.com/oniondelta/Onion_Rime_Files/wiki/%E3%80%94%E6%B4%8B%E8%94%A5%E6%B3%A8%E9%9F%B3%E7%B3%BB%E5%88%97%E3%80%95%EF%BC%9ALua-%E7%89%B9%E6%AE%8A%E5%8A%9F%E8%83%BD#%E7%B0%A1%E6%98%93%E8%A8%88%E7%AE%97%E6%A9%9F)。
 
 
 ## 【網址和E-Mail】
