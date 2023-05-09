@@ -32,8 +32,6 @@
 
 ### ＊ 啟始鍵「 3 」《英漢字典》
 
-Windows 用戶請注意！使用該功能請置入文件中提供的 custom.yaml 檔，避免程式崩潰，請見[相關說明](https://github.com/oniondelta/Onion_Rime_Files/wiki/%E6%B4%8B%E8%94%A5%E7%89%88%E9%9B%BB%E8%85%A6-Rime-%E6%96%B9%E6%A1%88%E5%AE%89%E8%A3%9D%E8%88%87%E4%BF%AE%E6%94%B9#%E5%9C%A8-windows-%E4%B8%8A%E4%BD%BF%E7%94%A8%E6%B4%8B%E8%94%A5%E6%B3%A8%E9%9F%B3-plus-%E7%89%88%E5%92%8C-mixin-%E7%89%88%E8%AB%8B%E6%B3%A8%E6%84%8F)！
-
    - 提示碼 ( comment ) 作為《英漢字典》英翻中注釋。
 
    - 輸入〔英文單字〕開頭幾個字母即可爬找。
