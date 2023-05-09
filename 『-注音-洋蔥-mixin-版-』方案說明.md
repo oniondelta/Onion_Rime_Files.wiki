@@ -347,19 +347,22 @@
 
  - 上下分行之同顯模式不適合  style/inline_preedit:  為 true 形式。
 
-    ↓ Paragraph 樣式（ Mac 專用）
+    ↓ Back 樣式（方案預設）
 
-    <img src="https://user-images.githubusercontent.com/54584047/209631880-098cd679-0ec9-4e20-b617-84d7e16e7de5.png" alt="Cover" height=250 />
-    <img src="https://user-images.githubusercontent.com/54584047/209943023-0a8b255c-339b-4b63-a6f4-d6f050b58abe.png" alt="Cover" height=250 /><br>
+    <img src="https://github.com/oniondelta/Onion_Rime_Files/assets/54584047/757f79aa-4d5e-4d38-8770-2ad3586fd0d8" alt="Cover" height=200 />
+
+    ↓ Separate 樣式（方案預設）
+
+    <img src="https://github.com/oniondelta/Onion_Rime_Files/assets/54584047/f26401c1-877e-4b8d-a6cc-252023200f45" alt="Cover" height=200 />
 
     ↓ Insert 樣式
 
-    ![圖片](https://user-images.githubusercontent.com/54584047/209631960-e7ba5588-ef1c-40f0-9ca0-46df7b02c1a1.png)
+    <img src="https://user-images.githubusercontent.com/54584047/209631960-e7ba5588-ef1c-40f0-9ca0-46df7b02c1a1.png" alt="Cover" height=200 />
 
-    ↓ Back 樣式（方案預設）
+    ↓ Paragraph 樣式（ Mac 專用）
 
-    ![圖片](https://user-images.githubusercontent.com/54584047/209632021-e52fd8c3-8867-44d0-9aa0-d1edbfd83b92.png)
-
+    <img src="https://user-images.githubusercontent.com/54584047/209631880-098cd679-0ec9-4e20-b617-84d7e16e7de5.png" alt="Cover" height=200 />
+    <img src="https://user-images.githubusercontent.com/54584047/209943023-0a8b255c-339b-4b63-a6f4-d6f050b58abe.png" alt="Cover" height=200 /><br>
 
 ## 【4個衍伸方案】
 
