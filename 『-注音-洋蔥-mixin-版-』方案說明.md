@@ -337,7 +337,7 @@
 
 ### ＊ 注音和英文編碼同顯
 
- - Windows 同顯無法換行（兩行），檔案內有改好舊版同顯之 custom 檔案。
+ - Windows 同顯無法換行（兩行）。
 
  - 多國語言混輸，注音和英文編碼同顯為必須，否則輸入外語時無從參考。
 
@@ -347,16 +347,16 @@
 
  - 上下分行之同顯模式（方案預設）不適合  style/inline_preedit:  為 true 形式。
 
-    ↓ 方案預設 注音和英文編碼同顯（ Mac 適用）
+    ↓ Paragraph 樣式（ Mac 適用）
 
     <img src="https://user-images.githubusercontent.com/54584047/209631880-098cd679-0ec9-4e20-b617-84d7e16e7de5.png" alt="Cover" height=250 />
     <img src="https://user-images.githubusercontent.com/54584047/209943023-0a8b255c-339b-4b63-a6f4-d6f050b58abe.png" alt="Cover" height=250 /><br>
 
-    ↓ 舊二版注音和英文編碼同顯（ Win 顯示無法換行，故採用單行同顯方式）
+    ↓ Insert 樣式
 
     ![圖片](https://user-images.githubusercontent.com/54584047/209631960-e7ba5588-ef1c-40f0-9ca0-46df7b02c1a1.png)
 
-    ↓ 舊一版注音和英文編碼同顯（ Win 也可採用）
+    ↓ Back 樣式
 
     ![圖片](https://user-images.githubusercontent.com/54584047/209632021-e52fd8c3-8867-44d0-9aa0-d1edbfd83b92.png)
 
