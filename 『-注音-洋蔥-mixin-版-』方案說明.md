@@ -352,11 +352,11 @@
     <img src="https://user-images.githubusercontent.com/54584047/209631880-098cd679-0ec9-4e20-b617-84d7e16e7de5.png" alt="Cover" height=250 />
     <img src="https://user-images.githubusercontent.com/54584047/209943023-0a8b255c-339b-4b63-a6f4-d6f050b58abe.png" alt="Cover" height=250 /><br>
 
-    ↓ Insert 樣式（方案預設）
+    ↓ Insert 樣式
 
     ![圖片](https://user-images.githubusercontent.com/54584047/209631960-e7ba5588-ef1c-40f0-9ca0-46df7b02c1a1.png)
 
-    ↓ Back 樣式
+    ↓ Back 樣式（方案預設）
 
     ![圖片](https://user-images.githubusercontent.com/54584047/209632021-e52fd8c3-8867-44d0-9aa0-d1edbfd83b92.png)
 
