@@ -351,7 +351,7 @@
 
     <img src="https://github.com/oniondelta/Onion_Rime_Files/assets/54584047/757f79aa-4d5e-4d38-8770-2ad3586fd0d8" alt="Cover" height=200 />
 
-    ↓ Separate 樣式（方案預設）
+    ↓ Separate 樣式
 
     <img src="https://github.com/oniondelta/Onion_Rime_Files/assets/54584047/f26401c1-877e-4b8d-a6cc-252023200f45" alt="Cover" height=200 />
 
