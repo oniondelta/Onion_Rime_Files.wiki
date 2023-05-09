@@ -345,14 +345,14 @@
 
  - 注音為主，英文編碼提示使用小字。
 
- - 上下分行之同顯模式（方案預設）不適合  style/inline_preedit:  為 true 形式。
+ - 上下分行之同顯模式不適合  style/inline_preedit:  為 true 形式。
 
-    ↓ Paragraph 樣式（ Mac 適用）
+    ↓ Paragraph 樣式（ Mac 專用）
 
     <img src="https://user-images.githubusercontent.com/54584047/209631880-098cd679-0ec9-4e20-b617-84d7e16e7de5.png" alt="Cover" height=250 />
     <img src="https://user-images.githubusercontent.com/54584047/209943023-0a8b255c-339b-4b63-a6f4-d6f050b58abe.png" alt="Cover" height=250 /><br>
 
-    ↓ Insert 樣式
+    ↓ Insert 樣式（方案預設）
 
     ![圖片](https://user-images.githubusercontent.com/54584047/209631960-e7ba5588-ef1c-40f0-9ca0-46df7b02c1a1.png)
 
