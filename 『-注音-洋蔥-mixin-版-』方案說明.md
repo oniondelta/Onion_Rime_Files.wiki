@@ -361,8 +361,8 @@
 
     ↓ Paragraph 樣式（ Mac 專用）
 
-    <img src="https://user-images.githubusercontent.com/54584047/209631880-098cd679-0ec9-4e20-b617-84d7e16e7de5.png" alt="Cover" height=250 />
-    <img src="https://user-images.githubusercontent.com/54584047/209943023-0a8b255c-339b-4b63-a6f4-d6f050b58abe.png" alt="Cover" height=250 /><br>
+    <img src="https://user-images.githubusercontent.com/54584047/209631880-098cd679-0ec9-4e20-b617-84d7e16e7de5.png" alt="Cover" height=240 />
+    <img src="https://user-images.githubusercontent.com/54584047/209943023-0a8b255c-339b-4b63-a6f4-d6f050b58abe.png" alt="Cover" height=240 /><br>
 
 ## 【4個衍伸方案】
 
