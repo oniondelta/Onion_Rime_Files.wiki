@@ -368,13 +368,17 @@
 
 「 mix‧in 」設置〔語言補碼(後綴)〕和〔次後綴〕目的為：選單混雑中文和外語時，更容易調出想要的語言文字。因〔語言補碼(後綴)〕和〔次後綴〕的鍵位設定有許多想法，故衍伸多個相似方案。理解〔語言補碼(後綴)〕和〔次後綴〕含義，萬變不離其宗，邏輯很簡單。
 
-### ＊ ☆注音(洋蔥mix-in版 1 )☆ bo_mixin1.schema.yaml
+### ＊ ☆注音(洋蔥mix-in版 1 )☆ 
+
+  *bo_mixin1.schema.yaml*
 
  - 為上方說明之方案。
 
     ![圖片](https://user-images.githubusercontent.com/54584047/209632757-4927efeb-4bdb-4ed9-8c3e-1a861851a95f.png)
 
-### ＊ ☆注音(洋蔥mix-in版 2 )☆ bo_mixin2.schema.yaml
+### ＊ ☆注音(洋蔥mix-in版 2 )☆ 
+
+  *bo_mixin2.schema.yaml*
 
  - 與 bo_mixin1.schema.yaml 差異為取消〈大小寫〉和〈平片假名〉的〔次後綴〕，〈大小寫〉和〈平片假名〉個別都分配到一個單獨的〔語言補碼〕（聲調）。
 
@@ -395,7 +399,9 @@
     > 該方案較單純易理解，〈大小寫〉和〈平片假名〉輸入準確，但因上條目因素，分有無〔次後綴〕兩種調出方式。鍵位手順上略輸 bo_mixin1.schema.yaml。
 
 
-### ＊ ☆注音(洋蔥mix-in版 3 )☆ bo_mixin3.schema.yaml
+### ＊ ☆注音(洋蔥mix-in版 3 )☆ 
+
+  *bo_mixin3.schema.yaml*
 
  - 與 bo_mixin1.schema.yaml 差異為外語〔語言補碼(聲調)〕不同。
 
@@ -414,7 +420,9 @@
     > 該方案對各語言輸入時，區分最為確定！但〔語言補碼〕延伸到右方，略影響手順。
 
 
-### ＊ ☆注音(洋蔥mix-in版 4 )☆ bo_mixin4.schema.yaml
+### ＊ ☆注音(洋蔥mix-in版 4 )☆ 
+
+  *bo_mixin4.schema.yaml*
 
  - 與 bo_mixin1.schema.yaml 差異為外語〔語言補碼(聲調)〕都設在「空白鍵」。
 
@@ -442,8 +450,6 @@
 某些外語不好混雑於一般輸入，容易混淆錯選，還有因先前錯選電腦記憶而 mapping 出奇怪的組合。如：A、А、Α、Ａ，分別為《拉丁》《西里爾》《希臘》《全形》，其 Unicode 編碼不同，增加〔啟始鍵〕前綴去調出特殊外語。
 
  - [ 3 ] ：調出 easy 英文（英漢字典）
-
-    > Windows 用戶請注意！使用該功能請置入這邊提供的 custom.yaml 檔，避免程式崩潰，請見[相關說明](https://github.com/oniondelta/Onion_Rime_Files/wiki/%E6%B4%8B%E8%94%A5%E7%89%88%E9%9B%BB%E8%85%A6-Rime-%E6%96%B9%E6%A1%88%E5%AE%89%E8%A3%9D%E8%88%87%E4%BF%AE%E6%94%B9#%E5%9C%A8-windows-%E4%B8%8A%E4%BD%BF%E7%94%A8%E6%B4%8B%E8%94%A5%E6%B3%A8%E9%9F%B3-plus-%E7%89%88%E5%92%8C-mixin-%E7%89%88%E8%AB%8B%E6%B3%A8%E6%84%8F)！
 
     > 詳細參看『 注音 洋蔥 plus 版 』同功能[相關說明](https://github.com/oniondelta/Onion_Rime_Files/wiki/%E3%80%8E-%E6%B3%A8%E9%9F%B3-%E6%B4%8B%E8%94%A5-plus-%E7%89%88-%E3%80%8F%E6%96%B9%E6%A1%88%E8%AA%AA%E6%98%8E#-%E5%95%9F%E5%A7%8B%E9%8D%B5-3-%E8%8B%B1%E6%BC%A2%E5%AD%97%E5%85%B8)。
 
