@@ -345,7 +345,9 @@
 
  - 注音為主，英文編碼提示使用小字。
 
- - 上下分行之同顯模式不適合  style/inline_preedit:  為 true 形式。
+ - 上下分行之同顯模式（ Paragraph 樣式）不適合  style/inline_preedit:  為 true 形式。
+
+ - 之前設置 options 開關可調整同顯樣式，但當電腦於重載時刻，又打字，太耗效能出現卡頓情形，故取消。目前預設皆為 Back 樣式。
 
     ↓ Back 樣式（方案預設）
 
