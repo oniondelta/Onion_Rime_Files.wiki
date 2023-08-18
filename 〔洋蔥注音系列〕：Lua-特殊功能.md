@@ -128,9 +128,9 @@
 
 ## 【鍵位說明】
 
- - 「 ' 」「 / 」「 k 」接「 k o 」，快捷鍵和操作鍵鍵位說明。
+ - 「 ' 」「 / 」「 k 」接「 k 或 o 」，快捷鍵和操作鍵鍵位說明。
 
- - 「 ' 」「 / 」「 k 」接「 h s j i p 」，外語鍵位（編碼）說明。
+ - 「 ' 」「 / 」「 k 」接「 h s j i p 」，掛接之外語鍵位（編碼）說明。
 
     <img src="https://github.com/oniondelta/Onion_Rime_Files/assets/54584047/5cb25d1e-9294-45b2-ac24-1df063303aa0" alt="Cover" height=180 /><br>
 
