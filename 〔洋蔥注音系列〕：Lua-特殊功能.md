@@ -6,6 +6,7 @@
 
 啟始鍵後，小鍵盤可直輸數字，此時小鍵盤作用非選字，為[【各種形式數字】](https://github.com/oniondelta/Onion_Rime_Files/wiki/%E3%80%94%E6%B4%8B%E8%94%A5%E6%B3%A8%E9%9F%B3%E7%B3%BB%E5%88%97%E3%80%95%EF%BC%9ALua-%E7%89%B9%E6%AE%8A%E5%8A%9F%E8%83%BD#%E5%90%84%E7%A8%AE%E5%BD%A2%E5%BC%8F%E6%95%B8%E5%AD%97)和[【簡易計算機】](https://github.com/oniondelta/Onion_Rime_Files/wiki/%E3%80%94%E6%B4%8B%E8%94%A5%E6%B3%A8%E9%9F%B3%E7%B3%BB%E5%88%97%E3%80%95%EF%BC%9ALua-%E7%89%B9%E6%AE%8A%E5%8A%9F%E8%83%BD#%E7%B0%A1%E6%98%93%E8%A8%88%E7%AE%97%E6%A9%9F)。
 
+各種說明前頭設置數字標號選項，可利用。如設置空碼，後面選項會被方案去重設置給精簡；如選項為說明，用處不大。
 
 ## 【網址和E-Mail】
 
@@ -130,8 +131,11 @@
 
  - 「 ' 」「 / 」「 k 」接「 k 或 o 」，快捷鍵和操作鍵鍵位說明。
 
- - 「 ' 」「 / 」「 k 」接「 h s j i p 」，掛接之外語鍵位（編碼）說明。
+ - 「 ' 」「 / 」「 k 」接「 h s j i p 」，外語鍵位（編碼）說明。
 
-    <img src="https://github.com/oniondelta/Onion_Rime_Files/assets/54584047/5cb25d1e-9294-45b2-ac24-1df063303aa0" alt="Cover" height=180 /><br>
+    <img src="https://github.com/oniondelta/Onion_Rime_Files/assets/54584047/5cb25d1e-9294-45b2-ac24-1df063303aa0" alt="Cover" height=180 />
+
+    <img src="https://github.com/oniondelta/Onion_Rime_Files/assets/54584047/f5160355-479a-4d14-8410-daba463d995a" alt="Cover" height=145 /><br>
+
 
 
