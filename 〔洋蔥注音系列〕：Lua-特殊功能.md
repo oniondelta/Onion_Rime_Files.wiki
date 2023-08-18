@@ -124,3 +124,14 @@
    > 運算符可用英文代替輸入：‹ + a› ‹ - r› ‹ * x› ‹ / v› ‹ ^ s› ‹ ( q› ‹ ) w› 
 
     <img src="https://user-images.githubusercontent.com/54584047/217096580-6c7c82bc-3ead-4c16-bdef-2047cd730b57.png" alt="Cover" height=90 /><br>
+
+
+## 【鍵位說明】
+
+ - 「 ' 」「 / 」「 k 」接「 k o 」，快捷鍵和操作鍵鍵位說明。
+
+ - 「 ' 」「 / 」「 k 」接「 h s j i p 」，外語鍵位（編碼）說明。
+
+    <img src="https://github.com/oniondelta/Onion_Rime_Files/assets/54584047/5cb25d1e-9294-45b2-ac24-1df063303aa0" alt="Cover" height=180 /><br>
+
+
