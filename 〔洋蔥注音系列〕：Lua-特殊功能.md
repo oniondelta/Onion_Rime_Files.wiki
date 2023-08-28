@@ -138,4 +138,14 @@
     <img src="https://github.com/oniondelta/Onion_Rime_Files/assets/54584047/f5160355-479a-4d14-8410-daba463d995a" alt="Cover" height=145 /><br>
 
 
+## 【檔案/程式/網站】
+
+ - 「 ' 」「 / 」「 r 」接「 a-z 」，快捷開啟各種檔案、程式和網站。
+
+ - 「 ' 」「 / 」「 r 」接「 f 」「 t 」，調出上項之 table 文件，由此自定義所要開啟之檔案。
+
+ - 「 ' 」「 / 」「 r 」接「 f 」「 c 」，調出 custom_phrase 短語文件，由此添加詞彙，方便快速輸出。
+
+    <img src="https://github.com/oniondelta/Onion_Rime_Files/assets/54584047/7aa60c12-8a1a-45ed-ad0f-de5df1a766ce" alt="Cover" height=180 /><br>
+
 
