@@ -140,12 +140,13 @@
 
 ## 【檔案/程式/網站】
 
- - 「 ' 」「 / 」「 r 」接「 a-z 」，快捷開啟各種檔案、程式和網站。
+ - 「 ' 」「 / 」「 j 」接「 a-z 」「 上屏鍵 」，快捷開啟各種檔案、程式和網站。
 
- - 「 ' 」「 / 」「 r 」接「 f 」「 t 」，調出上項之 Lua table 文件，由此自定義所要開啟之檔案。
+ - 「 ' 」「 / 」「 j 」接「 t 」「 上屏鍵 」，調出上項之 Lua table 文件，由此自定義所要開啟之檔案。
 
- - 「 ' 」「 / 」「 r 」接「 f 」「 c 」，調出 custom_phrase [短語](https://github.com/oniondelta/Onion_Rime_Files/wiki/%E3%80%94%E6%B4%8B%E8%94%A5%E6%B3%A8%E9%9F%B3%E7%B3%BB%E5%88%97%E3%80%95%EF%BC%9A%E7%9F%AD%E8%AA%9E)文件，由此添加詞彙，方便快速輸出。
+ - 「 ' 」「 / 」「 j 」接「 c 」「 上屏鍵 」，調出 custom_phrase [短語](https://github.com/oniondelta/Onion_Rime_Files/wiki/%E3%80%94%E6%B4%8B%E8%94%A5%E6%B3%A8%E9%9F%B3%E7%B3%BB%E5%88%97%E3%80%95%EF%BC%9A%E7%9F%AD%E8%AA%9E)文件，由此添加詞彙，方便快速輸出。
 
-    <img src="https://github.com/oniondelta/Onion_Rime_Files/assets/54584047/7aa60c12-8a1a-45ed-ad0f-de5df1a766ce" alt="Cover" height=180 /><br>
+    <img src="https://github.com/oniondelta/Onion_Rime_Files/assets/54584047/ad7bd0ee-85bb-411f-b4bd-48bc9b67c908" alt="Cover" height=180 /><br>
+
 
 
