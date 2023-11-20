@@ -127,7 +127,7 @@
     <img src="https://user-images.githubusercontent.com/54584047/217096580-6c7c82bc-3ead-4c16-bdef-2047cd730b57.png" alt="Cover" height=90 /><br>
 
 
-## 【鍵位說明】
+## 【鍵位和編碼】
 
  - 「 ' 」「 / 」「 k 」接「 k 或 o 」，快捷鍵和操作鍵說明。
 
