@@ -131,11 +131,11 @@
 
  - 「 ' 」「 / 」「 k 」接「 k 或 o 」，快捷鍵和操作鍵鍵位說明。
 
- - 「 ' 」「 / 」「 k 」接「 h s j i p 」，外語鍵位（編碼）說明。
+ - 「 ' 」「 / 」「 k 」接「 h s j i p g c 」，外語鍵位（編碼）說明。
 
-    <img src="https://github.com/oniondelta/Onion_Rime_Files/assets/54584047/5cb25d1e-9294-45b2-ac24-1df063303aa0" alt="Cover" height=180 />
+    <img src="https://github.com/oniondelta/Onion_Rime_Files/assets/54584047/79e317d5-fb77-4883-9b6a-403cd62c16ed" alt="Cover" height=180 />
 
-    <img src="https://github.com/oniondelta/Onion_Rime_Files/assets/54584047/f5160355-479a-4d14-8410-daba463d995a" alt="Cover" height=145 /><br>
+    <img src="https://github.com/oniondelta/Onion_Rime_Files/assets/54584047/101d60ec-4b01-459a-b667-3c812f93c1b6" alt="Cover" height=125 /><br>
 
 
 ## 【快捷開啟】
