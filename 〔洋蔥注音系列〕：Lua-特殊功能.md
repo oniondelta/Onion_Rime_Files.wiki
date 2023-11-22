@@ -96,13 +96,13 @@
 
  - 「 ' 」「 / 」「 e 」接「 0-9a-f 」，網頁百分號/URL編碼 （Percent/URL encoding）
 
- - 「 ' 」「 / 」「 u 」接「 0-9a-f 」，Unicode 內碼（Hex）（一般 Unicode 編碼）
+ - 「 ' 」「 / 」「 u 」接「 0-9a-f 」，Unicode 內碼（十六進位 Hex）（一般 Unicode 編碼）
 
- - 「 ' 」「 / 」「 x 」接「 0-9a-f 」，Unicode 內碼（Hex）（一般 Unicode 編碼）
+ - 「 ' 」「 / 」「 x 」接「 0-9a-f 」，Unicode 內碼（十六進位 Hex）（一般 Unicode 編碼）
 
- - 「 ' 」「 / 」「 c 」接「 0-9 」，Unicode 內碼（Dec）
+ - 「 ' 」「 / 」「 c 」接「 0-9 」，Unicode 內碼（十進位 Dec）
 
- - 「 ' 」「 / 」「 o 」接「 0-7 」，Unicode 內碼（Oct）
+ - 「 ' 」「 / 」「 o 」接「 0-7 」，Unicode 內碼（八進位 Oct）
 
     <img src="https://user-images.githubusercontent.com/54584047/209672723-4aaff326-66ac-4da9-9812-f997ef4bb341.png" alt="Cover" height=80 />
     <img src="https://user-images.githubusercontent.com/54584047/209674014-22866504-9921-46a4-be37-9644aed876b1.png" alt="Cover" height=80 /><br>
