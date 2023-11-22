@@ -94,7 +94,7 @@
 
 ## 【Unicode內碼】
 
- - 「 ' 」「 / 」「 e 」接「 0-9a-f 」，網頁百分號/URL編碼 （Percent/URL encoding）
+ - 「 ' 」「 / 」「 i 」接「 0-9a-f 」，網頁百分號/URL編碼 （Percent/URL encoding）
 
  - 「 ' 」「 / 」「 u 」接「 0-9a-f 」，Unicode 十六進位內碼（Hex）（一般 Unicode 編碼）
 
@@ -104,8 +104,9 @@
 
  - 「 ' 」「 / 」「 o 」接「 0-7 」，Unicode 八進位內碼（Oct）
 
-    <img src="https://user-images.githubusercontent.com/54584047/209672723-4aaff326-66ac-4da9-9812-f997ef4bb341.png" alt="Cover" height=80 />
-    <img src="https://user-images.githubusercontent.com/54584047/209674014-22866504-9921-46a4-be37-9644aed876b1.png" alt="Cover" height=80 /><br>
+
+    <img src="https://github.com/oniondelta/Onion_Rime_Files/assets/54584047/c9619076-5ff1-4335-8b7d-c1a2612f2f2b" alt="Cover" height=80 />
+    <img src="https://github.com/oniondelta/Onion_Rime_Files/assets/54584047/8f5294da-8599-4208-b4f1-01e548e6e941" alt="Cover" height=80 /><br>
 
     <img src="https://user-images.githubusercontent.com/54584047/209672883-e5105b3f-1be4-4887-82e9-4069e187bf0d.png" alt="Cover" height=180 />
     <img src="https://user-images.githubusercontent.com/54584047/209673451-ce881b8d-0858-425d-8f63-ffddda446477.png" alt="Cover" height=180 /><br>
@@ -133,9 +134,9 @@
 
  - 「 ' 」「 / 」「 k 」接「 h s j i p g c 」，外語編碼說明。
 
-    <img src="https://github.com/oniondelta/Onion_Rime_Files/assets/54584047/c7c00567-fb2e-4c04-be58-6d909ec54c9b" alt="Cover" height=180 />
+    <img src="https://github.com/oniondelta/Onion_Rime_Files/assets/54584047/b0541cc7-66bb-4160-9b67-a2a1ae3ed35f" alt="Cover" height=180 />
 
-    <img src="https://github.com/oniondelta/Onion_Rime_Files/assets/54584047/68894ef3-e22d-4a9f-9419-2c751da8094d" alt="Cover" height=120 /><br>
+    <img src="https://github.com/oniondelta/Onion_Rime_Files/assets/54584047/f6adee68-3549-4f66-b921-81df47ec130b" alt="Cover" height=125 /><br>
 
 
 ## 【快捷開啟】
