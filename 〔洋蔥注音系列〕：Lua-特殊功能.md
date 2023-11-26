@@ -92,7 +92,7 @@
     <img src="https://user-images.githubusercontent.com/54584047/231757502-a571ed72-205a-43f3-b014-98afbeb9094b.png" alt="Cover" height=60 /><br>
 
 
-## 【Unicode內碼】
+## 【Unicode內碼輸入】
 
  - 「 ' 」「 / 」「 i 」接「 0-9a-f 」，網頁百分號/URL編碼 （Percent/URL encoding）
 
