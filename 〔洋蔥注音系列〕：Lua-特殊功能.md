@@ -147,6 +147,8 @@
 
  - 「 ' 」「 / 」「 j 」接「 c 」「 上屏鍵 」，調出 custom_phrase [短語](https://github.com/oniondelta/Onion_Rime_Files/wiki/%E3%80%94%E6%B4%8B%E8%94%A5%E6%B3%A8%E9%9F%B3%E7%B3%BB%E5%88%97%E3%80%95%EF%BC%9A%E7%9F%AD%E8%AA%9E) 文件，由此添加詞彙，方便快速輸出。
 
+   > 「上屏鍵」為「Space」和「Enter/return」或右邊數字鍵盤「enter」。
+
     <img src="https://github.com/oniondelta/Onion_Rime_Files/assets/54584047/10d9ea41-9869-49d5-983a-f23429a9d806" alt="Cover" height=200 /><br>
 
 
