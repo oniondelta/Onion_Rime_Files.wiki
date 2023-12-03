@@ -4,7 +4,7 @@
 
 雙拼版功能啟始鍵「 ' 」「 / 」替換為「 \` 」。
 
-啟始鍵後，小鍵盤可直輸數字，此時小鍵盤作用非選字，為[【各種形式數字】](https://github.com/oniondelta/Onion_Rime_Files/wiki/%E3%80%94%E6%B4%8B%E8%94%A5%E6%B3%A8%E9%9F%B3%E7%B3%BB%E5%88%97%E3%80%95%EF%BC%9ALua-%E7%89%B9%E6%AE%8A%E5%8A%9F%E8%83%BD%E9%9B%86#%E5%90%84%E7%A8%AE%E5%BD%A2%E5%BC%8F%E6%95%B8%E5%AD%97)和[【計算機】](https://github.com/oniondelta/Onion_Rime_Files/wiki/%E3%80%94%E6%B4%8B%E8%94%A5%E6%B3%A8%E9%9F%B3%E7%B3%BB%E5%88%97%E3%80%95%EF%BC%9ALua-%E7%89%B9%E6%AE%8A%E5%8A%9F%E8%83%BD%E9%9B%86#%E8%A8%88%E7%AE%97%E6%A9%9F)。
+啟始鍵後，小鍵盤可直輸數字，此時小鍵盤作用非選字，為[【各種形式數字】](https://github.com/oniondelta/Onion_Rime_Files/wiki/%E3%80%94%E6%B4%8B%E8%94%A5%E6%B3%A8%E9%9F%B3%E7%B3%BB%E5%88%97%E3%80%95%EF%BC%9ALua-%E7%89%B9%E6%AE%8A%E5%8A%9F%E8%83%BD%E9%9B%86#%E6%95%B8%E5%AD%97)和[【計算機】](https://github.com/oniondelta/Onion_Rime_Files/wiki/%E3%80%94%E6%B4%8B%E8%94%A5%E6%B3%A8%E9%9F%B3%E7%B3%BB%E5%88%97%E3%80%95%EF%BC%9ALua-%E7%89%B9%E6%AE%8A%E5%8A%9F%E8%83%BD%E9%9B%86#%E8%A8%88%E7%AE%97%E6%A9%9F)。
 
 各種「說明」前頭設置數字標號選項，可利用。如設置空碼，後面選項會被方案去重設置給精簡；如選項為說明，用處不大。
 
@@ -44,7 +44,7 @@
     <img src="https://user-images.githubusercontent.com/54584047/217097409-8a847f15-e66d-4048-b8f9-556de9ccdbd5.png" alt="Cover" height=180 /><br>
 
 
-## 【各種形式數字】
+## 【數字】
 
 許多筆電沒右邊〔數字鍵盤〕，使用 librime-lua 去方便輸入數字，且增加各種數字格式。
 
@@ -72,7 +72,7 @@
     > 該項為原生 Rime 產生，非使用 librime-lua 去達成。某些數字組合可能會跳掉，方便法。
 
 
-## 【各種形式字母】
+## 【字母】
 
  - 「 ' 」「 / 」「 ; 」接「 a-z 」，輸入各種形式全大寫字母。
 
@@ -92,7 +92,7 @@
     <img src="https://user-images.githubusercontent.com/54584047/231757502-a571ed72-205a-43f3-b014-98afbeb9094b.png" alt="Cover" height=60 /><br>
 
 
-## 【Unicode內碼輸入】
+## 【Unicode內碼】
 
  - 「 ' 」「 / 」「 i 」接「 0-9a-f 」，網頁百分號/URL編碼 （Percent/URL encoding）
 
