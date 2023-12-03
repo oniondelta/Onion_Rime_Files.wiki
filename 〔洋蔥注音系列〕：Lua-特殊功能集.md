@@ -4,7 +4,7 @@
 
 雙拼版功能啟始鍵「 ' 」「 / 」替換為「 \` 」。
 
-啟始鍵後，小鍵盤可直輸數字，此時小鍵盤作用非選字，為[【各種形式數字】](https://github.com/oniondelta/Onion_Rime_Files/wiki/%E3%80%94%E6%B4%8B%E8%94%A5%E6%B3%A8%E9%9F%B3%E7%B3%BB%E5%88%97%E3%80%95%EF%BC%9ALua-%E7%89%B9%E6%AE%8A%E5%8A%9F%E8%83%BD#%E5%90%84%E7%A8%AE%E5%BD%A2%E5%BC%8F%E6%95%B8%E5%AD%97)和[【簡易計算機】](https://github.com/oniondelta/Onion_Rime_Files/wiki/%E3%80%94%E6%B4%8B%E8%94%A5%E6%B3%A8%E9%9F%B3%E7%B3%BB%E5%88%97%E3%80%95%EF%BC%9ALua-%E7%89%B9%E6%AE%8A%E5%8A%9F%E8%83%BD#%E7%B0%A1%E6%98%93%E8%A8%88%E7%AE%97%E6%A9%9F)。
+啟始鍵後，小鍵盤可直輸數字，此時小鍵盤作用非選字，為[【各種形式數字】](https://github.com/oniondelta/Onion_Rime_Files/wiki/%E3%80%94%E6%B4%8B%E8%94%A5%E6%B3%A8%E9%9F%B3%E7%B3%BB%E5%88%97%E3%80%95%EF%BC%9ALua-%E7%89%B9%E6%AE%8A%E5%8A%9F%E8%83%BD#%E5%90%84%E7%A8%AE%E5%BD%A2%E5%BC%8F%E6%95%B8%E5%AD%97)和[【計算機】](https://github.com/oniondelta/Onion_Rime_Files/wiki/%E3%80%94%E6%B4%8B%E8%94%A5%E6%B3%A8%E9%9F%B3%E7%B3%BB%E5%88%97%E3%80%95%EF%BC%9ALua-%E7%89%B9%E6%AE%8A%E5%8A%9F%E8%83%BD#%E8%A8%88%E7%AE%97%E6%A9%9F)。
 
 各種「說明」前頭設置數字標號選項，可利用。如設置空碼，後面選項會被方案去重設置給精簡；如選項為說明，用處不大。
 
@@ -17,7 +17,7 @@
  - 開頭打 a～z，中間輸入「@」，前面變英文，後面只能輸入英文和英文標點，方便 E-Mail 輸入。
 
 
-## 【時間日期】
+## 【日期和時間】
 
  - 「 ' 」「 / 」接「提示碼」，輸入各種變化。
 
@@ -31,7 +31,7 @@
 
     > 不限定只能在開頭打，該設定會產生「 ' 」的標點「、」後，無法接續「ㄥ」的問題，權衡方便性後選擇該模式。
 
-    <img src="https://user-images.githubusercontent.com/54584047/209669567-f4f15136-8df1-4aa7-a832-ff070994cc4e.png" alt="Cover" height=180 /><br>
+    <img src="https://github.com/oniondelta/Onion_Rime_Files/assets/54584047/cdc07d97-ac45-49ae-852b-b443179a192b" alt="Cover" height=180 /><br>
 
     <img src="https://user-images.githubusercontent.com/54584047/209669606-f77eac7c-6a26-4e8f-95a1-2127ecd2bdef.png" alt="Cover" height=180 />
     <img src="https://user-images.githubusercontent.com/54584047/209669621-4f81a29a-b53c-45a5-935b-fa6a31453055.png" alt="Cover" height=180 />
@@ -115,7 +115,7 @@
     <img src="https://user-images.githubusercontent.com/54584047/209673731-30134332-b7ef-4a49-bcf7-870833dcda6a.png" alt="Cover" height=180 /><br>
 
 
-## 【簡易計算機】
+## 【計算機】
 
  - 「 ' 」「 / 」「 0-9 」接「 + - * / ^ 」 ... 開始使用計算機。
 
@@ -125,18 +125,18 @@
 
    > 運算符可用英文代替輸入：‹ + a› ‹ - r› ‹ * x› ‹ / v› ‹ ^ s› ‹ ( q› ‹ ) w› 
 
-    <img src="https://user-images.githubusercontent.com/54584047/217096580-6c7c82bc-3ead-4c16-bdef-2047cd730b57.png" alt="Cover" height=90 /><br>
+    <img src="https://github.com/oniondelta/Onion_Rime_Files/assets/54584047/9ae0cda6-9262-4abd-8451-ed4458aaf9d8" alt="Cover" height=105 /><br>
 
 
 ## 【鍵位和編碼】
 
  - 「 ' 」「 / 」「 k 」接「 k 或 o 」，快捷鍵和操作鍵說明。
 
- - 「 ' 」「 / 」「 k 」接「 h s j i p g c 」，外語編碼說明。
+ - 「 ' 」「 / 」「 k 」接「 h s j i p y g c 」，外語編碼說明。
 
-    <img src="https://github.com/oniondelta/Onion_Rime_Files/assets/54584047/b0541cc7-66bb-4160-9b67-a2a1ae3ed35f" alt="Cover" height=180 />
+    <img src="https://github.com/oniondelta/Onion_Rime_Files/assets/54584047/068fa8ba-639a-4991-8166-cc3190874841" alt="Cover" height=180 />
 
-    <img src="https://github.com/oniondelta/Onion_Rime_Files/assets/54584047/f6adee68-3549-4f66-b921-81df47ec130b" alt="Cover" height=125 /><br>
+    <img src="https://github.com/oniondelta/Onion_Rime_Files/assets/54584047/32d9613a-3c16-4231-bffd-caf29f8448e1" alt="Cover" height=140 /><br>
 
 
 ## 【快捷開啟】
