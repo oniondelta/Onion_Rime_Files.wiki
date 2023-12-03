@@ -132,7 +132,7 @@
 
  - 「 ' 」「 / 」「 k 」接「 k 或 o 」，快捷鍵和操作鍵說明。
 
- - 「 ' 」「 / 」「 k 」接「 h s j i p y g c 」，外語編碼說明。
+ - 「 ' 」「 / 」「 k 」接「 j h s i p y g c 」，外語編碼說明。
 
     <img src="https://github.com/oniondelta/Onion_Rime_Files/assets/54584047/068fa8ba-639a-4991-8166-cc3190874841" alt="Cover" height=180 />
 
