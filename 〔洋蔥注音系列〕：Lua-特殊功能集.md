@@ -31,7 +31,7 @@
 
     > 不限定只能在開頭打，該設定會產生「 ' 」的標點「、」後，無法接續「ㄥ」的問題，權衡方便性後選擇該模式。
 
-    <img src="https://github.com/oniondelta/Onion_Rime_Files/assets/54584047/cdc07d97-ac45-49ae-852b-b443179a192b" alt="Cover" height=180 /><br>
+    <img src="https://github.com/oniondelta/Onion_Rime_Files/assets/54584047/d9a1ef8c-07ef-45c9-aea5-0998fb8718ab" alt="Cover" height=180 /><br>
 
     <img src="https://user-images.githubusercontent.com/54584047/209669606-f77eac7c-6a26-4e8f-95a1-2127ecd2bdef.png" alt="Cover" height=180 />
     <img src="https://user-images.githubusercontent.com/54584047/209669621-4f81a29a-b53c-45a5-935b-fa6a31453055.png" alt="Cover" height=180 />
@@ -125,7 +125,7 @@
 
    > 運算符可用英文代替輸入：‹ + a› ‹ - r› ‹ * x› ‹ / v› ‹ ^ s› ‹ ( q› ‹ ) w› 
 
-    <img src="https://github.com/oniondelta/Onion_Rime_Files/assets/54584047/9ae0cda6-9262-4abd-8451-ed4458aaf9d8" alt="Cover" height=105 /><br>
+    <img src="https://github.com/oniondelta/Onion_Rime_Files/assets/54584047/f06225c9-8cbb-4b52-8abf-54c1ee13139b" alt="Cover" height=105 /><br>
 
 
 ## 【鍵位和編碼】
@@ -134,9 +134,9 @@
 
  - 「 ' 」「 / 」「 k 」接「 j h s i p y g c 」，外語編碼說明。
 
-    <img src="https://github.com/oniondelta/Onion_Rime_Files/assets/54584047/068fa8ba-639a-4991-8166-cc3190874841" alt="Cover" height=180 />
+    <img src="https://github.com/oniondelta/Onion_Rime_Files/assets/54584047/f2a1b423-53b3-4fac-a74c-0bede3050379" alt="Cover" height=180 />
 
-    <img src="https://github.com/oniondelta/Onion_Rime_Files/assets/54584047/32d9613a-3c16-4231-bffd-caf29f8448e1" alt="Cover" height=140 /><br>
+    <img src="https://github.com/oniondelta/Onion_Rime_Files/assets/54584047/dcbd4aef-c997-4f7c-b044-4af3f99871b9" alt="Cover" height=142 /><br>
 
 
 ## 【快捷開啟】
@@ -149,6 +149,6 @@
 
    > 「上屏鍵」為「Space」和「Enter/return」或右邊數字鍵盤「Enter」。
 
-    <img src="https://github.com/oniondelta/Onion_Rime_Files/assets/54584047/10d9ea41-9869-49d5-983a-f23429a9d806" alt="Cover" height=200 /><br>
+    <img src="https://github.com/oniondelta/Onion_Rime_Files/assets/54584047/6167862d-181c-458e-824a-1e49bab99e50" alt="Cover" height=200 /><br>
 
 
