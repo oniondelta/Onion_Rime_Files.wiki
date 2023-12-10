@@ -31,10 +31,10 @@
 
     > 不限定只能在開頭打，該設定會產生「 ' 」的標點「、」後，無法接續「ㄥ」的問題，權衡方便性後選擇該模式。
 
-    <img src="https://github.com/oniondelta/Onion_Rime_Files/assets/54584047/d9a1ef8c-07ef-45c9-aea5-0998fb8718ab" alt="Cover" height=180px /><br>
+    <img src="https://i.imgur.com/FIYGz4K.png" alt="Cover" height=180px /><br>
 
-    <img src="https://github.com/oniondelta/Onion_Rime_Files/assets/54584047/ba68b747-7a32-4dc4-a729-8522aa534d29" alt="Cover" height=180px />
-    <img src="https://github.com/oniondelta/Onion_Rime_Files/assets/54584047/f2a37e48-dece-474f-ad39-15c4869b53a5" alt="Cover" height=180px />
+    <img src="https://i.imgur.com/bmdXI6v.png" alt="Cover" height=180px />
+    <img src="https://i.imgur.com/S2r8Q4W.png" alt="Cover" height=180px />
     <img src="https://github.com/oniondelta/Onion_Rime_Files/assets/54584047/393cdef7-7780-4745-b1e6-484870b15e85" alt="Cover" height=55px /><br>
 
     <img src="https://user-images.githubusercontent.com/54584047/209669647-77fc7c2e-1a86-4802-9ab4-a6008cfaf1f7.png" alt="Cover" height=180px />
