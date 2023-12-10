@@ -31,7 +31,8 @@
 
     > 不限定只能在開頭打，該設定會產生「 ' 」的標點「、」後，無法接續「ㄥ」的問題，權衡方便性後選擇該模式。
 
-    <img src="https://github.com/oniondelta/Onion_Rime_Files/assets/54584047/d9a1ef8c-07ef-45c9-aea5-0998fb8718ab" alt="Cover" height=180 /><br>
+    <img src="https://github.com/oniondelta/Onion_Rime_Files/assets/54584047/d9a1ef8c-07ef-45c9-aea5-0998fb8718ab" alt="Cover" height=180px /><br>
+![287500632-d9a1ef8c-07ef-45c9-aea5-0998fb8718ab](https://github.com/oniondelta/Onion_Rime_Files/assets/54584047/5b7302bc-5e62-4cc7-b2bb-384abfea791e)
 
 
     <img src="https://github.com/oniondelta/Onion_Rime_Files/assets/54584047/ba68b747-7a32-4dc4-a729-8522aa534d29" alt="Cover" height=180 />
