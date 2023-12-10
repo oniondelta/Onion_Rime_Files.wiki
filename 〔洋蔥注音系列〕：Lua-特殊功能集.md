@@ -33,15 +33,15 @@
 
     <img src="https://github.com/oniondelta/Onion_Rime_Files/assets/54584047/d9a1ef8c-07ef-45c9-aea5-0998fb8718ab" alt="Cover" height=180px /><br>
 
-    <img src="https://github.com/oniondelta/Onion_Rime_Files/assets/54584047/ba68b747-7a32-4dc4-a729-8522aa534d29" alt="Cover" height=180 />
-    <img src="https://github.com/oniondelta/Onion_Rime_Files/assets/54584047/f2a37e48-dece-474f-ad39-15c4869b53a5" alt="Cover" height=180 />
-    <img src="https://github.com/oniondelta/Onion_Rime_Files/assets/54584047/393cdef7-7780-4745-b1e6-484870b15e85" alt="Cover" height=55 /><br>
+    <img src="https://github.com/oniondelta/Onion_Rime_Files/assets/54584047/ba68b747-7a32-4dc4-a729-8522aa534d29" alt="Cover" height=180px />
+    <img src="https://github.com/oniondelta/Onion_Rime_Files/assets/54584047/f2a37e48-dece-474f-ad39-15c4869b53a5" alt="Cover" height=180px />
+    <img src="https://github.com/oniondelta/Onion_Rime_Files/assets/54584047/393cdef7-7780-4745-b1e6-484870b15e85" alt="Cover" height=55px /><br>
 
-    <img src="https://user-images.githubusercontent.com/54584047/209669647-77fc7c2e-1a86-4802-9ab4-a6008cfaf1f7.png" alt="Cover" height=180 />
-    <img src="https://user-images.githubusercontent.com/54584047/209669663-4c9404fd-cf43-4dda-95be-9d08332b9123.png" alt="Cover" height=55 /><br>
+    <img src="https://user-images.githubusercontent.com/54584047/209669647-77fc7c2e-1a86-4802-9ab4-a6008cfaf1f7.png" alt="Cover" height=180px />
+    <img src="https://user-images.githubusercontent.com/54584047/209669663-4c9404fd-cf43-4dda-95be-9d08332b9123.png" alt="Cover" height=55px /><br>
 
-    <img src="https://user-images.githubusercontent.com/54584047/217097415-01a339ff-bf0e-4a8e-a577-4e4cf656ce68.png" alt="Cover" height=180 />
-    <img src="https://user-images.githubusercontent.com/54584047/217097409-8a847f15-e66d-4048-b8f9-556de9ccdbd5.png" alt="Cover" height=180 /><br>
+    <img src="https://user-images.githubusercontent.com/54584047/217097415-01a339ff-bf0e-4a8e-a577-4e4cf656ce68.png" alt="Cover" height=180px />
+    <img src="https://user-images.githubusercontent.com/54584047/217097409-8a847f15-e66d-4048-b8f9-556de9ccdbd5.png" alt="Cover" height=180px /><br>
 
 
 ## 【數字】
@@ -58,11 +58,11 @@
 
     > 數字可含小數點和負號。
 
-    <img src="https://user-images.githubusercontent.com/54584047/231754556-26f7ea6f-8b6e-46c7-9325-d45d9f54860b.png" alt="Cover" height=180 />
-    <img src="https://user-images.githubusercontent.com/54584047/231754716-6b15484a-daeb-4daa-bc02-ab2cba8b2ef4.png" alt="Cover" height=180 />
-    <img src="https://user-images.githubusercontent.com/54584047/231754965-0d1ca3d4-db93-4d6b-ace4-051f6edd4c62.png" alt="Cover" height=180 />
-    <img src="https://user-images.githubusercontent.com/54584047/231755255-7fa6d382-9fdb-4a20-8b30-4da03f9b788c.png" alt="Cover" height=180 />
-    <img src="https://user-images.githubusercontent.com/54584047/231755360-6b7d9a70-047f-462d-8772-b787584b942e.png" alt="Cover" height=60 /><br>
+    <img src="https://user-images.githubusercontent.com/54584047/231754556-26f7ea6f-8b6e-46c7-9325-d45d9f54860b.png" alt="Cover" height=180px />
+    <img src="https://user-images.githubusercontent.com/54584047/231754716-6b15484a-daeb-4daa-bc02-ab2cba8b2ef4.png" alt="Cover" height=180px />
+    <img src="https://user-images.githubusercontent.com/54584047/231754965-0d1ca3d4-db93-4d6b-ace4-051f6edd4c62.png" alt="Cover" height=180px />
+    <img src="https://user-images.githubusercontent.com/54584047/231755255-7fa6d382-9fdb-4a20-8b30-4da03f9b788c.png" alt="Cover" height=180px />
+    <img src="https://user-images.githubusercontent.com/54584047/231755360-6b7d9a70-047f-462d-8772-b787584b942e.png" alt="Cover" height=60px /><br>
 
 
  - 「 \` 」加長串的「0-9」，可打出長串阿拉伯數字。
@@ -84,12 +84,12 @@
 
  - 啟始鍵後輸入符號「 - 」、「 ' 」、「 . 」、「 , 」、「 / 」可出相同符號。
 
-    <img src="https://user-images.githubusercontent.com/54584047/209670382-3c74220f-2940-46be-b9a9-8e3ad7a48c2f.png" alt="Cover" height=180 />
-    <img src="https://user-images.githubusercontent.com/54584047/231756320-8413d649-7c42-46e0-84fb-e215669b2245.png" alt="Cover" height=160 /><br>
+    <img src="https://user-images.githubusercontent.com/54584047/209670382-3c74220f-2940-46be-b9a9-8e3ad7a48c2f.png" alt="Cover" height=180px />
+    <img src="https://user-images.githubusercontent.com/54584047/231756320-8413d649-7c42-46e0-84fb-e215669b2245.png" alt="Cover" height=160px /><br>
 
-    <img src="https://user-images.githubusercontent.com/54584047/231756947-241a275c-27d8-4223-9e17-7dba24fcf326.png" alt="Cover" height=180 />
-    <img src="https://user-images.githubusercontent.com/54584047/231757225-aa03180a-4d41-46e7-8fb0-294f74b74f50.png" alt="Cover" height=180 />
-    <img src="https://user-images.githubusercontent.com/54584047/231757502-a571ed72-205a-43f3-b014-98afbeb9094b.png" alt="Cover" height=60 /><br>
+    <img src="https://user-images.githubusercontent.com/54584047/231756947-241a275c-27d8-4223-9e17-7dba24fcf326.png" alt="Cover" height=180px />
+    <img src="https://user-images.githubusercontent.com/54584047/231757225-aa03180a-4d41-46e7-8fb0-294f74b74f50.png" alt="Cover" height=180px />
+    <img src="https://user-images.githubusercontent.com/54584047/231757502-a571ed72-205a-43f3-b014-98afbeb9094b.png" alt="Cover" height=60px /><br>
 
 
 ## 【Unicode內碼】
@@ -105,14 +105,14 @@
  - 「 ' 」「 / 」「 o 」接「 0-7 」，Unicode 八進位內碼（Oct）
 
 
-    <img src="https://github.com/oniondelta/Onion_Rime_Files/assets/54584047/c9619076-5ff1-4335-8b7d-c1a2612f2f2b" alt="Cover" height=80 />
-    <img src="https://github.com/oniondelta/Onion_Rime_Files/assets/54584047/8f5294da-8599-4208-b4f1-01e548e6e941" alt="Cover" height=80 /><br>
+    <img src="https://github.com/oniondelta/Onion_Rime_Files/assets/54584047/c9619076-5ff1-4335-8b7d-c1a2612f2f2b" alt="Cover" height=80px />
+    <img src="https://github.com/oniondelta/Onion_Rime_Files/assets/54584047/8f5294da-8599-4208-b4f1-01e548e6e941" alt="Cover" height=80px /><br>
 
-    <img src="https://user-images.githubusercontent.com/54584047/209672883-e5105b3f-1be4-4887-82e9-4069e187bf0d.png" alt="Cover" height=180 />
-    <img src="https://user-images.githubusercontent.com/54584047/209673451-ce881b8d-0858-425d-8f63-ffddda446477.png" alt="Cover" height=180 /><br>
+    <img src="https://user-images.githubusercontent.com/54584047/209672883-e5105b3f-1be4-4887-82e9-4069e187bf0d.png" alt="Cover" height=180px />
+    <img src="https://user-images.githubusercontent.com/54584047/209673451-ce881b8d-0858-425d-8f63-ffddda446477.png" alt="Cover" height=180px /><br>
 
-    <img src="https://user-images.githubusercontent.com/54584047/209673624-a48ad4bc-968a-4508-8acb-3a6e4714d4ab.png" alt="Cover" height=180 />
-    <img src="https://user-images.githubusercontent.com/54584047/209673731-30134332-b7ef-4a49-bcf7-870833dcda6a.png" alt="Cover" height=180 /><br>
+    <img src="https://user-images.githubusercontent.com/54584047/209673624-a48ad4bc-968a-4508-8acb-3a6e4714d4ab.png" alt="Cover" height=180px />
+    <img src="https://user-images.githubusercontent.com/54584047/209673731-30134332-b7ef-4a49-bcf7-870833dcda6a.png" alt="Cover" height=180px /><br>
 
 
 ## 【計算機】
@@ -125,7 +125,7 @@
 
    > 運算符可用英文代替輸入：‹ + a› ‹ - r› ‹ * x› ‹ / v› ‹ ^ s› ‹ ( q› ‹ ) w› 
 
-    <img src="https://github.com/oniondelta/Onion_Rime_Files/assets/54584047/f06225c9-8cbb-4b52-8abf-54c1ee13139b" alt="Cover" height=105 /><br>
+    <img src="https://github.com/oniondelta/Onion_Rime_Files/assets/54584047/f06225c9-8cbb-4b52-8abf-54c1ee13139b" alt="Cover" height=105px /><br>
 
 
 ## 【鍵位和編碼】
@@ -134,9 +134,9 @@
 
  - 「 ' 」「 / 」「 k 」接「 j h s i p y g c 」，外語編碼說明。
 
-    <img src="https://github.com/oniondelta/Onion_Rime_Files/assets/54584047/f2a1b423-53b3-4fac-a74c-0bede3050379" alt="Cover" height=180 />
+    <img src="https://github.com/oniondelta/Onion_Rime_Files/assets/54584047/f2a1b423-53b3-4fac-a74c-0bede3050379" alt="Cover" height=180px />
 
-    <img src="https://github.com/oniondelta/Onion_Rime_Files/assets/54584047/dcbd4aef-c997-4f7c-b044-4af3f99871b9" alt="Cover" height=142 /><br>
+    <img src="https://github.com/oniondelta/Onion_Rime_Files/assets/54584047/dcbd4aef-c997-4f7c-b044-4af3f99871b9" alt="Cover" height=142px /><br>
 
 
 ## 【快捷開啟】
@@ -149,6 +149,6 @@
 
    > 「上屏鍵」為「Space」和「Enter/return」或右邊數字鍵盤「Enter」。
 
-    <img src="https://github.com/oniondelta/Onion_Rime_Files/assets/54584047/6167862d-181c-458e-824a-1e49bab99e50" alt="Cover" height=200 /><br>
+    <img src="https://github.com/oniondelta/Onion_Rime_Files/assets/54584047/6167862d-181c-458e-824a-1e49bab99e50" alt="Cover" height=200px /><br>
 
 
