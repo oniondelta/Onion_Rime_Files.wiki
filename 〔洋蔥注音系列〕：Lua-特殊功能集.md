@@ -33,9 +33,9 @@
 
     <img src="https://i.imgur.com/FIYGz4K.png" alt="Cover" height=180px /><br>
 
-    <img src="https://i.imgur.com/bmdXI6v.png" alt="Cover" height=180px />
+    <img src="https://i.imgur.com/CDX4g0t.png" alt="Cover" height=180px />
     <img src="https://i.imgur.com/S2r8Q4W.png" alt="Cover" height=180px />
-    <img src="https://github.com/oniondelta/Onion_Rime_Files/assets/54584047/393cdef7-7780-4745-b1e6-484870b15e85" alt="Cover" height=55px /><br>
+    <img src="https://i.imgur.com/YgOEsCT.png" alt="Cover" height=55px /><br>
 
     <img src="https://user-images.githubusercontent.com/54584047/209669647-77fc7c2e-1a86-4802-9ab4-a6008cfaf1f7.png" alt="Cover" height=180px />
     <img src="https://user-images.githubusercontent.com/54584047/209669663-4c9404fd-cf43-4dda-95be-9d08332b9123.png" alt="Cover" height=55px /><br>
@@ -105,8 +105,8 @@
  - 「 ' 」「 / 」「 o 」接「 0-7 」，Unicode 八進位內碼（Oct）
 
 
-    <img src="https://github.com/oniondelta/Onion_Rime_Files/assets/54584047/c9619076-5ff1-4335-8b7d-c1a2612f2f2b" alt="Cover" height=80px />
-    <img src="https://github.com/oniondelta/Onion_Rime_Files/assets/54584047/8f5294da-8599-4208-b4f1-01e548e6e941" alt="Cover" height=80px /><br>
+    <img src="https://i.imgur.com/APFeXvR.png" alt="Cover" height=80px />
+    <img src="https://i.imgur.com/UMzi7mk.png" alt="Cover" height=80px /><br>
 
     <img src="https://user-images.githubusercontent.com/54584047/209672883-e5105b3f-1be4-4887-82e9-4069e187bf0d.png" alt="Cover" height=180px />
     <img src="https://user-images.githubusercontent.com/54584047/209673451-ce881b8d-0858-425d-8f63-ffddda446477.png" alt="Cover" height=180px /><br>
@@ -125,7 +125,7 @@
 
    > 運算符可用英文代替輸入：‹ + a› ‹ - r› ‹ * x› ‹ / v› ‹ ^ s› ‹ ( q› ‹ ) w› 
 
-    <img src="https://github.com/oniondelta/Onion_Rime_Files/assets/54584047/f06225c9-8cbb-4b52-8abf-54c1ee13139b" alt="Cover" height=105px /><br>
+    <img src="https://i.imgur.com/DHpC9dB.png" alt="Cover" height=105px /><br>
 
 
 ## 【鍵位和編碼】
@@ -134,9 +134,9 @@
 
  - 「 ' 」「 / 」「 k 」接「 j h s i p y g c 」，外語編碼說明。
 
-    <img src="https://github.com/oniondelta/Onion_Rime_Files/assets/54584047/f2a1b423-53b3-4fac-a74c-0bede3050379" alt="Cover" height=180px />
+    <img src="https://i.imgur.com/pxMm5sU.png" alt="Cover" height=180px />
 
-    <img src="https://github.com/oniondelta/Onion_Rime_Files/assets/54584047/dcbd4aef-c997-4f7c-b044-4af3f99871b9" alt="Cover" height=142px /><br>
+    <img src="https://i.imgur.com/AGzlcNl.png" alt="Cover" height=142px /><br>
 
 
 ## 【快捷開啟】
@@ -149,6 +149,6 @@
 
    > 「上屏鍵」為「Space」和「Enter/return」或右邊數字鍵盤「Enter」。
 
-    <img src="https://github.com/oniondelta/Onion_Rime_Files/assets/54584047/6167862d-181c-458e-824a-1e49bab99e50" alt="Cover" height=200px /><br>
+    <img src="https://i.imgur.com/oZKl9RB.png" alt="Cover" height=200px /><br>
 
 
