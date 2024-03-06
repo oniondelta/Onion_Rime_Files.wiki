@@ -125,6 +125,8 @@
 
    > 運算符可用英文代替輸入：‹ + a› ‹ - r› ‹ * x› ‹ / v› ‹ ^ s› ‹ ( q› ‹ ) w› 
 
+   > 可用右側小鍵盤輸入數字和運算符。
+
     <img src="https://i.imgur.com/DHpC9dB.png" alt="Cover" height=105px /><br>
 
 
@@ -147,7 +149,7 @@
 
  - 「 ' 」「 / 」「 j 」接「 c 」「 上屏鍵 」，調出 custom_phrase [短語](https://github.com/oniondelta/Onion_Rime_Files/wiki/%E3%80%94%E6%B4%8B%E8%94%A5%E6%B3%A8%E9%9F%B3%E7%B3%BB%E5%88%97%E3%80%95%EF%BC%9A%E7%9F%AD%E8%AA%9E) 文件，由此添加詞彙，方便快速輸出。
 
-   > 「上屏鍵」為「Space」和「Enter/return」或右邊數字鍵盤「Enter」。
+   > 「上屏鍵」：「Space」、「Enter/return」、右邊數字鍵盤「Enter」。
 
     <img src="https://i.imgur.com/oZKl9RB.png" alt="Cover" height=200px /><br>
 
