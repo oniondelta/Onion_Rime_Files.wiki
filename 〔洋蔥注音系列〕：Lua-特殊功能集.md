@@ -1,6 +1,6 @@
 需使用編譯封裝含 librime-lua 的鼠鬚管或小狼毫。
 
-注音 plus 和 mixin 版才有以下功能，純注音版則無。
+注音 plus 和 mixin 版有以下功能，純注音版則無。
 
 雙拼版功能啟始鍵「 ' 」「 / 」替換為「 \` 」。
 
@@ -150,6 +150,10 @@
  - 「 ' 」「 / 」「 j 」接「 c 」「 上屏鍵 」，調出 custom_phrase [短語](https://github.com/oniondelta/Onion_Rime_Files/wiki/%E3%80%94%E6%B4%8B%E8%94%A5%E6%B3%A8%E9%9F%B3%E7%B3%BB%E5%88%97%E3%80%95%EF%BC%9A%E7%9F%AD%E8%AA%9E) 文件，由此添加詞彙，方便快速輸出。
 
    > 「上屏鍵」：「Space」、「Enter/return」、右邊數字鍵盤「Enter」。
+
+   > 刻意設成非「起始輸入」時無法作用，防止誤按，使之前輸入的文字跳掉。
+
+   > 刻意設成「光標非末尾狀態」（切分狀態）時，無法作用，防開啟程式檔案後，輸入框尚有切分後末尾遺留字碼。
 
     <img src="https://i.imgur.com/oZKl9RB.png" alt="Cover" height=200px /><br>
 
