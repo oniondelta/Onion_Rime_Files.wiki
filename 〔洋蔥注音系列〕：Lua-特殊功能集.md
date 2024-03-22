@@ -80,9 +80,9 @@
 
  - 「 ' 」「 / 」「 ; 」接「 a-z 」，輸入各種形式全大寫字母。
 
- - 「 ' 」「 / 」「 / 」接「 a-z 」，輸入各種形式全小寫字母。
-
  - 「 ' 」「 / 」「 ' 」接「 a-z 」，輸入各種形式開頭大寫字母。
+
+ - 「 ' 」「 / 」「 / 」接「 a-z 」，輸入各種形式全小寫字母。
 
  - 啟始鍵後輸入「 . 」「 / 」為空格。
 
@@ -91,9 +91,9 @@
     <img src="https://github.com/oniondelta/Onion_Rime_Files/assets/54584047/044bb638-d10e-4653-8da4-6cba19025023" alt="Cover" height=180px />
     <img src="https://github.com/oniondelta/Onion_Rime_Files/assets/54584047/86a1e418-c841-4be5-9225-fb7e78434903" alt="Cover" height=160px /><br>
 
-    <img src="https://github.com/oniondelta/Onion_Rime_Files/assets/54584047/500c19dc-6c0d-4781-8949-22bea65a747d" alt="Cover" height=180px />
     <img src="https://github.com/oniondelta/Onion_Rime_Files/assets/54584047/85768950-2c30-4d08-8956-3807481f7d06" alt="Cover" height=180px />
     <img src="https://github.com/oniondelta/Onion_Rime_Files/assets/54584047/a33c46e0-9125-4445-9c8e-5b461de60bed" alt="Cover" height=60px /><br>
+    <img src="https://github.com/oniondelta/Onion_Rime_Files/assets/54584047/500c19dc-6c0d-4781-8949-22bea65a747d" alt="Cover" height=180px /><br>
 
 
 ## 【Unicode內碼】
@@ -108,15 +108,14 @@
 
  - 「 ' 」「 / 」「 o 」接「 0-7 」，Unicode 八進位內碼（Oct）
 
+    <img src="https://github.com/oniondelta/Onion_Rime_Files/assets/54584047/bf304046-a77e-49a0-8100-6001253cdfe7" alt="Cover" height=80px />
+    <img src="https://github.com/oniondelta/Onion_Rime_Files/assets/54584047/4fcc1726-15db-4a02-a3cd-ec0689bdfec8" alt="Cover" height=80px /><br>
 
-    <img src="https://i.imgur.com/APFeXvR.png" alt="Cover" height=80px />
-    <img src="https://i.imgur.com/UMzi7mk.png" alt="Cover" height=80px /><br>
+    <img src="https://github.com/oniondelta/Onion_Rime_Files/assets/54584047/020a82bb-28b0-4a86-a9ff-2bbde5648d05" alt="Cover" height=180px />
+    <img src="https://github.com/oniondelta/Onion_Rime_Files/assets/54584047/fe6a1141-0e2e-424a-887d-eb158e3d7c52" alt="Cover" height=180px /><br>
 
-    <img src="https://user-images.githubusercontent.com/54584047/209672883-e5105b3f-1be4-4887-82e9-4069e187bf0d.png" alt="Cover" height=180px />
-    <img src="https://user-images.githubusercontent.com/54584047/209673451-ce881b8d-0858-425d-8f63-ffddda446477.png" alt="Cover" height=180px /><br>
-
-    <img src="https://user-images.githubusercontent.com/54584047/209673624-a48ad4bc-968a-4508-8acb-3a6e4714d4ab.png" alt="Cover" height=180px />
-    <img src="https://user-images.githubusercontent.com/54584047/209673731-30134332-b7ef-4a49-bcf7-870833dcda6a.png" alt="Cover" height=180px /><br>
+    <img src="https://github.com/oniondelta/Onion_Rime_Files/assets/54584047/df49d4ba-e15b-4ee0-958c-0d744fc1c2e8" alt="Cover" height=180px />
+    <img src="https://github.com/oniondelta/Onion_Rime_Files/assets/54584047/2edfa261-ac39-4553-9bd8-ff53b36ddf67" alt="Cover" height=180px /><br>
 
 
 ## 【計算機】
