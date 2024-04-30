@@ -46,6 +46,15 @@
     切分 → 「 | 」（也可善用上述尾綴來切分）
 
 
+ - 多國語言編碼
+
+    - 拉丁：[洋蔥西歐字母形碼介紹](https://github.com/oniondelta/Latin_Greek_Cyrillic_Rime_Files/blob/main/README_introduction.md)、[洋蔥西歐字母形碼範例說明](https://github.com/oniondelta/Latin_Greek_Cyrillic_Rime_Files/blob/main/README_explanation.md)
+
+    - 韓文：[洋蔥韓文形碼介紹](https://deltazone.pixnet.net/blog/post/264243364)
+
+    - 日文：[日語羅馬字輸入](https://github.com/oniondelta/Onion_Rime_Files/blob/main/img/Gojuuon.jpg)
+
+
 ## 【掛接功能】
 
 系列標點 → 開頭「 = 」
