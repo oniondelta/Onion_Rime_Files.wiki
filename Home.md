@@ -13,10 +13,107 @@ Welcome to the Onion_Rime_Files wiki!
 
 ## 功能演示
 
-- 鍵位和編碼（內建可查詢）說明：
+- 內建鍵位和編碼說明：
 
     ![鍵位和編碼_2024-07-23](https://github.com/user-attachments/assets/c6ac0d38-3925-4fcd-8da1-8b4ab369a861)
 
+- 各種格式的字母：
+
+    ![各種格式的字母_2024-07-23](https://github.com/user-attachments/assets/854d0426-c7cc-4d43-a358-6b7f639edd3b)
+
+- 各種格式的數字：
+
+    ![各種格式的數字_2024-07-23](https://github.com/user-attachments/assets/f103e9af-137b-4ee6-834b-6d789df127d5)
+
+- 日期和時間：
+
+    > 快速好用！推薦！
+
+    ![日期_2024-07-23](https://github.com/user-attachments/assets/4dd6337b-0b1b-4779-8d6b-4363eb80dd4c)
+
+- custom 短語：
+
+    > 可多行文本。
+
+    ![custom短語_2024-07-23 ](https://github.com/user-attachments/assets/8fadf69a-69a6-4c24-912f-c30cb86b9223)
+
+- custom 短語總列表：
+
+    > 可多行文本。
+
+    ![custom短語總列表_2024-07-23](https://github.com/user-attachments/assets/1290fed7-996e-4829-82cc-21d8abf71dd3)
+
+- Unicode 內碼輸入：
+
+    ![Unicode內碼_2024-07-23](https://github.com/user-attachments/assets/75a26ef8-7ade-44f3-b160-3263a7a322f7)
+
+- 計算機：
+
+    ![計算機_2024-07-23](https://github.com/user-attachments/assets/599ee632-083f-4d1e-ac99-c938144ba8a1)
+
+- 快捷開啟：
+
+    > 網頁和程式皆可快速開啟。快速好用！推薦！
+
+    ![快捷開啟一_2024-07-24](https://github.com/user-attachments/assets/ebd1f084-8d8b-4d43-82fe-d8423fb338f4)
+
+    ![快捷開啟二_2024-07-24](https://github.com/user-attachments/assets/bc31b1a1-05e7-4ac4-a544-9fee60680520)
+
+- emoji 集：
+
+    > 又稱「系列符號」集。
+
+    > 輸入【項目】每字第一個注音，調出相關符號。
+
+    ![emoji集_2024-07-23](https://github.com/user-attachments/assets/a3ba17a1-f5a6-496c-9357-999e9eb2e443)
+
+- 附加 emoji：
+
+    ![附加emoji_2024-07-24](https://github.com/user-attachments/assets/04a4b031-adf0-444e-8705-4d6b848d5b5d)
+
+- 注音文：
+
+    > 三種方式可打出注音文。
+
+    ![注音文_2024-07-23](https://github.com/user-attachments/assets/ab648610-6792-4049-9fec-9762ddf29f2a)
+
+- 純日語
+
+    > 外掛輸入。
+
+    ![純日語_2024-07-24](https://github.com/user-attachments/assets/49a7f93d-a5df-40c3-9bd7-1d6afdee32d8)
+
+- Easy 英文字典：
+
+    > 外掛輸入。
+
+    ![Easy英文字典_2024-07-23](https://github.com/user-attachments/assets/f8e3db26-6472-47eb-a58f-337a60b40e2a)
+
+- 簡體轉換：
+
+    ![簡體轉換_2024-07-24](https://github.com/user-attachments/assets/be875d2f-d81f-4253-9d26-6f936de7f23b)
+
+- 字符範圍：
+
+    > 精簡選字單中罕用字符。
+
+    ![字符範圍_2024-07-24](https://github.com/user-attachments/assets/c11cbb4a-c972-4a3c-8a81-609e86aef168)
+
+- 字符編碼：
+
+    > 單個字符後顯示 Unicode 和 Percent/URL encoding 編碼。
+
+    ![字符編碼_2024-07-24](https://github.com/user-attachments/assets/821eb3a5-3bbf-4d14-a003-ee9f352f4996)
+
+- 反查：
+
+    > 「形碼」查「注音」，預設「倉頡五」。
+
+    ![反查_2024-07-24](https://github.com/user-attachments/assets/adc2825d-ac15-4946-83b9-0003e64b35e4)
+
+- 中文與英日韓混打：
+
+    ![中文與英日韓混打_2024-07-23](https://github.com/user-attachments/assets/556dcd7a-2e4e-4166-8a56-e404fed98355)
 
 
 
