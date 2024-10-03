@@ -85,7 +85,7 @@ Welcome to the Onion_Rime_Files wiki!
 
 - [純日語](https://github.com/oniondelta/Onion_Rime_Files/wiki/%E3%80%8E-%E6%B3%A8%E9%9F%B3-%E6%B4%8B%E8%94%A5-plus-%E7%89%88-%E3%80%8F%E6%96%B9%E6%A1%88%E8%AA%AA%E6%98%8E#-%E5%95%9F%E5%A7%8B%E9%8D%B5-6-%E6%97%A5%E8%AA%9E)：
 
-    > 外掛輸入：[注音 plus 方案](https://github.com/oniondelta/Onion_Rime_Files/wiki/%E3%80%8E-%E6%B3%A8%E9%9F%B3-%E6%B4%8B%E8%94%A5-plus-%E7%89%88-%E3%80%8F%E6%96%B9%E6%A1%88%E8%AA%AA%E6%98%8E#-%E5%95%9F%E5%A7%8B%E9%8D%B5-6-%E6%97%A5%E8%AA%9E) 啟始鍵為「6」； [注音 mixin 方案](https://github.com/oniondelta/Onion_Rime_Files/wiki/%E3%80%8E-%E6%B3%A8%E9%9F%B3-%E6%B4%8B%E8%94%A5-mixin-%E7%89%88-%E3%80%8F%E6%96%B9%E6%A1%88%E8%AA%AA%E6%98%8E#%E5%89%8D%E7%B6%B4%E8%AA%BF%E5%87%BA%E4%B9%8B%E5%A4%96%E8%AA%9E) 啟始鍵為「3」。
+    > 外掛輸入：[注音 plus 方案](https://github.com/oniondelta/Onion_Rime_Files/wiki/%E3%80%8E-%E6%B3%A8%E9%9F%B3-%E6%B4%8B%E8%94%A5-plus-%E7%89%88-%E3%80%8F%E6%96%B9%E6%A1%88%E8%AA%AA%E6%98%8E#-%E5%95%9F%E5%A7%8B%E9%8D%B5-6-%E6%97%A5%E8%AA%9E) 啟始鍵為「6」； [注音 mixin 方案](https://github.com/oniondelta/Onion_Rime_Files/wiki/%E3%80%8E-%E6%B3%A8%E9%9F%B3-%E6%B4%8B%E8%94%A5-mixin-%E7%89%88-%E3%80%8F%E6%96%B9%E6%A1%88%E8%AA%AA%E6%98%8E#%E5%89%8D%E7%B6%B4%E8%AA%BF%E5%87%BA%E4%B9%8B%E5%A4%96%E8%AA%9E) 啟始鍵為「4」。
 
     ![純日語_2024-07-24](https://github.com/user-attachments/assets/49a7f93d-a5df-40c3-9bd7-1d6afdee32d8)
 
