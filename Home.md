@@ -13,23 +13,27 @@ Welcome to the Onion_Rime_Files wiki!
 
 ## 功能演示
 
-- 內建鍵位和編碼說明：
+- [內建鍵位和編碼說明](https://github.com/oniondelta/Onion_Rime_Files/wiki/%E3%80%94%E6%B4%8B%E8%94%A5%E6%B3%A8%E9%9F%B3%E7%B3%BB%E5%88%97%E3%80%95%EF%BC%9ALua-%E7%89%B9%E6%AE%8A%E5%8A%9F%E8%83%BD%E9%9B%86#%E9%8D%B5%E4%BD%8D%E5%92%8C%E7%B7%A8%E7%A2%BC)：
 
     ![鍵位和編碼_2024-07-23](https://github.com/user-attachments/assets/c6ac0d38-3925-4fcd-8da1-8b4ab369a861)
-
-- [各種格式的字母](https://github.com/oniondelta/Onion_Rime_Files/wiki/%E3%80%94%E6%B4%8B%E8%94%A5%E6%B3%A8%E9%9F%B3%E7%B3%BB%E5%88%97%E3%80%95%EF%BC%9ALua-%E7%89%B9%E6%AE%8A%E5%8A%9F%E8%83%BD%E9%9B%86#%E5%AD%97%E6%AF%8D)：
-
-    ![各種格式的字母_2024-07-23](https://github.com/user-attachments/assets/854d0426-c7cc-4d43-a358-6b7f639edd3b)
-
-- [各種格式的數字](https://github.com/oniondelta/Onion_Rime_Files/wiki/%E3%80%94%E6%B4%8B%E8%94%A5%E6%B3%A8%E9%9F%B3%E7%B3%BB%E5%88%97%E3%80%95%EF%BC%9ALua-%E7%89%B9%E6%AE%8A%E5%8A%9F%E8%83%BD%E9%9B%86#%E6%95%B8%E5%AD%97)：
-
-    ![各種格式的數字_2024-07-23](https://github.com/user-attachments/assets/f103e9af-137b-4ee6-834b-6d789df127d5)
 
 - [日期和時間](https://github.com/oniondelta/Onion_Rime_Files/wiki/%E3%80%94%E6%B4%8B%E8%94%A5%E6%B3%A8%E9%9F%B3%E7%B3%BB%E5%88%97%E3%80%95%EF%BC%9ALua-%E7%89%B9%E6%AE%8A%E5%8A%9F%E8%83%BD%E9%9B%86#%E6%97%A5%E6%9C%9F%E5%92%8C%E6%99%82%E9%96%93)：
 
     > 快速好用！推薦！
 
     ![日期_2024-07-23](https://github.com/user-attachments/assets/4dd6337b-0b1b-4779-8d6b-4363eb80dd4c)
+
+- [各種格式的數字](https://github.com/oniondelta/Onion_Rime_Files/wiki/%E3%80%94%E6%B4%8B%E8%94%A5%E6%B3%A8%E9%9F%B3%E7%B3%BB%E5%88%97%E3%80%95%EF%BC%9ALua-%E7%89%B9%E6%AE%8A%E5%8A%9F%E8%83%BD%E9%9B%86#%E6%95%B8%E5%AD%97)：
+
+    ![各種格式的數字_2024-07-23](https://github.com/user-attachments/assets/f103e9af-137b-4ee6-834b-6d789df127d5)
+
+- [各種格式的字母](https://github.com/oniondelta/Onion_Rime_Files/wiki/%E3%80%94%E6%B4%8B%E8%94%A5%E6%B3%A8%E9%9F%B3%E7%B3%BB%E5%88%97%E3%80%95%EF%BC%9ALua-%E7%89%B9%E6%AE%8A%E5%8A%9F%E8%83%BD%E9%9B%86#%E5%AD%97%E6%AF%8D)：
+
+    ![各種格式的字母_2024-07-23](https://github.com/user-attachments/assets/854d0426-c7cc-4d43-a358-6b7f639edd3b)
+
+- [Unicode 內碼輸入](https://github.com/oniondelta/Onion_Rime_Files/wiki/%E3%80%94%E6%B4%8B%E8%94%A5%E6%B3%A8%E9%9F%B3%E7%B3%BB%E5%88%97%E3%80%95%EF%BC%9ALua-%E7%89%B9%E6%AE%8A%E5%8A%9F%E8%83%BD%E9%9B%86#unicode%E5%85%A7%E7%A2%BC)：
+
+    ![Unicode內碼_2024-07-23](https://github.com/user-attachments/assets/75a26ef8-7ade-44f3-b160-3263a7a322f7)
 
 - [custom 短語](https://github.com/oniondelta/Onion_Rime_Files/wiki/%E3%80%94%E6%B4%8B%E8%94%A5%E6%B3%A8%E9%9F%B3%E7%B3%BB%E5%88%97%E3%80%95%EF%BC%9A%E7%9F%AD%E8%AA%9E)：
 
@@ -42,10 +46,6 @@ Welcome to the Onion_Rime_Files wiki!
     > 可多行文本。
 
     ![custom短語總列表_2024-07-23](https://github.com/user-attachments/assets/1290fed7-996e-4829-82cc-21d8abf71dd3)
-
-- [Unicode 內碼輸入](https://github.com/oniondelta/Onion_Rime_Files/wiki/%E3%80%94%E6%B4%8B%E8%94%A5%E6%B3%A8%E9%9F%B3%E7%B3%BB%E5%88%97%E3%80%95%EF%BC%9ALua-%E7%89%B9%E6%AE%8A%E5%8A%9F%E8%83%BD%E9%9B%86#unicode%E5%85%A7%E7%A2%BC)：
-
-    ![Unicode內碼_2024-07-23](https://github.com/user-attachments/assets/75a26ef8-7ade-44f3-b160-3263a7a322f7)
 
 - [計算機](https://github.com/oniondelta/Onion_Rime_Files/wiki/%E3%80%94%E6%B4%8B%E8%94%A5%E6%B3%A8%E9%9F%B3%E7%B3%BB%E5%88%97%E3%80%95%EF%BC%9ALua-%E7%89%B9%E6%AE%8A%E5%8A%9F%E8%83%BD%E9%9B%86#%E8%A8%88%E7%AE%97%E6%A9%9F)：
 
