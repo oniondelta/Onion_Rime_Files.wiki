@@ -101,7 +101,7 @@ Welcome to the Onion_Rime_Files wiki!
 
 - [字符編碼](https://github.com/oniondelta/Onion_Rime_Files/wiki/%E3%80%94%E6%B4%8B%E8%94%A5%E6%B3%A8%E9%9F%B3%E7%B3%BB%E5%88%97%E3%80%95%EF%BC%9A%E7%B0%A1%E9%AB%94%E8%88%87%E5%AD%97%E7%AC%A6%E7%AF%84%E5%9C%8D%E5%92%8C%E7%B7%A8%E7%A2%BC#%E5%AD%97%E7%AC%A6%E7%B7%A8%E7%A2%BC)：
 
-    > 單個字符後顯示 Unicode 和 Percent/URL encoding 編碼。
+    > 單個字符後顯示其 Unicode 和 Percent/URL encoding 編碼。
 
     ![字符編碼_2024-07-24](https://github.com/user-attachments/assets/821eb3a5-3bbf-4d14-a003-ee9f352f4996)
 
