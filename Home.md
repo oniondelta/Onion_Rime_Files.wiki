@@ -31,7 +31,7 @@ Welcome to the Onion_Rime_Files wiki!
 
     ![日期_2024-07-23](https://github.com/user-attachments/assets/4dd6337b-0b1b-4779-8d6b-4363eb80dd4c)
 
-- [custom 短語](https://github.com/oniondelta/Onion_Rime_Files/wiki/%E3%80%94%E6%B4%8B%E8%94%A5%E6%B3%A8%E9%9F%B3%E7%B3%BB%E5%88%97%E3%80%95%EF%BC%9A%E7%9F%AD%E8%AA%9E#%E7%9F%AD%E8%AA%9E)：
+- [custom 短語](https://github.com/oniondelta/Onion_Rime_Files/wiki/%E3%80%94%E6%B4%8B%E8%94%A5%E6%B3%A8%E9%9F%B3%E7%B3%BB%E5%88%97%E3%80%95%EF%BC%9A%E7%9F%AD%E8%AA%9E)：
 
     > 可多行文本。
 
@@ -53,7 +53,7 @@ Welcome to the Onion_Rime_Files wiki!
 
 - [快捷開啟](https://github.com/oniondelta/Onion_Rime_Files/wiki/%E3%80%94%E6%B4%8B%E8%94%A5%E6%B3%A8%E9%9F%B3%E7%B3%BB%E5%88%97%E3%80%95%EF%BC%9ALua-%E7%89%B9%E6%AE%8A%E5%8A%9F%E8%83%BD%E9%9B%86#%E5%BF%AB%E6%8D%B7%E9%96%8B%E5%95%9F)：
 
-    > 網頁和程式皆可快速開啟。快速好用！推薦！
+    > 網頁、文件和程式皆可快速開啟。快速好用！推薦！
 
     ![快捷開啟一_2024-07-24](https://github.com/user-attachments/assets/ebd1f084-8d8b-4d43-82fe-d8423fb338f4)
 
