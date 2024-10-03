@@ -71,12 +71,6 @@ Welcome to the Onion_Rime_Files wiki!
 
     ![附加emoji_2024-07-24](https://github.com/user-attachments/assets/04a4b031-adf0-444e-8705-4d6b848d5b5d)
 
-- #### [注音文](https://github.com/oniondelta/Onion_Rime_Files/wiki/%E3%80%94%E6%B4%8B%E8%94%A5%E6%B3%A8%E9%9F%B3%E7%B3%BB%E5%88%97%E3%80%95%EF%BC%9A%E6%B3%A8%E9%9F%B3%E6%96%87)
-
-    > 多種方式可打出注音文。
-
-    ![注音文_2024-07-23](https://github.com/user-attachments/assets/ab648610-6792-4049-9fec-9762ddf29f2a)
-
 - #### [Easy 英文字典](https://github.com/oniondelta/Onion_Rime_Files/wiki/%E3%80%8E-%E6%B3%A8%E9%9F%B3-%E6%B4%8B%E8%94%A5-plus-%E7%89%88-%E3%80%8F%E6%96%B9%E6%A1%88%E8%AA%AA%E6%98%8E#-%E5%95%9F%E5%A7%8B%E9%8D%B5-3-%E8%8B%B1%E6%BC%A2%E5%AD%97%E5%85%B8)
 
     > 外掛輸入：[注音 plus 方案](https://github.com/oniondelta/Onion_Rime_Files/wiki/%E3%80%8E-%E6%B3%A8%E9%9F%B3-%E6%B4%8B%E8%94%A5-plus-%E7%89%88-%E3%80%8F%E6%96%B9%E6%A1%88%E8%AA%AA%E6%98%8E#-%E5%95%9F%E5%A7%8B%E9%8D%B5-3-%E8%8B%B1%E6%BC%A2%E5%AD%97%E5%85%B8) 和 [注音 mixin 方案](https://github.com/oniondelta/Onion_Rime_Files/wiki/%E3%80%8E-%E6%B3%A8%E9%9F%B3-%E6%B4%8B%E8%94%A5-mixin-%E7%89%88-%E3%80%8F%E6%96%B9%E6%A1%88%E8%AA%AA%E6%98%8E#%E5%89%8D%E7%B6%B4%E8%AA%BF%E5%87%BA%E4%B9%8B%E5%A4%96%E8%AA%9E)，啟始鍵皆為「3」。
@@ -88,6 +82,12 @@ Welcome to the Onion_Rime_Files wiki!
     > 外掛輸入：[注音 plus 方案](https://github.com/oniondelta/Onion_Rime_Files/wiki/%E3%80%8E-%E6%B3%A8%E9%9F%B3-%E6%B4%8B%E8%94%A5-plus-%E7%89%88-%E3%80%8F%E6%96%B9%E6%A1%88%E8%AA%AA%E6%98%8E#-%E5%95%9F%E5%A7%8B%E9%8D%B5-6-%E6%97%A5%E8%AA%9E) 啟始鍵為「6」； [注音 mixin 方案](https://github.com/oniondelta/Onion_Rime_Files/wiki/%E3%80%8E-%E6%B3%A8%E9%9F%B3-%E6%B4%8B%E8%94%A5-mixin-%E7%89%88-%E3%80%8F%E6%96%B9%E6%A1%88%E8%AA%AA%E6%98%8E#%E5%89%8D%E7%B6%B4%E8%AA%BF%E5%87%BA%E4%B9%8B%E5%A4%96%E8%AA%9E) 啟始鍵為「4」。
 
     ![純日語_2024-07-24](https://github.com/user-attachments/assets/49a7f93d-a5df-40c3-9bd7-1d6afdee32d8)
+
+- #### [注音文](https://github.com/oniondelta/Onion_Rime_Files/wiki/%E3%80%94%E6%B4%8B%E8%94%A5%E6%B3%A8%E9%9F%B3%E7%B3%BB%E5%88%97%E3%80%95%EF%BC%9A%E6%B3%A8%E9%9F%B3%E6%96%87)
+
+    > 多種方式可打出注音文。
+
+    ![注音文_2024-07-23](https://github.com/user-attachments/assets/ab648610-6792-4049-9fec-9762ddf29f2a)
 
 - #### [簡體轉換](https://github.com/oniondelta/Onion_Rime_Files/wiki/%E3%80%94%E6%B4%8B%E8%94%A5%E6%B3%A8%E9%9F%B3%E7%B3%BB%E5%88%97%E3%80%95%EF%BC%9A%E7%B0%A1%E9%AB%94%E8%88%87%E5%AD%97%E7%AC%A6%E7%AF%84%E5%9C%8D%E5%92%8C%E7%B7%A8%E7%A2%BC#%E7%B0%A1%E9%AB%94%E8%BD%89%E6%8F%9B)
 
