@@ -11,6 +11,16 @@ Welcome to the Onion_Rime_Files wiki!
 　　　
 　　
 
+## 功能演示
+
+- 鍵位和編碼（內建可查詢）說明：
+
+    ![鍵位和編碼_2024-07-23](https://github.com/user-attachments/assets/c6ac0d38-3925-4fcd-8da1-8b4ab369a861)
+
+
+
+
+
 ## 贊助 Donate
 
 方案已持續更新五年以上！大改、新創、新增非常多功能！做了許多圖文說明！花了族繁不及備載的心力！
