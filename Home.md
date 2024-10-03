@@ -113,7 +113,7 @@ Welcome to the Onion_Rime_Files wiki!
 
 - #### [中文與英日韓混打](https://github.com/oniondelta/Onion_Rime_Files/wiki/%E3%80%8E-%E6%B3%A8%E9%9F%B3-%E6%B4%8B%E8%94%A5-mixin-%E7%89%88-%E3%80%8F%E6%96%B9%E6%A1%88%E8%AA%AA%E6%98%8E)：
 
-    > [注音 mixin 方案](https://github.com/oniondelta/Onion_Rime_Files/wiki/%E3%80%8E-%E6%B3%A8%E9%9F%B3-%E6%B4%8B%E8%94%A5-mixin-%E7%89%88-%E3%80%8F%E6%96%B9%E6%A1%88%E8%AA%AA%E6%98%8E) 注音與外語混打功能。
+    > 此為 [注音 mixin 方案](https://github.com/oniondelta/Onion_Rime_Files/wiki/%E3%80%8E-%E6%B3%A8%E9%9F%B3-%E6%B4%8B%E8%94%A5-mixin-%E7%89%88-%E3%80%8F%E6%96%B9%E6%A1%88%E8%AA%AA%E6%98%8E) 外語與注音混打功能。
 
     ![中文與英日韓混打_2024-07-23](https://github.com/user-attachments/assets/556dcd7a-2e4e-4166-8a56-e404fed98355)
 
