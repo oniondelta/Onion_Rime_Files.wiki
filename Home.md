@@ -15,7 +15,11 @@ Welcome to the Onion_Rime_Files wiki!
 
 - #### [內建鍵位和編碼說明](https://github.com/oniondelta/Onion_Rime_Files/wiki/%E3%80%94%E6%B4%8B%E8%94%A5%E6%B3%A8%E9%9F%B3%E7%B3%BB%E5%88%97%E3%80%95%EF%BC%9ALua-%E7%89%B9%E6%AE%8A%E5%8A%9F%E8%83%BD%E9%9B%86#%E9%8D%B5%E4%BD%8D%E5%92%8C%E7%B7%A8%E7%A2%BC)
 
+    https://github.com/user-attachments/assets/c1c7c4a9-457a-480e-ac69-709995328a85
+
+<!--
     ![鍵位和編碼_2024-07-23](https://github.com/user-attachments/assets/c6ac0d38-3925-4fcd-8da1-8b4ab369a861)
+-->
 
 - #### [日期和時間](https://github.com/oniondelta/Onion_Rime_Files/wiki/%E3%80%94%E6%B4%8B%E8%94%A5%E6%B3%A8%E9%9F%B3%E7%B3%BB%E5%88%97%E3%80%95%EF%BC%9ALua-%E7%89%B9%E6%AE%8A%E5%8A%9F%E8%83%BD%E9%9B%86#%E6%97%A5%E6%9C%9F%E5%92%8C%E6%99%82%E9%96%93)
 
