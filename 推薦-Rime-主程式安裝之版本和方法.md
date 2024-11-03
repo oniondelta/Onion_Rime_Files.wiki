@@ -48,13 +48,13 @@
 
 - 置換鼠鬚管 librime 核心：
 
-  > 解壓縮 `rime-xxxx-macOS.tar.bz2` 於底下 `dist/lib` 尋找 `librime.x.x.x.dylib`（依版本：librime.1.7.3.dylib 或 librime.1.8.3.dylib 等）
+  > 解壓縮 `rime-xxxx-macOS-universal.tar.bz2` 於底下 `dist/lib` 尋找 `librime.x.x.x.dylib`（依版本如：librime.1.11.2.dylib 等）和 `rime-plugins` 資料夾。
 
-  > `librime.x.x.x.dylib` 更名為 `librime.1.dylib`
+  > `librime.x.x.x.dylib` 更名為 `librime.1.dylib`。
 
-  > 於 `/Library/Input Methods/Squirrel.app/Contents/Frameworks` 置換 `librime.1.dylib` 同名檔案
+  > 於 `/Library/Input Methods/Squirrel.app/Contents/Frameworks` 置換 `librime.1.dylib` 同名檔案，並加入 `rime-plugins` 資料夾。
 
-  > 「重新部署」
+  > 「重新部署」。
 
 - 完成後『建議重開機』
 
@@ -96,9 +96,9 @@
 
   > 於「工作管理員」把「小狼毫算法服務」結束工作。
 
-  > 解壓縮 `rime-xxxx-Windows.7z` 於底下 `dist/lib` 尋找 `rime.dll` 檔
+  > 解壓縮 `rime-xxxx-Windows-xxxx-x64.7z` 於底下 `dist/lib` 尋找 `rime.dll` 檔。
 
-  > 於 `C:\Program Files (x86)\Rime\weasel-0.14.3\` 置換 `rime.dll` 同名檔案。
+  > 於 `C:\Program Files (x86)\Rime\weasel-0.16.3\` 置換 `rime.dll` 同名檔案。
 
   > 點擊開始選單「小狼毫輸入法」中的「小狼毫算法服務」和「【小狼毫】重新部署」。
 
