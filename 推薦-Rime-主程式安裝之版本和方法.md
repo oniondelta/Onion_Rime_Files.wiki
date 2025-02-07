@@ -96,9 +96,11 @@
 
   > 於「工作管理員」把「小狼毫算法服務」結束工作。
 
-  > 解壓縮 `rime-xxxx-Windows-xxxx-x64.7z` 於底下 `dist/lib` 尋找 `rime.dll` 檔。
+  > 解壓縮 `rime-xxxx-Windows-xxxx-x64.7z` 於底下 `dist/lib` 尋找 `rime.dll` 檔和 `rime-plugins` 資料夾。
 
   > 於 `C:\Program Files (x86)\Rime\weasel-0.16.3\` 置換 `rime.dll` 同名檔案。
+
+  > 於 `C:\Program Files (x86)\Rime\weasel-0.16.3\` 置換 `rime-plugins` 資料夾。
 
   > 點擊開始選單「小狼毫輸入法」中的「小狼毫算法服務」和「【小狼毫】重新部署」。
 
