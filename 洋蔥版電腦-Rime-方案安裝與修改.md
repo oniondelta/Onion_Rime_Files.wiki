@@ -77,7 +77,7 @@
 
 - `import_preset:` 為由外部統一文件「導入」程式碼。
 
-- `__include:` 、 `__append:` 、 `__patch:` 為 yaml 語法之「節點補釘」，可參考此 [說明文檔](https://github.com/rime/home/wiki/Configuration#%E8%AA%9E%E6%B3%95)
+- `__include:` 、 `__append:` 、 `__patch:` 為 yaml 語法「節點補釘」，可參考此 [說明文檔](https://github.com/rime/home/wiki/Configuration#%E8%AA%9E%E6%B3%95)
 
 - 至於怎麼影響要看實際程式碼。可於修改且「重新部署」後，參考「build」內所生成相同方案檔名（xxxx.schema.yaml）之文件內容。
 
