@@ -54,7 +54,9 @@
 
 ## 修改方案請注意有否 custom 檔
 
-- xxxx.custom.yaml 此 custom 檔，會覆蓋 xxxx.schema.yaml 之設定。如 custom 檔裡有相關程式碼，修改 xxxx.schema.yaml，將不起作用。
+- xxxx.custom.yaml 此 custom 檔，會覆蓋 xxxx.schema.yaml 之設定。
+
+- 如 custom 檔裡有相關程式碼，修改 xxxx.schema.yaml，將不起作用。此時應修改 custom 檔：xxxx.custom.yaml。
 
 
 ## 修改方案請注意「全局設定」和「個別方案限定」
