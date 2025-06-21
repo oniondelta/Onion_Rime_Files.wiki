@@ -60,17 +60,29 @@
 
 ## Win 小狼毫
 
-### 依賴網友編譯版：
+20250604 Windows 小狼毫直接使用[官方最新編譯](https://github.com/rime/weasel/releases)即可相容方案設置。
 
-- 下載 fxliang 最新版並安裝：
+之後如果本方案設置使用新功能或函數，再使用下列方法。
 
-  > 該版最大特色為候選框可設定圓角和陰影。
+以下「自行編譯」或「依賴官方編譯版」，兩者擇其一即可。
 
-  > 該版較舊版本：https://github.com/fxliang/weasel/releases
+### 依賴官方或網友編譯版：
 
-  > 該版於上方連結 releases 中好似不再發佈更新，改至 https://github.com/fxliang/weasel/actions ，需登入 GitHub。
+- 主程式下載並安裝（兩版本擇一下載即可，推薦官方）：
 
-  > 20230411 其最新版之 librime 核心和 librime-lua 皆為最新，除非有進一步更新，可不用進行下面動作。
+  - 於 rime 官方下載並安裝：
+
+    > https://github.com/rime/squirrel/releases
+
+  - 於 fxliang 下載並安裝：
+
+    > 該版最大特色為候選框可設定圓角和陰影。
+
+    > 該版較舊版本：https://github.com/fxliang/weasel/releases
+
+    > 該版於上方連結 releases 中好似不再發佈更新，改至 https://github.com/fxliang/weasel/actions ，需登入 GitHub。
+
+    > 20230411 其最新版之 librime 核心和 librime-lua 皆為最新，除非有進一步更新，可不用進行下面動作。
 
 - 下載較新 librime 核心（兩版本依需擇一下載即可）：
 
