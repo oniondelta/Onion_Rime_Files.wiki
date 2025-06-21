@@ -60,7 +60,7 @@
 
 ## Win 小狼毫
 
-20250604 Windows 小狼毫直接使用[官方最新編譯](https://github.com/rime/weasel/releases)即可相容方案設置。
+20250604 Windows 小狼毫 0.17.4 直接使用[官方最新編譯](https://github.com/rime/weasel/releases)即可相容方案設置。
 
 之後如果本方案設置使用新功能或函數，再使用下列方法。
 
