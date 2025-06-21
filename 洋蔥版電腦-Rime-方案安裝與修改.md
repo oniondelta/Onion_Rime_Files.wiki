@@ -52,11 +52,11 @@
   > 有好心網友上述原因修改不起作用，竟修改「build」裡面文件，非常不建議！「build」中的文件不要更動🚫️！！！
 
 
-## 修改方案請注意有否 custom 檔
+## 修改方案請注意有否「方案 custom 檔」
 
-- xxxx.custom.yaml 此 custom 檔，會覆蓋 xxxx.schema.yaml 之設定。
+- xxxx.custom.yaml 此「方案 custom 檔」，會覆蓋 xxxx.schema.yaml 之設定。
 
-- 如 custom 檔裡有相關程式碼，修改 xxxx.schema.yaml，將不起作用，此時應修改 custom 檔：xxxx.custom.yaml。
+- 如「方案 custom 檔」裡有相關程式碼，修改 xxxx.schema.yaml，將不起作用，此時應修改「方案 custom 檔」：xxxx.custom.yaml。
 
 
 ## 修改方案請注意「全局設定」和「個別方案限定」
@@ -73,7 +73,7 @@
 
 ## 修改方案請注意「導入」和「節點補釘」
 
-- 請注意以下「導入」和「節點補釘」，會和實際程式碼相互影響。
+- 請注意以下「導入」和「節點補釘」，會影響最後功能呈現，至於怎麼影響要看實際程式碼。
 
 - `import_preset:` 為由外部統一文件「導入」程式碼。
 
