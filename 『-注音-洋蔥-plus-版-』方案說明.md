@@ -79,6 +79,14 @@
 
         ↑ Windows 精簡注釋
 
+      - Windows 小狼毫 0.17.4 版，已不會崩潰，且可換行（多行），如下圖。
+
+        由於小狼毫其排版：英文單字和 comment 排版為上下置中，調整不顯示音標，開頭空一行區隔，每行行首空格數不同於 Mac 鼠鬚管，以求較好讀取 comment。
+
+        <img src="https://github.com/user-attachments/assets/362bafa1-c0a9-4184-965a-ec711ad578ce" alt="Cover" height=400 /><br>
+
+        ↑ Windows 小狼毫 0.17.4 版可完整顯示
+
       - Mac 可完整顯示，且可多行分段，如下圖。
 
         如多行分段造成選字色塊跑掉，可設 squirrel.custom.yaml 中的 style/line_spacing: 1 ，或調整字型。
