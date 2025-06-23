@@ -73,7 +73,7 @@
 
       - 序排，二字母以下不更換排序，因某些字母，如：「s」，開頭單字數量太龐大，再「序排」轉換極吃效能，甚至出現漏出字母的 bug。
 
-      - Windows 整頁提示碼太多程式會崩潰，故精簡注釋，如下圖。
+      - 舊版 Windows 小狼毫整頁提示碼太多程式會崩潰，故精簡注釋，如下圖。
 
         <img src="https://user-images.githubusercontent.com/54584047/210974447-b4d367fe-42de-4256-bd1f-5f805f79208f.png" alt="Cover" height=200 /><br>
 
@@ -81,7 +81,7 @@
 
       - Windows 小狼毫 0.17.4 版，已不會崩潰，且可換行（多行），如下圖。
 
-        由於小狼毫其排版：英文單字和 comment 排版為上下置中，調整不顯示音標，開頭空一行區隔，每行行首空格數不同於 Mac 鼠鬚管，以求較好讀取 comment。
+        由於小狼毫其排版：英文單字和後方 comment 排版為上下置中，故調整：不顯示音標、開頭空一行區隔、每行行首空格數不同於 Mac 鼠鬚管等，以利閱讀。
 
         <img src="https://github.com/user-attachments/assets/362bafa1-c0a9-4184-965a-ec711ad578ce" alt="Cover" height=400 /><br>
 
