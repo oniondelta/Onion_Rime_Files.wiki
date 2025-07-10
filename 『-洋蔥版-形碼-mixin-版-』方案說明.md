@@ -23,42 +23,55 @@
 
 打字時中文與外語同在一個選單上，可中文與外語同組成一句。
 
+多國語言編碼：
+
+- 日文：[日語羅馬字輸入](https://github.com/oniondelta/Onion_Rime_Files/blob/main/img/Gojuuon.jpg)
+
+- 韓文：[洋蔥韓文形碼介紹](https://github.com/oniondelta/Hangul_Rime_Files/blob/main/Hangul_Onion_Structure/README.md)
+
+- 拉丁：[洋蔥西歐字母形碼介紹](https://github.com/oniondelta/Latin_Greek_Cyrillic_Rime_Files/blob/main/README_introduction.md)、[洋蔥西歐字母形碼範例說明](https://github.com/oniondelta/Latin_Greek_Cyrillic_Rime_Files/blob/main/README_explanation.md)
+
+#### 日語
+
 - 日文平假名突顯 → 尾綴「 , 」
 
 - 日文片假名突顯 → 尾綴「 . 」
 
+#### 韓語
 
 - 韓文突顯 → 尾綴「 / 」
 
+- 韓文單音 → 尾綴「 / 」
 
-- 中文突顯 → 尾綴「 \` 」
+- 韓語合併字元 → 尾綴「 / 」「 / 」
 
-- 中文特殊字 → 尾綴「 ; ; 」
+  > 或舊字。
 
-  > 注音、中日韓漢字部首補充 CJK Radicals Supplement 字元。
-
-
-- 拉丁(希俄)大寫突顯 → 尾綴「 ; 」
+#### 拉丁
 
 - 拉丁(希俄)小寫突顯 → 尾綴「 ' 」
 
   > 或無法分大小寫字母。
 
+- 拉丁(希俄)大寫突顯 → 尾綴「 ; 」
+
 - 拉丁(希俄)組合字符 → 尾綴「 ' ' 」
 
+#### 中文
+
+- 中文突顯 → 尾綴「 \` 」
+
+#### 中文特殊字元
+
+- 中文特殊字 → 尾綴「 ; ; 」
+
+  > 注音、中日韓漢字部首補充 CJK Radicals Supplement 字元。
+
+#### 切分
 
 - 切分 → 「 | 」
 
   > 可善用上述各種尾綴來切分。
-
-
-多國語言編碼：
-
-- 拉丁：[洋蔥西歐字母形碼介紹](https://github.com/oniondelta/Latin_Greek_Cyrillic_Rime_Files/blob/main/README_introduction.md)、[洋蔥西歐字母形碼範例說明](https://github.com/oniondelta/Latin_Greek_Cyrillic_Rime_Files/blob/main/README_explanation.md)
-
-- 韓文：[洋蔥韓文形碼介紹](https://github.com/oniondelta/Hangul_Rime_Files/blob/main/Hangul_Onion_Structure/README.md)
-
-- 日文：[日語羅馬字輸入](https://github.com/oniondelta/Onion_Rime_Files/blob/main/img/Gojuuon.jpg)
 
 
 ## 【掛接功能】
@@ -108,14 +121,11 @@
 
 - 「control」+「shift」+「 \` 」 → 同上，防衝突
 
-
 - 「shift」+「空白鍵」 → 中英切換
 
   > 方便單手操作。
 
-
 以下換成「control」+「Shift」+「 … 」為切換至初始設定。
-
 
 - 「control」+「 , 」 → 切換英文
 
@@ -126,7 +136,6 @@
 - 「control」+「 ' 」 → 切換字符範圍為精簡
 
   > 預設全部字符顯示。
-
 
 - 「control」+「 [ 」 → 關閉編碼提示
 
