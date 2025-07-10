@@ -31,13 +31,13 @@
 
 - 拉丁：[洋蔥西歐字母形碼介紹](https://github.com/oniondelta/Latin_Greek_Cyrillic_Rime_Files/blob/main/README_introduction.md)、[洋蔥西歐字母形碼範例說明](https://github.com/oniondelta/Latin_Greek_Cyrillic_Rime_Files/blob/main/README_explanation.md)
 
-#### 日語
+#### 日文
 
 - 日文平假名突顯 → 尾綴「 , 」
 
 - 日文片假名突顯 → 尾綴「 . 」
 
-#### 韓語
+#### 韓文
 
 - 韓文突顯 → 尾綴「 / 」
 
