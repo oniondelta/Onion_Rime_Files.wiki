@@ -1,5 +1,5 @@
 
-『 洋蔥版 形碼 mixin 版 』用到最新 librime-lua 200 函數，較舊的版本需自行編譯含最新 librime-lua 主程式或置換 librime 核心，才不會報錯！[參考說明](https://github.com/oniondelta/Onion_Rime_Files/wiki/%E6%8E%A8%E8%96%A6-Rime-%E4%B8%BB%E7%A8%8B%E5%BC%8F%E5%AE%89%E8%A3%9D%E4%B9%8B%E7%89%88%E6%9C%AC%E5%92%8C%E6%96%B9%E6%B3%95)，202306 後 Mac 和 Win 官方封裝之新版本鼠鬚管和小狼毫則不用置換。
+『 洋蔥版 形碼 mixin 版 』用到最新 librime-lua #200 函數，較舊的版本需自行編譯含最新 librime-lua 主程式或置換 librime 核心，才不會報錯！[參考說明](https://github.com/oniondelta/Onion_Rime_Files/wiki/%E6%8E%A8%E8%96%A6-Rime-%E4%B8%BB%E7%A8%8B%E5%BC%8F%E5%AE%89%E8%A3%9D%E4%B9%8B%E7%89%88%E6%9C%AC%E5%92%8C%E6%96%B9%E6%B3%95)，202306 後 Mac 和 Win 官方封裝之新版本鼠鬚管和小狼毫則不用置換。
 
 
 ## 【圖示範例】
