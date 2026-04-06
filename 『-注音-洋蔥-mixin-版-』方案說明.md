@@ -372,6 +372,11 @@
     <img src="https://user-images.githubusercontent.com/54584047/209631880-098cd679-0ec9-4e20-b617-84d7e16e7de5.png" alt="Cover" height=240 />
     <img src="https://user-images.githubusercontent.com/54584047/209943023-0a8b255c-339b-4b63-a6f4-d6f050b58abe.png" alt="Cover" height=240 /><br>
 
+    ↓ Paragraph Alignment 樣式（ Mac 鼠鬚管和 Win 新版小狼毫 0.17.4 可用）（上下行：英文和注音字元對齊）
+
+    <img src="https://github.com/user-attachments/assets/147cfc8a-51a7-4650-aa54-f9bc6cec9e59" alt="Cover" height=260 />
+    <img src="https://github.com/user-attachments/assets/fce62bcb-5a6a-4e01-a214-7476d21fd88e" alt="Cover" height=275 /><br>
+
 ## 【4個衍伸方案】
 
 「 mix‧in 」設置〔語言補碼(後綴)〕和〔次後綴〕目的為：選單混雜中文和外語時，更容易調出想要的語言文字。因〔語言補碼(後綴)〕和〔次後綴〕的鍵位設定有許多想法，故衍伸多個相似方案。理解〔語言補碼(後綴)〕和〔次後綴〕含義，萬變不離其宗，邏輯很簡單。
