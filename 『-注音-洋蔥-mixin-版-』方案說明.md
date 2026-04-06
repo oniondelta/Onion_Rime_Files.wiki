@@ -377,9 +377,9 @@
     <img src="https://github.com/user-attachments/assets/147cfc8a-51a7-4650-aa54-f9bc6cec9e59" alt="Cover" height=260 />
     <img src="https://github.com/user-attachments/assets/fce62bcb-5a6a-4e01-a214-7476d21fd88e" alt="Cover" height=275 /><br>
 
-    > Paragraph Alignment 樣式，要精準對齊上下字元，需依使用字型去調整 preedit 之空格和符號，美觀但須客製化調整。
+    > Paragraph Alignment 樣式，要精準對齊上下字元，需隨不同字型改 preedit 之空格和符號，美觀但須客製化調整。
 
-    > 欲精準對齊，應修改：「bo_mixin(1~4).custom.yaml」和「element_bopomo.yaml」中的「preedit_pa_1_2_4: 」或「preedit_pa_3: 」
+    > 欲精準對齊，應修改：「bo_mixin(1~4).custom.yaml」和「element_bopomo.yaml」中的「preedit_pa_1_2_4: 」或「preedit_pa_3: 」。
 
 ## 【4個衍伸方案】
 
