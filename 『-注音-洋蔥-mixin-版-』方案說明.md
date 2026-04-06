@@ -377,6 +377,9 @@
     <img src="https://github.com/user-attachments/assets/147cfc8a-51a7-4650-aa54-f9bc6cec9e59" alt="Cover" height=260 />
     <img src="https://github.com/user-attachments/assets/fce62bcb-5a6a-4e01-a214-7476d21fd88e" alt="Cover" height=275 /><br>
 
+    > Paragraph Alignment 樣式，要精準對齊上下字元，需依使用字型去調整使用之空格和符號，美觀但須客製化調整。
+
+
 ## 【4個衍伸方案】
 
 「 mix‧in 」設置〔語言補碼(後綴)〕和〔次後綴〕目的為：選單混雜中文和外語時，更容易調出想要的語言文字。因〔語言補碼(後綴)〕和〔次後綴〕的鍵位設定有許多想法，故衍伸多個相似方案。理解〔語言補碼(後綴)〕和〔次後綴〕含義，萬變不離其宗，邏輯很簡單。
