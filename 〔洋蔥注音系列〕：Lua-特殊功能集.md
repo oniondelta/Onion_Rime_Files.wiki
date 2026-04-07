@@ -165,5 +165,5 @@
 
 ## 【短語總列表】
 
- - 參看：〔洋蔥注音系列〕：短語 [相關說明](https://github.com/oniondelta/Onion_Rime_Files/wiki/%E3%80%94%E6%B4%8B%E8%94%A5%E6%B3%A8%E9%9F%B3%E7%B3%BB%E5%88%97%E3%80%95%EF%BC%9A%E7%9F%AD%E8%AA%9E#%E7%9F%AD%E8%AA%9E%E7%B8%BD%E5%88%97%E8%A1%A8)。
+ - 參看 〔洋蔥注音系列〕：短語 [相關說明](https://github.com/oniondelta/Onion_Rime_Files/wiki/%E3%80%94%E6%B4%8B%E8%94%A5%E6%B3%A8%E9%9F%B3%E7%B3%BB%E5%88%97%E3%80%95%EF%BC%9A%E7%9F%AD%E8%AA%9E#%E7%9F%AD%E8%AA%9E%E7%B8%BD%E5%88%97%E8%A1%A8)。
 
