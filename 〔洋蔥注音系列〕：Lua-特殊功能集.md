@@ -146,11 +146,11 @@
 
 ## 【快捷開啟】
 
- - 「 ' 」「 / 」「 e 或 j 」接「 a-z 」「 上屏鍵 」，快捷開啟各種檔案、程式、網站，並可指定開啟軟體。
+ - 「 ' 」「 / 」「 j 或 e 」接「 a-z 」「 上屏鍵 」，快捷開啟各種檔案、程式、網站，並可指定開啟軟體。
 
- - 「 ' 」「 / 」「 e 或 j 」接「 t 」「 上屏鍵 」，調出上項之 Lua table 文件，由此自定義所要開啟之檔案。
+ - 「 ' 」「 / 」「 j 或 e 」接「 t 」「 上屏鍵 」，調出上項之 Lua table 文件，由此自定義所要開啟之檔案。
 
- - 「 ' 」「 / 」「 e 或 j 」接「 c 」「 上屏鍵 」，調出 custom_phrase [短語](https://github.com/oniondelta/Onion_Rime_Files/wiki/%E3%80%94%E6%B4%8B%E8%94%A5%E6%B3%A8%E9%9F%B3%E7%B3%BB%E5%88%97%E3%80%95%EF%BC%9A%E7%9F%AD%E8%AA%9E) 文件，由此添加詞彙，方便快速輸出。
+ - 「 ' 」「 / 」「 j 或 e 」接「 c 」「 上屏鍵 」，調出 custom_phrase [短語](https://github.com/oniondelta/Onion_Rime_Files/wiki/%E3%80%94%E6%B4%8B%E8%94%A5%E6%B3%A8%E9%9F%B3%E7%B3%BB%E5%88%97%E3%80%95%EF%BC%9A%E7%9F%AD%E8%AA%9E) 文件，由此添加詞彙，方便快速輸出。
 
    > 「上屏鍵」：「Space」、「Enter/return」、右邊數字鍵盤「Enter」。
 
