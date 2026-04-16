@@ -379,9 +379,9 @@
 
     > Paragraph Alignment（Mac/Win）樣式，要精準對齊上下字元，需隨不同字型改 preedit 之空格和符號，美觀但須客製化調整。
 
-    > 欲精準對齊，可參閱內附之 Mac鼠鬚管 或 Win小狼毫 外觀設定檔（.custom.yaml），自行尋找下載安裝其中使用之字型，並部署該外觀設定檔。
+    > 欲精準對齊，可參閱『Mac鼠鬚管外觀設定檔』或『Win小狼毫外觀設定檔』資料夾內：「squirrel.custom.yaml」或「weasel.custom.yaml」文件，自行網上尋找下載安裝其中使用之字型，並加入該「外觀設定檔」。然後修改加入「bo_mixin(1~4).custom.yaml」該檔，最後「重新部署」完成。
 
-    > 欲精準對齊，也可修改：「bo_mixin(1~4).custom.yaml」和「element_bopomo.yaml」中的「preedit_pa_mac_1_2_4: 」或「preedit_pa_mac_3: 」或「preedit_pa_win_1_2_4: 」或「preedit_pa_win_3: 」。
+    > 欲精準對齊，但不使用上條目之字型，也可依使用方案，選擇微調修改「element_bopomo.yaml」文件中的：`preedit_pa_mac_1_2_4:` 、 `preedit_pa_mac_3:` 、 `preedit_pa_win_1_2_4:` 、 `preedit_pa_win_3:`。
 
 ## 【4個衍伸方案】
 
