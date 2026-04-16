@@ -372,14 +372,14 @@
     <img src="https://user-images.githubusercontent.com/54584047/209631880-098cd679-0ec9-4e20-b617-84d7e16e7de5.png" alt="Cover" height=240 />
     <img src="https://user-images.githubusercontent.com/54584047/209943023-0a8b255c-339b-4b63-a6f4-d6f050b58abe.png" alt="Cover" height=240 /><br>
 
-    ↓ Paragraph Alignment 樣式（ Mac 鼠鬚管和 Win 新版小狼毫 0.17.4 可用）（上下行：英文和注音字元對齊）
+    ↓ Paragraph Alignment（Mac/Win）樣式（ Mac 鼠鬚管和 Win 新版小狼毫 0.17.4 可用）（上下行：英文和注音字元對齊）
 
     <img src="https://github.com/user-attachments/assets/147cfc8a-51a7-4650-aa54-f9bc6cec9e59" alt="Cover" height=260 />
     <img src="https://github.com/user-attachments/assets/fce62bcb-5a6a-4e01-a214-7476d21fd88e" alt="Cover" height=275 /><br>
 
-    > Paragraph Alignment 樣式，要精準對齊上下字元，需隨不同字型改 preedit 之空格和符號，美觀但須客製化調整。
+    > Paragraph Alignment（Mac/Win）樣式，要精準對齊上下字元，需隨不同字型改 preedit 之空格和符號，美觀但須客製化調整。
 
-    > 欲精準對齊，應修改：「bo_mixin(1~4).custom.yaml」和「element_bopomo.yaml」中的「preedit_pa_1_2_4: 」或「preedit_pa_3: 」。
+    > 欲精準對齊，應修改：「bo_mixin(1~4).custom.yaml」和「element_bopomo.yaml」中的「preedit_pa_mac_1_2_4: 」或「preedit_pa_mac_3: 」或「preedit_pa_win_1_2_4: 」或「preedit_pa_win_3: 」。
 
 ## 【4個衍伸方案】
 
