@@ -109,6 +109,8 @@
 
    - 後綴「 ; 」「 ; 」調出〔組合變音標記〕。
 
+   - 以上後綴後面再加上「 / 」，可快捷輸入「半形空格」。
+
    - 啟始鍵「 4 」後：
 
       「 - 」、「 . 」、「 , 」 ⇨ 單鍵分別打出該標點
@@ -155,7 +157,13 @@
 
    - 後綴「 . 」「 . 」或「 , 」「 , 」調出組合字符。
 
-   - 後綴「 . 」「 , 」調出《日-固列》，含〔半形片假名〕、〔純平片假名〕、〔羅馬字〕。
+   - 以上後綴後面再加上「 ; 」，可快捷輸入「半形空格」。
+
+   - 以上後綴後面再加上「 , 」，可快捷輸入「、」（另編 vv）。
+
+   - 以上後綴後面再加上「 . 」，可快捷輸入「。」（另編 ov）。
+
+   - 後綴「 / 」「 / 」調出《日-固列》，含〔半形片假名〕、〔純平片假名〕、〔羅馬字〕。
 
    - 啟始鍵「 6 」後：
 
@@ -163,13 +171,15 @@
 
       「 / 」⇨「・」（另編 av）
 
-      「 , 」「 , 」⇨「〜」（另編 sv）
+      「 , 」「 , 」「 , 」或「 , 」「 , 」「 . 」⇨「〜」（另編 sv）
 
+      <!--
       以下編碼為單碼與平片假名後綴同，增加分號區別
 
       「 , 」「 ; 」⇨「、」（另編 vv）
 
       「 . 」「 ; 」⇨「。」（另編 ov）
+       -->
 
      <img src="https://user-images.githubusercontent.com/54584047/209655929-3f4df634-07fd-4997-a07d-206107628f96.png" alt="Cover" height= 230 />
      <img src="https://user-images.githubusercontent.com/54584047/209655950-b6d03cc5-8002-4f36-b22d-25ea0c4c8e9d.png" alt="Cover" height= 230 />
@@ -209,7 +219,9 @@
 
  - 後綴「 ; 」調出《韓語》諺文對映〔漢字〕。
 
- - 「 / 」可替換成「 q 」。「 ; 」可替換成「 v 」。
+ - 以上「 / 」可替換成「 q 」。「 ; 」可替換成「 v 」。
+
+ - 以上後綴「 / 」多為開頭單字輸入之情形。一般輸入後面加上「 / 」，可快捷輸入「半形空格」。
 
      <img src="https://user-images.githubusercontent.com/54584047/209656322-c3f4a211-4d58-4543-b047-ea2e17554841.png" alt="Cover" height= 105 />
      <img src="https://user-images.githubusercontent.com/54584047/209656340-fca6fa24-8187-4977-bc72-8de47827e19c.png" alt="Cover" height= 75 />
@@ -235,6 +247,8 @@
 
  - 後綴「 ; 」「 ; 」調出〔組合變音標記〕。
 
+ - 以上後綴後面再加上「 / 」，可快捷輸入「半形空格」。
+
      <img src="https://user-images.githubusercontent.com/54584047/209656821-ac6442ad-eee9-4f84-9f79-06348ba18881.png" alt="Cover" height= 140 />
      <img src="https://user-images.githubusercontent.com/54584047/209656837-0a226dee-3efa-4e1d-bd15-6e64f94a09e6.png" alt="Cover" height= 105 />
      <img src="https://user-images.githubusercontent.com/54584047/210429136-8847408c-135b-477b-9937-785217887db3.png" alt="Cover" height= 75 /><br>
@@ -247,6 +261,8 @@
  - 後綴「 / 」調出小寫字母。（或無法以大小寫分類字母）
 
  - 後綴「 ; 」調出大寫字母。
+
+ - 以上後綴後面再加上「 / 」，可快捷輸入「半形空格」。
 
      <img src="https://user-images.githubusercontent.com/54584047/210428815-66c7bc54-f898-4e87-9cf8-c80f268c6cb0.png" alt="Cover" height= 105 />
      <img src="https://user-images.githubusercontent.com/54584047/210428607-37dbe851-7056-4e66-874c-7eed0bcbf402.png" alt="Cover" height= 105 /><br>
@@ -261,6 +277,8 @@
  - 後綴「 ; 」調出大寫字母。
 
  - 可輸入全形數字。
+
+ - 以上後綴後面再加上「 / 」，可快捷輸入「半形空格」。
 
      <img src="https://user-images.githubusercontent.com/54584047/209657137-ffab638c-81a3-4ade-a2b3-0520748e41d5.png" alt="Cover" height= 230 />
      <img src="https://user-images.githubusercontent.com/54584047/209657150-3c207623-bde5-4e19-92d3-8179d0ad125b.png" alt="Cover" height= 230 /><br>
