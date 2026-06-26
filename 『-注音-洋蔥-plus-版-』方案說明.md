@@ -192,7 +192,7 @@
      <img src="https://user-images.githubusercontent.com/54584047/209655929-3f4df634-07fd-4997-a07d-206107628f96.png" alt="Cover" height= 230 />
      <img src="https://user-images.githubusercontent.com/54584047/209655950-b6d03cc5-8002-4f36-b22d-25ea0c4c8e9d.png" alt="Cover" height= 230 />
      <img src="https://user-images.githubusercontent.com/54584047/210426000-41157291-7f12-4eb8-992c-a089356af6c8.png" alt="Cover" height= 105 />
-     <img src="https://user-images.githubusercontent.com/54584047/210426621-d087434d-9140-4724-a23c-21eb9cd75224.png" alt="Cover" height= 200 /><br>
+     <img src="https://github.com/user-attachments/assets/0d4e5f89-a39f-49ed-a571-7497862d7077" alt="Cover" height= 200 /><br>
 
      > 例：「 6 」「 n 」「 a 」「 n 」「 a 」「 m 」「 i 」可打出「ななみ」。
 
