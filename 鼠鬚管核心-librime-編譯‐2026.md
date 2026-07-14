@@ -24,10 +24,10 @@
 
 * 需 Python，Mac 原生已有
 
-* Homebrew 安裝 deps 依賴包（該項完全可忽略不執行，除非 macOS 版本太舊，yaml-cpp 要降版才能安裝時，才需要）
+* Homebrew 安裝 deps 依賴包（該項請忽略，不要執行⚠️，除非 macOS 版本太舊，yaml-cpp 要降版才能安裝時，才需要）
 
   > ``` sh
-  > brew install yaml-cpp  #此處示意，非直接 brew install yaml-cpp！，而是特殊處理：改用 yaml-cpp.rb 安裝舊的依賴包
+  > brew install yaml-cpp  #此處示意，非直接輸入 brew install yaml-cpp！而是改用 yaml-cpp.rb 安裝舊的依賴包
   > brew install leveldb glog googletest marisa opencc
   > ```
 
@@ -71,6 +71,15 @@
   > ``` sh
   > cd /Users/〔使用者名稱〕/librime/
   > make deps
+  > ```
+
+* 個別編譯 deps 依賴包（該項請忽略，不要執行⚠️，特殊情形才需執行此條）
+
+  > This builds libraries located at librime/deps/*, and installs the build artifacts to librime/include, librime/lib and librime/bin.
+You can also build an individual library, eg. opencc, with:
+
+  > ``` sh
+  > make deps/opencc
   > ```
 
 * 完成編譯
