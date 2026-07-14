@@ -21,7 +21,7 @@
 
 ## 使用 predict.db
 
-* [librime-predict 官方說明](https://github.com/rime/librime-predict)。
+* [librime-predict 官方說明](https://github.com/rime/librime-predict#usage)。
 
 ## 參考連結
 
