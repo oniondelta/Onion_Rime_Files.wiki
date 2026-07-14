@@ -27,7 +27,7 @@
 * Homebrew 安裝 deps 依賴包（該項請忽略，不要執行⚠️，除非 macOS 版本太舊，yaml-cpp 要降版才能安裝時，才需要）
 
   > ``` sh
-  > brew install yaml-cpp  #此處示意，非直接輸入 brew install yaml-cpp！而是改用 yaml-cpp.rb 安裝舊的依賴包
+  > brew install yaml-cpp  #此處示意，非直接輸入該行程式碼！而是改用 yaml-cpp.rb 安裝舊的依賴包
   > brew install leveldb glog googletest marisa opencc
   > ```
 
