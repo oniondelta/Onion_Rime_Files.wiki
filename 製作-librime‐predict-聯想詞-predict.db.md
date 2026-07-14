@@ -24,9 +24,9 @@
 
 * https://github.com/rime/librime-predict
 
-* https://github.com/iDvel/rime-ice/issues/805#issuecomment-2081254590
-
 * https://github.com/rime/librime-predict/issues/23
+
+* https://github.com/iDvel/rime-ice/issues/805#issuecomment-2081254590
 
 * https://github.com/kenspc/rime-predict-zh/blob/main/README.zh-Hant.md#%E9%80%99%E4%BA%9B%E5%BA%AB%E6%80%8E%E9%BA%BC%E4%BE%86%E7%9A%84
 
