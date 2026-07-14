@@ -22,6 +22,8 @@
 
 ## 參考連結
 
+* https://github.com/rime/librime-predict
+
 * https://github.com/iDvel/rime-ice/issues/805#issuecomment-2081254590
 
 * https://github.com/rime/librime-predict/issues/23
