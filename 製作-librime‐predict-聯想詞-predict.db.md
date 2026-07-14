@@ -17,12 +17,13 @@
   > cat xxx.tsv | ./build/plugins/predict/bin/build_predict
   > ```
 
-## 轉換生成
 * 於 librime 資料夾第一層生成出「predict.db」。
 
-## 參考連結
+## 使用 predict.db
 
-* https://github.com/rime/librime-predict
+* [librime-predict 官方說明](https://github.com/rime/librime-predict)。
+
+## 參考連結
 
 * https://github.com/rime/librime-predict/issues/23
 
