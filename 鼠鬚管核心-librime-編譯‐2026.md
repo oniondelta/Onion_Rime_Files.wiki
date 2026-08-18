@@ -87,7 +87,7 @@ You can also build an individual library, eg. opencc, with:
   > make
   > ```
 
-* 編譯後 librime 檔案和其 plusgins 位置
+* 編譯後 librime 檔案和其 plusgins 外掛組件位置
 
   > `/Users/〔使用者名稱〕/librime/build/lib/Release/librime.1.7.0.dylib`
 
