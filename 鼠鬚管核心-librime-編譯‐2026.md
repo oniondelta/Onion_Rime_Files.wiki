@@ -97,7 +97,7 @@ You can also build an individual library, eg. opencc, with:
 
 * 鼠鬚管( Squirrel )
 
-  > 把前面編譯好的 `librime.1.7.0.dylib` 更名為 `librime.1.dylib`
+  > 把前面編譯好的 `librime.1.7.0.dylib` 更名為 `librime.1.dylib`。
 
   > Squirrel.app 右鍵顯示套件內容，於 `/Contents/Frameworks/` 底下置換 `librime.1.dylib` 和 `rime-plugins` 資料夾。
 
