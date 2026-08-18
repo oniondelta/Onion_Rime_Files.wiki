@@ -87,18 +87,19 @@ You can also build an individual library, eg. opencc, with:
   > make
   > ```
 
-* 編譯後 librime 檔案位置
+* 編譯後 librime 檔案和其 plusgins 位置
 
-  > `/Users/〔使用者名稱〕/librime/build/lib/Release/librime.1.7.3.dylib`
+  > `/Users/〔使用者名稱〕/librime/build/lib/Release/librime.1.7.0.dylib`
 
+  > `/Users/〔使用者名稱〕/librime/build/lib/Release/rime-plugins`
 
 ## 替換更新 librime 核心
 
 * 鼠鬚管( Squirrel )
 
-  > 把前面編譯好的 `librime.1.7.3.dylib` 更名為 `librime.1.dylib`
+  > 把前面編譯好的 `librime.1.7.0.dylib` 更名為 `librime.1.dylib`
 
-  > Squirrel.app 右鍵顯示套件內容，於其中 `/Contents/Frameworks/librime.1.dylib` 替換
+  > Squirrel.app 右鍵顯示套件內容，於 `/Contents/Frameworks/` 底下置換 `librime.1.dylib` 和 `rime-plugins` 資料夾。
 
 
 ## 參考連結
